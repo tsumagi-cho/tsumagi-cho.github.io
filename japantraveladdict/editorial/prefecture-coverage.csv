@@ -14,7 +14,7 @@ prefecture,region,destination_article_count,slugs
 東京都,関東,0,
 神奈川県,関東,0,
 新潟県,甲信越,1,yahiko
-山梨県,甲信越,0,
+山梨県,甲信越,1,erinji
 長野県,甲信越,1,matsumoto
 富山県,北陸,1,zuiryuji
 石川県,北陸,1,kenrokuen
@@ -28,7 +28,7 @@ prefecture,region,destination_article_count,slugs
 大阪府,近畿,0,
 兵庫県,近畿,1,himeji-castle
 奈良県,近畿,1,nara-drive
-和歌山県,近畿,0,
+和歌山県,近畿,1,kongobuji
 鳥取県,中国,1,kurayoshi
 島根県,中国,1,matsue-castle
 岡山県,中国,1,okayama-korakuen

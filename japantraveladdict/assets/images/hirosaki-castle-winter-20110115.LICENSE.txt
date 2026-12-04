@@ -1,0 +1,13 @@
+Title: Hirosaki Castle in winter
+Creator: Feri88
+Source page: https://commons.wikimedia.org/wiki/File:Hirosaki_Castle_in_winter_-_panoramio.jpg
+Original image: https://upload.wikimedia.org/wikipedia/commons/4/4a/Hirosaki_Castle_in_winter_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original
+Original Panoramio record: https://web.archive.org/web/20161017131651/http://www.panoramio.com/photo/46868739
+Photographed: 2011-01-15 (before castle relocation; not current work-site conditions)
+License: Creative Commons Attribution 3.0 Unported
+License URL: https://creativecommons.org/licenses/by/3.0/
+Checked: 2026-12-05; individual Commons license and 2016-11-29 Panoramio upload bot review.
+Changes: 1600x1200 JPEG to same-size WebP quality76; EXIF not retained; no crop, scene or season changes.
+Original SHA256: ad46e2595dca9c1a837ec57c2e93939ea1a4e299bf1023daf56aa2a8dc0fdcd4
+WebP SHA256: d2082bfc4f3132af07ae40999fb64cc414505104894f11ab4514235806838929
+Credit: “Hirosaki Castle in winter” — Feri88 / Wikimedia Commons / CC BY 3.0; converted to WebP.

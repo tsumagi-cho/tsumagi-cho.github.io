@@ -61,3 +61,6 @@ Feri88 “Hirosaki Castle in winter” 2011-01-15。Commons個別CC BY 3.0と201
 - 弘前れんが倉庫美術館・大正⇄令和アヴァンギャルド展：https://www.hirosaki-moca.jp/exhibitions/avant-garde/
 - 写真：https://commons.wikimedia.org/wiki/File:Hirosaki_Castle_in_winter_-_panoramio.jpg
 - 条件：https://creativecommons.org/licenses/by/3.0/
+
+## 最終メニュー画像の実見
+店公式p=27内の2026/02画像2枚とp=19内2026/07地酒画像を調達経路確認用に実見（記事への転載なし）。郷土御膳の具体案は津軽の旅さき御膳2600円税込、帆立グラタン・刺身3種・天ぷら・そば等。夢御膳4850円や夜御膳3600円と混同せず、観光協会の定食1800円開始価格をこの御膳の値段にはしない。地酒メニューに弘前市の豊盃・杜來を確認し3言語へ。初回記事コミット後の最終照合による同一記事の補正であり、改修記事数を重複計上しない。原本画像：https://www.kikufuji.co.jp/wp-content/uploads/2026/02/0617971b62b0323557b281102ea5db1e-723x1024.jpg ／ https://www.kikufuji.co.jp/wp-content/uploads/2026/07/78d0a586446b03f63896f21b2d8902e4-724x1024.gif

@@ -1,0 +1,12 @@
+Title: Matsushima Bay - Matsushima6224
+Creator: lumoplank
+Source page: https://commons.wikimedia.org/wiki/File:Matsushima_Bay_-_Matsushima6224.jpg
+Original image: https://upload.wikimedia.org/wikipedia/commons/3/38/Matsushima_Bay_-_Matsushima6224.jpg
+Flickr source: https://www.flickr.com/photos/199350666@N08/55026453263
+Photographed: 2025-10-20 13:27 (EXIF time; autumn afternoon, not this itinerary's winter morning walk)
+License: CC0 1.0 Universal Public Domain Dedication
+License URL: https://creativecommons.org/publicdomain/zero/1.0/
+Checked: 2026-12-05; individual Commons CC0, original Flickr Public domain and 2026-07-21 FlickreviewR 2 review.
+Changes: 5087x2170 JPEG to 1600x683 WebP, quality82; no crop, scenery additions/removals or season/time alterations. EXIF not retained.
+Original SHA256: b8a2e1f6dedcc95ea256871190c5ea197ea1e02915ac863b1009533aa2d23e32
+WebP SHA256: c782c16fe62e0d99d3afe8ade732f285a4c957deb1022bb6ebb9823055e06439

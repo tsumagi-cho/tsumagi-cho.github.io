@@ -1,0 +1,217 @@
+{
+  "checked_utc": "2026-12-04T16:26:35.101575+00:00",
+  "results": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html",
+      "path": "karatsu-castle.html",
+      "checked_utc": "2026-12-04T16:26:27.686195+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 23159,
+      "sha256": "ed9b204bbc5b7544429fcf3ec18338690ffd05c9b23c21ac892c56f61521764d",
+      "expected_sha256": "ed9b204bbc5b7544429fcf3ec18338690ffd05c9b23c21ac892c56f61521764d",
+      "matches_saved_content": true,
+      "h1": "佐賀｜唐津城と波戸岬、イカ・地魚を味わう1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "karatsu-castle.html",
+        "karatsu-castle-en.html",
+        "karatsu-castle-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html",
+      "path": "karatsu-castle-en.html",
+      "checked_utc": "2026-12-04T16:26:27.687009+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 18917,
+      "sha256": "1a382c53b46a526e18d057067179f22f3a501c43eee4d395d2327a08bf07e2f4",
+      "expected_sha256": "1a382c53b46a526e18d057067179f22f3a501c43eee4d395d2327a08bf07e2f4",
+      "matches_saved_content": true,
+      "h1": "Karatsu road trip: Cape Hado mornings, squid lunch and a local-fish night",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "karatsu-castle.html",
+        "karatsu-castle-en.html",
+        "karatsu-castle-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html",
+      "path": "karatsu-castle-zh.html",
+      "checked_utc": "2026-12-04T16:26:27.687681+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 17588,
+      "sha256": "aa12e801d5550737746bd19f65660f55db2f5aeb6310d10fe46687ce426683f1",
+      "expected_sha256": "aa12e801d5550737746bd19f65660f55db2f5aeb6310d10fe46687ce426683f1",
+      "matches_saved_content": true,
+      "h1": "佐贺两日自驾｜唐津城与波户岬，活鱿鱼、地鱼和城下町",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "karatsu-castle.html",
+        "karatsu-castle-en.html",
+        "karatsu-castle-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "path": "index.html",
+      "checked_utc": "2026-12-04T16:26:27.688551+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 15505,
+      "sha256": "d432476eecc12469c279f13d7a054e20d533e554351445afca0f2884784b02ae",
+      "expected_sha256": "d432476eecc12469c279f13d7a054e20d533e554351445afca0f2884784b02ae",
+      "matches_saved_content": true,
+      "h1": "写真をめくるように、日本を旅しよう。",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "path": "prefectures.html",
+      "checked_utc": "2026-12-04T16:26:27.689409+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 7566,
+      "sha256": "3b0687f179baf92d76ce40c0da27fa331d870778e71cbf1f48308d1391fa4bf5",
+      "expected_sha256": "3b0687f179baf92d76ce40c0da27fa331d870778e71cbf1f48308d1391fa4bf5",
+      "matches_saved_content": true,
+      "h1": "47都道府県から旅先を探す",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "path": "en.html",
+      "checked_utc": "2026-12-04T16:26:27.691230+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 46755,
+      "sha256": "c3178b66030a71b4e499a0b22121fa8222d8f71dc62011161ed2acfc6f8f781b",
+      "expected_sha256": "c3178b66030a71b4e499a0b22121fa8222d8f71dc62011161ed2acfc6f8f781b",
+      "matches_saved_content": true,
+      "h1": "English | Explore Japan",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "path": "zh.html",
+      "checked_utc": "2026-12-04T16:26:27.690193+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 45408,
+      "sha256": "18fc6a8d4b86859795fbc5acdac2c37696a57787296a2b0d58b2ffe5601e3b88",
+      "expected_sha256": "18fc6a8d4b86859795fbc5acdac2c37696a57787296a2b0d58b2ffe5601e3b88",
+      "matches_saved_content": true,
+      "h1": "简体中文｜探索日本",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/karatsu-panorama-20101205.webp",
+      "path": "assets/images/karatsu-panorama-20101205.webp",
+      "checked_utc": "2026-12-04T16:26:27.691626+00:00",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 103106,
+      "sha256": "79ae4fcdba19975fae6457cb29d825ff45f994022e34a2c7451e3641202f8c8c",
+      "expected_sha256": "79ae4fcdba19975fae6457cb29d825ff45f994022e34a2c7451e3641202f8c8c",
+      "matches_saved_content": true,
+      "decoded_size": [
+        1600,
+        897
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/karatsu-panorama-20101205.LICENSE.txt",
+      "path": "assets/images/karatsu-panorama-20101205.LICENSE.txt",
+      "checked_utc": "2026-12-04T16:26:27.692475+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 822,
+      "sha256": "c6ce6c2a6f9b011b8465ec32c10630f53957b1fd09efb4f15b85d3831114503c",
+      "expected_sha256": "c6ce6c2a6f9b011b8465ec32c10630f53957b1fd09efb4f15b85d3831114503c",
+      "matches_saved_content": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "path": "sitemap.xml",
+      "checked_utc": "2026-12-04T16:26:27.693959+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 8551,
+      "sha256": "d2d5d10c998596bd02331b667aee55efa55b5757c99c42dd30f95e9792a390d6",
+      "expected_sha256": "d2d5d10c998596bd02331b667aee55efa55b5757c99c42dd30f95e9792a390d6",
+      "matches_saved_content": true,
+      "sitemap_urls": 65
+    }
+  ],
+  "all_match": true,
+  "html_verified": 7,
+  "image_verified": 1,
+  "sitemap_verified": 1,
+  "article_commit": "38e9564fbd49eba24093d1da4ab8a6461e61403e",
+  "measured_work": {
+    "started_utc": "2026-12-04T16:15:31.683Z",
+    "ended_utc": "2026-12-04T16:28:46.642Z",
+    "started_jst": "2026-12-05 01:15:31.683 JST",
+    "ended_jst": "2026-12-05 01:28:46.642 JST",
+    "elapsed_seconds": 794.959
+  },
+  "validation": {
+    "status": "passed",
+    "html_pages_checked": 7,
+    "existing_primary_rewrites": 1,
+    "new_primary_articles": 0,
+    "new_language_pages": 2,
+    "internal_links_and_available_fragments_checked": 259,
+    "language_switches_reciprocal": true,
+    "canonical_hreflang_valid": true,
+    "unique_titles": true,
+    "previous_castle_access_and_fee_conditions_retained": true,
+    "image_credit_4_placements": true,
+    "image_bytes": 103106,
+    "image_dimensions": [
+      1600,
+      897
+    ],
+    "previous_ledger_rows_unchanged": true,
+    "prefecture_csv_unchanged": true,
+    "prefectures": 47,
+    "primary_articles": 52,
+    "sitemap_urls": 65,
+    "scope": "japantraveladdict/ only",
+    "responsive_structure": "viewport; 100% proportional image; wrapped nav; local horizontal table scroll; 520px breakpoint; browser checks to follow",
+    "browser_verification": "JA → EN → ZH → JA language navigation and day2 anchor clicked; desktop screenshots inspected; viewport1363/page1348, no page-level horizontal overflow; image loaded with natural width1600; 3 tables. Mobile CSS structure checked; mobile-width screenshot not taken."
+  },
+  "browser_verification": "JA → EN → ZH → JA language navigation and day2 anchor clicked; desktop screenshots inspected; viewport1363/page1348, no page-level horizontal overflow; image loaded with natural width1600; 3 tables. Mobile CSS structure checked; mobile-width screenshot not taken.",
+  "image_license_verified": true,
+  "scope": "japantraveladdict/ only"
+}

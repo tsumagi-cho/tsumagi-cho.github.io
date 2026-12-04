@@ -1,0 +1,253 @@
+{
+  "checked_utc": "2026-12-04T22:41:38.707635+00:00",
+  "results": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html",
+      "path": "hirosaki.html",
+      "checked_utc": "2026-12-04T22:41:31.668422+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 22581,
+      "sha256": "58d78b6e1237295e00f0bb525c33a4800e64438317616f62d564ab8faf86bd52",
+      "expected_sha256": "58d78b6e1237295e00f0bb525c33a4800e64438317616f62d564ab8faf86bd52",
+      "matches_saved_content": true,
+      "h1": "青森｜弘前公園の朝と津軽料理の夜、中みそと美術館の1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "hirosaki.html",
+        "hirosaki-en.html",
+        "hirosaki-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html",
+      "path": "hirosaki-en.html",
+      "checked_utc": "2026-12-04T22:41:31.669196+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 19729,
+      "sha256": "4704dd3af165baa00b5450e0736cc3f095d9ffb8a0e6f64213ef966debd92b80",
+      "expected_sha256": "4704dd3af165baa00b5450e0736cc3f095d9ffb8a0e6f64213ef966debd92b80",
+      "matches_saved_content": true,
+      "h1": "Aomori road trip: Hirosaki winter mornings, Tsugaru food and Nakamiso ramen",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "hirosaki.html",
+        "hirosaki-en.html",
+        "hirosaki-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html",
+      "path": "hirosaki-zh.html",
+      "checked_utc": "2026-12-04T22:41:31.669794+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 18847,
+      "sha256": "479304c6e759265b1f6372caec59c1cc86cf9679496f555d425966438f5ee1d7",
+      "expected_sha256": "479304c6e759265b1f6372caec59c1cc86cf9679496f555d425966438f5ee1d7",
+      "matches_saved_content": true,
+      "h1": "青森两日自驾｜弘前公园、津轻料理之夜、中みそ与砖仓美术馆",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "hirosaki.html",
+        "hirosaki-en.html",
+        "hirosaki-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "path": "index.html",
+      "checked_utc": "2026-12-04T22:41:31.670890+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 18619,
+      "sha256": "ef05b19329c761f899edcd7458d61713f6bbdb38f31f803cc973c1588572dca2",
+      "expected_sha256": "ef05b19329c761f899edcd7458d61713f6bbdb38f31f803cc973c1588572dca2",
+      "matches_saved_content": true,
+      "h1": "写真をめくるように、日本を旅しよう。",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "path": "prefectures.html",
+      "checked_utc": "2026-12-04T22:41:31.671471+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 7697,
+      "sha256": "0d98bb94b4efe1bfd1a31b95e10db310189a0add8c00171dbad0c4cf074d1997",
+      "expected_sha256": "0d98bb94b4efe1bfd1a31b95e10db310189a0add8c00171dbad0c4cf074d1997",
+      "matches_saved_content": true,
+      "h1": "47都道府県から旅先を探す",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "path": "en.html",
+      "checked_utc": "2026-12-04T22:41:31.673751+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 47408,
+      "sha256": "ffd18e02249f8236c668ca1ff6a57568aa8218c9a1f97060ceafbe981c90bf83",
+      "expected_sha256": "ffd18e02249f8236c668ca1ff6a57568aa8218c9a1f97060ceafbe981c90bf83",
+      "matches_saved_content": true,
+      "h1": "English | Explore Japan",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "path": "zh.html",
+      "checked_utc": "2026-12-04T22:41:31.674391+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 46044,
+      "sha256": "4959bbfde7b8f23c0eed1ff96d456bc1ac5617f2e88e92eae8f6d0162a133a88",
+      "expected_sha256": "4959bbfde7b8f23c0eed1ff96d456bc1ac5617f2e88e92eae8f6d0162a133a88",
+      "matches_saved_content": true,
+      "h1": "简体中文｜探索日本",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/hirosaki-castle-winter-20110115.webp",
+      "path": "assets/images/hirosaki-castle-winter-20110115.webp",
+      "checked_utc": "2026-12-04T22:41:31.677183+00:00",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 209712,
+      "sha256": "d2082bfc4f3132af07ae40999fb64cc414505104894f11ab4514235806838929",
+      "expected_sha256": "d2082bfc4f3132af07ae40999fb64cc414505104894f11ab4514235806838929",
+      "matches_saved_content": true,
+      "decoded_size": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/hirosaki-castle-winter-20110115.LICENSE.txt",
+      "path": "assets/images/hirosaki-castle-winter-20110115.LICENSE.txt",
+      "checked_utc": "2026-12-04T22:41:31.676355+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 1093,
+      "sha256": "ccdb6a624f9c9c957e5d3318750d0730afd50dd95b4b72335d94f2be066dd60f",
+      "expected_sha256": "ccdb6a624f9c9c957e5d3318750d0730afd50dd95b4b72335d94f2be066dd60f",
+      "matches_saved_content": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "path": "sitemap.xml",
+      "checked_utc": "2026-12-04T22:41:31.680039+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 9546,
+      "sha256": "ed2a1fb3ae66fbfd48fc28b14f8a3043ae504369e74eed00f0b5e38fac289272",
+      "expected_sha256": "ed2a1fb3ae66fbfd48fc28b14f8a3043ae504369e74eed00f0b5e38fac289272",
+      "matches_saved_content": true,
+      "sitemap_urls": 73
+    }
+  ],
+  "all_match": true,
+  "html_verified": 7,
+  "image_verified": 1,
+  "sitemap_verified": 1,
+  "base_commit": "4cc82f64d421e0bad1761499ef8b7ba6411cc356",
+  "initial_article_commit": "244d35a921ef3bde43308f0aca218259614719c5",
+  "final_article_commit": "1407ce15a7521b0505c4601dd8f8b92f8b21ca30",
+  "workflow_run": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47440161775",
+  "workflow_conclusion": "success",
+  "browser_checks": {
+    "ja": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html",
+      "lang": "ja",
+      "viewport": 1363,
+      "pageWidth": 1348,
+      "tables": 3,
+      "photo": {
+        "complete": true,
+        "width": 1600,
+        "height": 1200
+      },
+      "visual": "Header, introduction and archive photo displayed correctly."
+    },
+    "en": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html",
+      "lang": "en",
+      "photoLoaded": true
+    },
+    "zh": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html",
+      "lang": "zh-Hans",
+      "tables": 3
+    },
+    "anchor": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html#day2",
+      "headingVisible": true,
+      "headingTop": -0.3125,
+      "headingBottom": 52.265625,
+      "visual": "Day-two schedule including 09:00 checkout and 17:00 return displayed; all columns fit desktop width."
+    },
+    "mobile": {
+      "staticResponsiveChecks": true,
+      "actualMobileViewportVisualCheck": false
+    },
+    "actions": "Clicked JA → English → 简体中文 → 日本語 → 翌日の予定. Public JA result marked deliverable."
+  },
+  "validation": {
+    "status": "passed",
+    "html_pages": 7,
+    "internal_links_and_available_fragments": 277,
+    "new_primary_articles": 0,
+    "existing_primary_rewrites": 1,
+    "new_language_pages": 2,
+    "reciprocal_language_switch": true,
+    "canonical_hreflang_unique_titles": true,
+    "winter_closures_construction_and_30_hour_parking_checked": true,
+    "photo_unique_count": 1,
+    "photo_placements": 4,
+    "photo_dimensions": [
+      1600,
+      1200
+    ],
+    "photo_bytes": 209712,
+    "old_ledger_rows_unchanged": true,
+    "prefecture_coverage_unchanged": true,
+    "prefectures": 47,
+    "primary_articles": 52,
+    "sitemap_urls": 73,
+    "scope": "japantraveladdict/ only",
+    "responsive_css": "viewport; width100% image; wrapped navigation; scrollable tables; 520px breakpoint. Live visual check follows."
+  },
+  "counting_note": "7 changed HTML + one WebP + one LICENSE.txt + sitemap = 10 distinct URLs. One unique photo, four HTML placements.",
+  "initial_check": {
+    "checked_utc": "2026-12-04T22:38:39.193101+00:00",
+    "all_match": false,
+    "result": "Pages build was still running: old HTML and 404 on new paths. Only final matching content is counted as published."
+  }
+}

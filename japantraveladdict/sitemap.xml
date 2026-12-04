@@ -1,7 +1,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/matsumoto.html</loc>
@@ -21,11 +21,11 @@
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/en.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/zh.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/stay-regions.html</loc>
@@ -69,11 +69,11 @@
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/prefectures.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html</loc>
@@ -239,4 +239,24 @@
     <loc>https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html</loc>
     <lastmod>2026-12-04</lastmod>
   </url>
-<url><loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html</loc><lastmod>2026-12-04</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html</loc><lastmod>2026-12-04</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html</loc><lastmod>2026-12-04</lastmod></url></urlset>
+  <url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+</urlset>

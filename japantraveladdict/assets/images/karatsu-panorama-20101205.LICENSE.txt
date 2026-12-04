@@ -1,0 +1,12 @@
+Title: Karatsu Panorama
+Photographer: STA3816
+Photographed: 2010-12-05
+Source: https://commons.wikimedia.org/wiki/File:Karatsu_Panorama.jpg
+Original file: https://upload.wikimedia.org/wikipedia/commons/f/f6/Karatsu_Panorama.jpg
+Selected licence: Creative Commons Attribution-ShareAlike 3.0 Unported
+Licence: https://creativecommons.org/licenses/by-sa/3.0/
+Changes: resized from 2048x1148 to 1600x897 and converted to WebP (quality 82); no cropping or alteration of scenery.
+This WebP and any copyright in these modifications are offered under CC BY-SA 3.0 Unported. No additional restrictions. The photographer does not endorse this website.
+Checked: 2026-12-05
+Original SHA256: 3311285656c58878718e710b0f7d1a4e02a1352cf90720127fd80980d1c04cdd
+WebP SHA256: 79ae4fcdba19975fae6457cb29d825ff45f994022e34a2c7451e3641202f8c8c

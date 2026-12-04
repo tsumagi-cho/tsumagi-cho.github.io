@@ -3,7 +3,7 @@ prefecture,region,destination_article_count,slugs
 青森県,東北,1,hirosaki
 岩手県,東北,1,chusonji
 宮城県,東北,1,zuiganji
-秋田県,東北,1,kakunodate
+秋田県,東北,2,kakunodate;nikaho-honjo-drive
 山形県,東北,1,yamadera
 福島県,東北,1,tsurugajo
 茨城県,関東,1,kashima

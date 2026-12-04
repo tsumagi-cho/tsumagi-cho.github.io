@@ -1,0 +1,206 @@
+{
+  "checked_utc": "2026-12-04T18:37:43.307169+00:00",
+  "results": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html",
+      "path": "kenrokuen.html",
+      "checked_utc": "2026-12-04T18:37:36.427660+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 24330,
+      "sha256": "65f7aedb2683d3383dbd6d7a5e4ffd440e01105eb32ec43fb5533500448c719a",
+      "expected_sha256": "65f7aedb2683d3383dbd6d7a5e4ffd440e01105eb32ec43fb5533500448c719a",
+      "matches_saved_content": true,
+      "h1": "石川｜兼六園の朝と金沢おでんの夜、加賀料理とハントンライスの1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "kenrokuen.html",
+        "kenrokuen-en.html",
+        "kenrokuen-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html",
+      "path": "kenrokuen-en.html",
+      "checked_utc": "2026-12-04T18:37:36.428509+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 21484,
+      "sha256": "93eea4cb2dd68f2bff2c969c5bf57e0385b9e62ab39a6f05b31408587acaedef",
+      "expected_sha256": "93eea4cb2dd68f2bff2c969c5bf57e0385b9e62ab39a6f05b31408587acaedef",
+      "matches_saved_content": true,
+      "h1": "Kanazawa road trip: Kenrokuen mornings, Kaga cuisine and an oden night",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "kenrokuen.html",
+        "kenrokuen-en.html",
+        "kenrokuen-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html",
+      "path": "kenrokuen-zh.html",
+      "checked_utc": "2026-12-04T18:37:36.429542+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 19754,
+      "sha256": "551faac2305299ed1c95cf25a7fd7f747ba4e6f0fd88b6b1c90007c22c94bbc7",
+      "expected_sha256": "551faac2305299ed1c95cf25a7fd7f747ba4e6f0fd88b6b1c90007c22c94bbc7",
+      "matches_saved_content": true,
+      "h1": "石川金泽两日自驾｜兼六园清晨、加贺料理与关东煮之夜",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "kenrokuen.html",
+        "kenrokuen-en.html",
+        "kenrokuen-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "path": "index.html",
+      "checked_utc": "2026-12-04T18:37:36.430005+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 17004,
+      "sha256": "5c7360fc9ae2ccb18fcc0fa0a3ede62ceb905c3eabb6a9faed7d87a5a302a3bd",
+      "expected_sha256": "5c7360fc9ae2ccb18fcc0fa0a3ede62ceb905c3eabb6a9faed7d87a5a302a3bd",
+      "matches_saved_content": true,
+      "h1": "写真をめくるように、日本を旅しよう。",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "path": "prefectures.html",
+      "checked_utc": "2026-12-04T18:37:36.431631+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 7633,
+      "sha256": "6eeefbe171a42ac008fe8f3df2177ee6c68f03c414e24e1c97a4f950044c7a4d",
+      "expected_sha256": "6eeefbe171a42ac008fe8f3df2177ee6c68f03c414e24e1c97a4f950044c7a4d",
+      "matches_saved_content": true,
+      "h1": "47都道府県から旅先を探す",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "path": "en.html",
+      "checked_utc": "2026-12-04T18:37:36.433341+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 47095,
+      "sha256": "44a95e683050f669e53123cb8d3e5cd077e9284e4292351e90d2a02cc184dcba",
+      "expected_sha256": "44a95e683050f669e53123cb8d3e5cd077e9284e4292351e90d2a02cc184dcba",
+      "matches_saved_content": true,
+      "h1": "English | Explore Japan",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "path": "zh.html",
+      "checked_utc": "2026-12-04T18:37:36.432661+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 45735,
+      "sha256": "791653295f86a0622d0d895f9627656c6176784fc326e3cdcbf60e9bcbdf1def",
+      "expected_sha256": "791653295f86a0622d0d895f9627656c6176784fc326e3cdcbf60e9bcbdf1def",
+      "matches_saved_content": true,
+      "h1": "简体中文｜探索日本",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kanazawa-station-20121208.webp",
+      "path": "assets/images/kanazawa-station-20121208.webp",
+      "checked_utc": "2026-12-04T18:37:36.434469+00:00",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 62388,
+      "sha256": "210d986a3bb3739e6f52f65f0089835c3aec7f86322d62aac2778ce146c6dbe1",
+      "expected_sha256": "210d986a3bb3739e6f52f65f0089835c3aec7f86322d62aac2778ce146c6dbe1",
+      "matches_saved_content": true,
+      "decoded_size": [
+        1600,
+        569
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kanazawa-station-20121208.LICENSE.txt",
+      "path": "assets/images/kanazawa-station-20121208.LICENSE.txt",
+      "checked_utc": "2026-12-04T18:37:36.434254+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 845,
+      "sha256": "c71be09e376a37580450c399f25f61a8964170521919f7b2ea361d2de997cb26",
+      "expected_sha256": "c71be09e376a37580450c399f25f61a8964170521919f7b2ea361d2de997cb26",
+      "matches_saved_content": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "path": "sitemap.xml",
+      "checked_utc": "2026-12-04T18:37:36.436501+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 9085,
+      "sha256": "ec910ab5986f218598e666a6e5ffe318a02dfd979f88e0c3798432cc85b08398",
+      "expected_sha256": "ec910ab5986f218598e666a6e5ffe318a02dfd979f88e0c3798432cc85b08398",
+      "matches_saved_content": true,
+      "sitemap_urls": 69
+    }
+  ],
+  "all_match": true,
+  "html_verified": 7,
+  "image_verified": 1,
+  "sitemap_verified": 1,
+  "article_commit": "c29596e405645b5e59bc88d634376a40e77c7b50",
+  "base_commit": "7aad1370ae6b429621274acd887e1344cb8ef51d",
+  "workflow_run": 47399526917,
+  "workflow_conclusion": "success",
+  "browser_checks": {
+    "japanese": true,
+    "english": true,
+    "simplified_chinese": true,
+    "language_switch_observed": true,
+    "day2_anchor": true,
+    "desktop_screenshot_header": true,
+    "desktop_screenshot_timetable": true,
+    "viewport": 1363,
+    "pageWidth": 1348,
+    "photoLoaded": true,
+    "photoWidth": 1600,
+    "tables": 3,
+    "mobile_visual_check": false,
+    "deliverable": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html#day2"
+  },
+  "counting_note": "7 HTML + WebP + LICENSE.txt + sitemap = 10 distinct public URLs. One unique image used on four HTML pages, counted once.",
+  "initial_check": {
+    "checked_utc": "2026-12-04T18:36:58.659779+00:00",
+    "all_match": false,
+    "outcome": "Pages build in progress: old HTML and sitemap, new language/image URLs returned 404. Rechecked after successful deployment; all ten URLs now match saved bytes."
+  }
+}

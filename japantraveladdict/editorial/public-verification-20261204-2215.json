@@ -1,0 +1,218 @@
+{
+  "checked_utc": "2026-12-04T13:32:34.676254+00:00",
+  "results": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html",
+      "path": "miyajima-hiroshima-drive.html",
+      "checked_utc": "2026-12-04T13:32:29.002298+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 21262,
+      "sha256": "a0d1bb3f1d1aaa99da8af876bed9b39cb1fc731d002c91f798bf8cfdfbad3388",
+      "expected_sha256": "a0d1bb3f1d1aaa99da8af876bed9b39cb1fc731d002c91f798bf8cfdfbad3388",
+      "matches_saved_content": true,
+      "h1": "広島｜宮島の朝と広島市泊、穴子・牡蠣・お好み焼きの1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "miyajima-hiroshima-drive.html",
+        "miyajima-hiroshima-drive-en.html",
+        "miyajima-hiroshima-drive-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html",
+      "path": "miyajima-hiroshima-drive-en.html",
+      "checked_utc": "2026-12-04T13:32:29.003252+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 17901,
+      "sha256": "f9f5847b256ad73b52647223cdef1654243357390aa985ca77a39a4d2a753869",
+      "expected_sha256": "f9f5847b256ad73b52647223cdef1654243357390aa985ca77a39a4d2a753869",
+      "matches_saved_content": true,
+      "h1": "Hiroshima road trip: Miyajima morning, city night and local food",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "miyajima-hiroshima-drive.html",
+        "miyajima-hiroshima-drive-en.html",
+        "miyajima-hiroshima-drive-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html",
+      "path": "miyajima-hiroshima-drive-zh.html",
+      "checked_utc": "2026-12-04T13:32:29.003632+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 17168,
+      "sha256": "1bf40ce9b7af7517d9b773fda659aa99bc71a54eb0c5afe51fad11a99e39433d",
+      "expected_sha256": "1bf40ce9b7af7517d9b773fda659aa99bc71a54eb0c5afe51fad11a99e39433d",
+      "matches_saved_content": true,
+      "h1": "广岛两日自驾｜宫岛清晨、广岛市住宿与穴子牡蛎美食",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "miyajima-hiroshima-drive.html",
+        "miyajima-hiroshima-drive-en.html",
+        "miyajima-hiroshima-drive-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "path": "index.html",
+      "checked_utc": "2026-12-04T13:32:29.004084+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 14743,
+      "sha256": "116cb728c3ab1cf9ac81985e4a24326966f8be10ca00e7708071bfc595ccfa7f",
+      "expected_sha256": "116cb728c3ab1cf9ac81985e4a24326966f8be10ca00e7708071bfc595ccfa7f",
+      "matches_saved_content": true,
+      "h1": "写真をめくるように、日本を旅しよう。",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "path": "prefectures.html",
+      "checked_utc": "2026-12-04T13:32:29.005247+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 7531,
+      "sha256": "975dad14ce05713569bca6df64f7f47be910c138b319e06f2734e306563ecd5c",
+      "expected_sha256": "975dad14ce05713569bca6df64f7f47be910c138b319e06f2734e306563ecd5c",
+      "matches_saved_content": true,
+      "h1": "47都道府県から旅先を探す",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shukkeien.html",
+      "path": "shukkeien.html",
+      "checked_utc": "2026-12-04T13:32:29.005683+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 9571,
+      "sha256": "e6618af2ef20bcebfb4292aedd4f6e67257605c80f3a74fd213dae4558d0c775",
+      "expected_sha256": "e6618af2ef20bcebfb4292aedd4f6e67257605c80f3a74fd213dae4558d0c775",
+      "matches_saved_content": true,
+      "h1": "広島｜縮景園、朝の庭園散策と街なかの半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/shukkeien.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "path": "en.html",
+      "checked_utc": "2026-12-04T13:32:29.007203+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 46566,
+      "sha256": "69271354685789c9ef22d91f0b845d081fee7d9a0c8510c2ea0cc68caf27de1c",
+      "expected_sha256": "69271354685789c9ef22d91f0b845d081fee7d9a0c8510c2ea0cc68caf27de1c",
+      "matches_saved_content": true,
+      "h1": "English | Explore Japan",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "path": "zh.html",
+      "checked_utc": "2026-12-04T13:32:29.008696+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 45232,
+      "sha256": "52553650fa0872f9e899e6357714a7e1614f22b3ac9a4a2009c25cba9cade6ca",
+      "expected_sha256": "52553650fa0872f9e899e6357714a7e1614f22b3ac9a4a2009c25cba9cade6ca",
+      "matches_saved_content": true,
+      "h1": "简体中文｜探索日本",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/miyajima-ferry-20140707.webp",
+      "path": "assets/images/miyajima-ferry-20140707.webp",
+      "checked_utc": "2026-12-04T13:32:29.009635+00:00",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 62744,
+      "sha256": "a0cea80cffe74c81f1f6f5c727a97dee3c89648aa230e937ac0d4c355ee22c02",
+      "expected_sha256": "a0cea80cffe74c81f1f6f5c727a97dee3c89648aa230e937ac0d4c355ee22c02",
+      "matches_saved_content": true,
+      "decoded_size": [
+        1600,
+        901
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "path": "sitemap.xml",
+      "checked_utc": "2026-12-04T13:32:29.009945+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 8229,
+      "sha256": "c08bd3afb8c653dabb1d8508cb2a59f39beeb363601f9faed4371951395a558a",
+      "expected_sha256": "c08bd3afb8c653dabb1d8508cb2a59f39beeb363601f9faed4371951395a558a",
+      "matches_saved_content": true,
+      "sitemap_urls": 63
+    }
+  ],
+  "all_match": true,
+  "html_verified": 8,
+  "image_verified": 1,
+  "sitemap_verified": 1,
+  "article_commit": "4e5e792e38f37d0f214b802976efc2c9bdbfa549",
+  "measured_work": {
+    "started_utc": "2026-12-04T13:13:49.718Z",
+    "ended_utc": "2026-12-04T13:34:39.624Z",
+    "started_jst": "2026-12-04 22:13:49.718 JST",
+    "ended_jst": "2026-12-04 22:34:39.624 JST",
+    "elapsed_seconds": 1249.906
+  },
+  "static_validation": {
+    "status": "passed",
+    "html_pages_checked": 8,
+    "new_language_pages": 3,
+    "internal_links_and_available_fragments_checked": 267,
+    "language_switches_reciprocal": true,
+    "new_titles_unique": true,
+    "canonical_hreflang_valid": true,
+    "image_credit_all_4_placements": true,
+    "image_bytes": 62744,
+    "image_dimensions": [
+      1600,
+      901
+    ],
+    "other_prefecture_rows_unchanged": true,
+    "existing_ledger_rows_unchanged": true,
+    "prefectures": 47,
+    "primary_articles": 52,
+    "html_sitemap_urls": 63,
+    "scope": "japantraveladdict/ only",
+    "responsive_structure": "Static responsive CSS checked. Desktop screenshot inspected, 1363px viewport, 1348px page, photo loaded. Mobile-width screenshot not taken.",
+    "browser_language_switches": "JA → EN → ZH → JA and day1 anchor verified"
+  },
+  "browser_verification": "Japanese, English, Simplified Chinese language switches and Japanese day-one anchor clicked; desktop screenshot inspected; photo naturalWidth1600 and complete; viewport1363/page1348 with no page horizontal overflow; mobile width screenshot not taken",
+  "scope": "japantraveladdict/ only"
+}

@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-04",
+  "start_jst": "2026-12-04 18:12:29 JST",
+  "end_jst": "2026-12-04 18:30:02 JST",
+  "measured_seconds": 1053.014,
+  "content_commit": "7039c74afe88980ef9161cf63b0fdf0449a5944b",
+  "scope": "japantraveladdict/",
+  "deployment": {
+    "id": 47306716222,
+    "sha": "7039c74afe88980ef9161cf63b0fdf0449a5944b",
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47306716222",
+    "updated": "2026-12-04T09:28:23Z"
+  },
+  "public_checks": [
+    {
+      "path": "japantraveladdict/fukushuen.html",
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html",
+      "status": 200,
+      "matches": true,
+      "bytes": 25539,
+      "sha256": "0d2723633fbaf1889f1d80a879fd4e18e435461392b700c5b97049334b81dd84",
+      "checked_utc": "2026-12-04T09:29:01.890021+00:00",
+      "last_modified": "Fri, 04 Dec 2026 09:28:17 GMT"
+    },
+    {
+      "path": "japantraveladdict/en.html",
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "status": 200,
+      "matches": true,
+      "bytes": 22257,
+      "sha256": "d1f58ac2b6bd377e03860eaaa9fc391b8dbc7583842c1f299f0557f2f338b39f",
+      "checked_utc": "2026-12-04T09:29:01.913681+00:00",
+      "last_modified": "Fri, 04 Dec 2026 09:28:17 GMT"
+    },
+    {
+      "path": "japantraveladdict/zh.html",
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "status": 200,
+      "matches": true,
+      "bytes": 22127,
+      "sha256": "57ec627de86d33275ff9b862b2d661d1cbe5ebf027ebb25c171b908eef162148",
+      "checked_utc": "2026-12-04T09:29:01.866190+00:00",
+      "last_modified": "Fri, 04 Dec 2026 09:28:17 GMT"
+    },
+    {
+      "path": "japantraveladdict/index.html",
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "status": 200,
+      "matches": true,
+      "bytes": 11899,
+      "sha256": "ec927b35f408719dbc1961b5b04ed0875a7d6414214835f14f53352e28fe4d14",
+      "checked_utc": "2026-12-04T09:29:01.921956+00:00",
+      "last_modified": "Fri, 04 Dec 2026 09:28:17 GMT"
+    },
+    {
+      "path": "japantraveladdict/prefectures.html",
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "status": 200,
+      "matches": true,
+      "bytes": 7337,
+      "sha256": "9bf32f7785a1041093685fd1b8ba854f2ae001b43f040fd891bc35beee9d734d",
+      "checked_utc": "2026-12-04T09:29:01.815673+00:00",
+      "last_modified": "Fri, 04 Dec 2026 09:28:17 GMT"
+    },
+    {
+      "path": "japantraveladdict/assets/images/senaga-coast-20250116.webp",
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/senaga-coast-20250116.webp",
+      "status": 200,
+      "matches": true,
+      "bytes": 222420,
+      "sha256": "43cc1bea68eb09c278ad1a6b03b7b6ce5795845e45bd8b411f33f7c6383159be",
+      "checked_utc": "2026-12-04T09:29:01.953641+00:00",
+      "last_modified": "Fri, 04 Dec 2026 09:28:17 GMT",
+      "decoded_size": [
+        1200,
+        900
+      ]
+    }
+  ],
+  "sitemap": {
+    "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+    "status": 200,
+    "matches": true,
+    "sha256": "e2dfcaab1d0eb2eb29a4edd62bdfb245f7a9464608b857552b2a82a366a9b272",
+    "urls": 57
+  },
+  "validation": {
+    "checked_html": 5,
+    "counts": {
+      "japantraveladdict/fukushuen.html": {
+        "h1": 1,
+        "main": 1,
+        "tables": 2,
+        "photos": 1
+      },
+      "japantraveladdict/en.html": {
+        "h1": 1,
+        "main": 1,
+        "tables": 2,
+        "photos": 1
+      },
+      "japantraveladdict/zh.html": {
+        "h1": 1,
+        "main": 1,
+        "tables": 2,
+        "photos": 1
+      },
+      "japantraveladdict/index.html": {
+        "h1": 1,
+        "main": 1,
+        "tables": 0,
+        "photos": 1
+      },
+      "japantraveladdict/prefectures.html": {
+        "h1": 1,
+        "main": 1,
+        "tables": 0,
+        "photos": 0
+      }
+    },
+    "prefectures": 47,
+    "destination_articles": 50,
+    "sitemap_urls": 57,
+    "new_destination_articles": 0,
+    "unique_new_images": 1,
+    "image_placements": 4,
+    "issues": []
+  }
+}

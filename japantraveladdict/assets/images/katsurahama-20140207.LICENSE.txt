@@ -1,0 +1,12 @@
+Title: Katsurahama
+Photographer: Tzu-hsun, Hsu
+Photographed: 2014-02-07 15:40:09
+Source: https://commons.wikimedia.org/wiki/File:Katsurahama.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/a/a0/Katsurahama.jpg
+Licence: Creative Commons Attribution-ShareAlike 4.0 International
+Licence URL: https://creativecommons.org/licenses/by-sa/4.0/
+Changes: resized from 3264x1840 to 1600x902 and converted to WebP (quality 82). No crop, colour adjustment or scenery changes. EXIF not carried over.
+This WebP and any copyright in its modifications are offered under CC BY-SA 4.0. No additional restrictions. The photographer does not endorse this site.
+Checked: 2026-12-05
+Original SHA256: 2342e846128de6e1de40d44a1ccdc28f2b348099258f725d409b0ad5977fe6e8
+WebP SHA256: 0f446fc4879ceb1763f2fc16f8ccc7bcdf8f9556c720b7d81d5b73329e7e5a48

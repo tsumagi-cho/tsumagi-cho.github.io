@@ -1,0 +1,196 @@
+{
+  "checked_utc": "2026-12-04T17:29:03.335176+00:00",
+  "results": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html",
+      "path": "kochi-castle.html",
+      "checked_utc": "2026-12-04T17:28:53.009991+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 20706,
+      "sha256": "d706db1aee98d76c2055e140cca3be799745b844fa7c66631d2738e075885ef0",
+      "expected_sha256": "d706db1aee98d76c2055e140cca3be799745b844fa7c66631d2738e075885ef0",
+      "matches_saved_content": true,
+      "h1": "高知｜桂浜の朝と高知市の夜、城と庭園を巡る1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "kochi-castle.html",
+        "kochi-castle-en.html",
+        "kochi-castle-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html",
+      "path": "kochi-castle-en.html",
+      "checked_utc": "2026-12-04T17:28:53.010969+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 17497,
+      "sha256": "20b576055e73fb7cc868851d2ede700e45d6231ccdd221d8cc6977ec4acd673a",
+      "expected_sha256": "20b576055e73fb7cc868851d2ede700e45d6231ccdd221d8cc6977ec4acd673a",
+      "matches_saved_content": true,
+      "h1": "Kochi road trip: Katsurahama mornings, local-food nights and castle gardens",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "kochi-castle.html",
+        "kochi-castle-en.html",
+        "kochi-castle-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html",
+      "path": "kochi-castle-zh.html",
+      "checked_utc": "2026-12-04T17:28:53.011575+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 16776,
+      "sha256": "13e6cde8800f28e21d8dcd0739fd9a33c34824a99b82d0b04f6c0689e3086d51",
+      "expected_sha256": "13e6cde8800f28e21d8dcd0739fd9a33c34824a99b82d0b04f6c0689e3086d51",
+      "matches_saved_content": true,
+      "h1": "高知两日自驾｜桂滨清晨、土佐料理之夜与城堡庭园",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "kochi-castle.html",
+        "kochi-castle-en.html",
+        "kochi-castle-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "path": "index.html",
+      "checked_utc": "2026-12-04T17:28:53.012369+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 16287,
+      "sha256": "5382937f356fb9209a073162253389f575275fbf51753c88def79c870700f3b6",
+      "expected_sha256": "5382937f356fb9209a073162253389f575275fbf51753c88def79c870700f3b6",
+      "matches_saved_content": true,
+      "h1": "写真をめくるように、日本を旅しよう。",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "path": "prefectures.html",
+      "checked_utc": "2026-12-04T17:28:53.012782+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 7598,
+      "sha256": "120360d7495db147992a03586d7ed335b3a3518cc31400770f21312a01d61864",
+      "expected_sha256": "120360d7495db147992a03586d7ed335b3a3518cc31400770f21312a01d61864",
+      "matches_saved_content": true,
+      "h1": "47都道府県から旅先を探す",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "path": "en.html",
+      "checked_utc": "2026-12-04T17:28:53.014154+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 46926,
+      "sha256": "90882e252282afd13a4d4548e921b068cfa1dffe6a231ae53ae7eed47c5e0574",
+      "expected_sha256": "90882e252282afd13a4d4548e921b068cfa1dffe6a231ae53ae7eed47c5e0574",
+      "matches_saved_content": true,
+      "h1": "English | Explore Japan",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "path": "zh.html",
+      "checked_utc": "2026-12-04T17:28:53.014588+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 45569,
+      "sha256": "2e8b7bb5486df2c820da13c7c85a6b4a6abe7e53d9cd3392c13fd4c194c023c6",
+      "expected_sha256": "2e8b7bb5486df2c820da13c7c85a6b4a6abe7e53d9cd3392c13fd4c194c023c6",
+      "matches_saved_content": true,
+      "h1": "简体中文｜探索日本",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/katsurahama-20140207.webp",
+      "path": "assets/images/katsurahama-20140207.webp",
+      "checked_utc": "2026-12-04T17:28:53.020185+00:00",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 111444,
+      "sha256": "0f446fc4879ceb1763f2fc16f8ccc7bcdf8f9556c720b7d81d5b73329e7e5a48",
+      "expected_sha256": "0f446fc4879ceb1763f2fc16f8ccc7bcdf8f9556c720b7d81d5b73329e7e5a48",
+      "matches_saved_content": true,
+      "decoded_size": [
+        1600,
+        902
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/katsurahama-20140207.LICENSE.txt",
+      "path": "assets/images/katsurahama-20140207.LICENSE.txt",
+      "checked_utc": "2026-12-04T17:28:53.021119+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 835,
+      "sha256": "989e6a0eddd98e1190c6d29e6ecc8c19498fcbf7ac9ebcdf62824f2f4e8d2456",
+      "expected_sha256": "989e6a0eddd98e1190c6d29e6ecc8c19498fcbf7ac9ebcdf62824f2f4e8d2456",
+      "matches_saved_content": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "path": "sitemap.xml",
+      "checked_utc": "2026-12-04T17:28:53.021957+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 8821,
+      "sha256": "6467e0678e27acd9561bd63f9b9bbe39d3ae0f79f642245035c5ee089bb2fde3",
+      "expected_sha256": "6467e0678e27acd9561bd63f9b9bbe39d3ae0f79f642245035c5ee089bb2fde3",
+      "matches_saved_content": true,
+      "sitemap_urls": 67
+    }
+  ],
+  "all_match": true,
+  "html_verified": 7,
+  "image_verified": 1,
+  "sitemap_verified": 1,
+  "article_commit": "c9ab11caeeb78703cc1934071394e35e5165dd76",
+  "base_commit": "b5a4ac2776703b166455eabcc062322184b566f7",
+  "workflow_run": 47387370639,
+  "workflow_conclusion": "success",
+  "browser_checks": {
+    "checked": true,
+    "navigation": "JA → EN → ZH → JA; day2 anchor clicked",
+    "visual": "Japanese header/photo and day2 table; Chinese header/photo inspected",
+    "viewport": 1363,
+    "pageWidth": 1348,
+    "photoLoaded": true,
+    "photoWidth": 1600,
+    "tables": 3,
+    "mobile": "Responsive CSS checked statically; mobile viewport screenshot not taken"
+  },
+  "counting_note": "7 HTML + WebP + LICENSE.txt + sitemap = 10 distinct public URLs. One photo used four times, counted once."
+}

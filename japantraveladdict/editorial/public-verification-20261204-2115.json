@@ -1,0 +1,255 @@
+{
+  "run": "2026-12-04T21:15:00+09:00",
+  "timing": {
+    "start_utc": "2026-12-04T12:15:58.207Z",
+    "end_utc": "2026-12-04T12:35:45.267Z",
+    "start_jst": "2026-12-04 21:15:58.207",
+    "end_jst": "2026-12-04 21:35:45.267",
+    "elapsed_seconds": 1187.06,
+    "base_sha": "1ef0d38f7ec205ed1b34335d1a63fd6e36076cfb",
+    "content_sha": "6cf651dbef7374eb0a15f04e37e03b7fe615a733",
+    "pages_run_url": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47335332938",
+    "pages_conclusion": "success",
+    "browser": {
+      "ja_url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html",
+      "en_url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html",
+      "zh_url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html",
+      "interactions": [
+        "Japanese published page loaded",
+        "Initial photo and header screenshot inspected",
+        "Day1 anchor clicked and timetable screenshot inspected",
+        "English link navigated",
+        "Simplified Chinese link navigated",
+        "Returned to Japanese via header"
+      ],
+      "desktop_visual": "passed; photo and table readable, no overlap observed",
+      "mobile_visual": "not tested; responsive CSS structure checked"
+    },
+    "site_html": 60
+  },
+  "counts": {
+    "new_articles": 1,
+    "new_language_versions": 2,
+    "improved_existing_primary_articles": 0,
+    "supporting_html_updates": 5,
+    "unique_saved_paths": 15,
+    "public_html_verified": 8,
+    "new_images_selected": 1,
+    "images_processed": 1,
+    "unique_images_published": 1,
+    "image_html_placements": 4,
+    "public_image_verified": 1,
+    "current_work_unreflected": 0,
+    "prefectures": 47,
+    "destination_articles": 51,
+    "site_html_pages": 60,
+    "sitemap_urls": 60
+  },
+  "verification": {
+    "checked_utc": "2026-12-04T12:34:05.909695+00:00",
+    "results": [
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html",
+        "path": "nikaho-honjo-drive.html",
+        "checked_utc": "2026-12-04T12:33:56.969362+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 18900,
+        "sha256": "414a6f47a22d0127f45be11933b1b6e411ec0fc7d0ddcbae33a2107a4845c4fe",
+        "expected_sha256": "414a6f47a22d0127f45be11933b1b6e411ec0fc7d0ddcbae33a2107a4845c4fe",
+        "matches_saved_content": true,
+        "h1": "秋田｜にかほの朝と本荘の夜、発酵料理と地魚の1泊2日車旅",
+        "lang": "ja",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html"
+        ],
+        "tables": 3,
+        "language_links": [
+          "nikaho-honjo-drive.html",
+          "nikaho-honjo-drive-en.html",
+          "nikaho-honjo-drive-zh.html"
+        ],
+        "photo_attribution_present": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html",
+        "path": "nikaho-honjo-drive-en.html",
+        "checked_utc": "2026-12-04T12:33:56.970259+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 15299,
+        "sha256": "97bcc78a1f27249341eaffae20d53d2932a09a03d09fd2235932d97ccf3856ce",
+        "expected_sha256": "97bcc78a1f27249341eaffae20d53d2932a09a03d09fd2235932d97ccf3856ce",
+        "matches_saved_content": true,
+        "h1": "Akita coast road trip: Nikaho mornings and a night in Honjo",
+        "lang": "en",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html"
+        ],
+        "tables": 3,
+        "language_links": [
+          "nikaho-honjo-drive.html",
+          "nikaho-honjo-drive-en.html",
+          "nikaho-honjo-drive-zh.html"
+        ],
+        "photo_attribution_present": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html",
+        "path": "nikaho-honjo-drive-zh.html",
+        "checked_utc": "2026-12-04T12:33:56.971025+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 15258,
+        "sha256": "bb0eacbeb5b2978cb5bbf35034a38996e750f6a6b2c625f5a065b06c78a20592",
+        "expected_sha256": "bb0eacbeb5b2978cb5bbf35034a38996e750f6a6b2c625f5a065b06c78a20592",
+        "matches_saved_content": true,
+        "h1": "秋田两日自驾｜仁贺保的清晨、本庄的夜晚与当地美食",
+        "lang": "zh-Hans",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html"
+        ],
+        "tables": 3,
+        "language_links": [
+          "nikaho-honjo-drive.html",
+          "nikaho-honjo-drive-en.html",
+          "nikaho-honjo-drive-zh.html"
+        ],
+        "photo_attribution_present": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+        "path": "index.html",
+        "checked_utc": "2026-12-04T12:33:56.971834+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 13790,
+        "sha256": "7274c25dfe5e25ba0f635380cc98bf7bd4d96c61fe98c2b1c47812236f92115d",
+        "expected_sha256": "7274c25dfe5e25ba0f635380cc98bf7bd4d96c61fe98c2b1c47812236f92115d",
+        "matches_saved_content": true,
+        "h1": "写真をめくるように、日本を旅しよう。",
+        "lang": "ja",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/"
+        ]
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+        "path": "prefectures.html",
+        "checked_utc": "2026-12-04T12:33:56.972984+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7457,
+        "sha256": "27c17c2befb4ffb05d00dab84c588f337fd95351f7ce035cfb92b6b1e749d41a",
+        "expected_sha256": "27c17c2befb4ffb05d00dab84c588f337fd95351f7ce035cfb92b6b1e749d41a",
+        "matches_saved_content": true,
+        "h1": "47都道府県から旅先を探す",
+        "lang": "ja",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+        ]
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/kakunodate.html",
+        "path": "kakunodate.html",
+        "checked_utc": "2026-12-04T12:33:56.975408+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 8394,
+        "sha256": "1b5ff5214b048246fbdf12ecf6e877b77f30ebcf4b743eb2e6dc4e7069bdf249",
+        "expected_sha256": "1b5ff5214b048246fbdf12ecf6e877b77f30ebcf4b743eb2e6dc4e7069bdf249",
+        "matches_saved_content": true,
+        "h1": "秋田｜角館、黒板塀と武家屋敷の町を歩く",
+        "lang": "ja",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/kakunodate.html"
+        ]
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+        "path": "en.html",
+        "checked_utc": "2026-12-04T12:33:56.975132+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 46066,
+        "sha256": "d81f64ae5d4ffb607fa7a5938688cfac01e05c008693aa6488f716a8b9619467",
+        "expected_sha256": "d81f64ae5d4ffb607fa7a5938688cfac01e05c008693aa6488f716a8b9619467",
+        "matches_saved_content": true,
+        "h1": "English | Explore Japan",
+        "lang": "en",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+        ]
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+        "path": "zh.html",
+        "checked_utc": "2026-12-04T12:33:56.977101+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44781,
+        "sha256": "5a759cd005f3879df3c05da3044dc1f407490aa0fae717f186aa04bd56392a3c",
+        "expected_sha256": "5a759cd005f3879df3c05da3044dc1f407490aa0fae717f186aa04bd56392a3c",
+        "matches_saved_content": true,
+        "h1": "简体中文｜探索日本",
+        "lang": "zh-Hans",
+        "canonical": [
+          "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+        ]
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kisakata-kujukushima-20110717.webp",
+        "path": "assets/images/kisakata-kujukushima-20110717.webp",
+        "checked_utc": "2026-12-04T12:33:56.978593+00:00",
+        "status": 200,
+        "content_type": "image/webp",
+        "bytes": 206574,
+        "sha256": "6b78803b90fb910ac0359e68f41a86efc0bf664e656476d5b958b5727e078c45",
+        "expected_sha256": "6b78803b90fb910ac0359e68f41a86efc0bf664e656476d5b958b5727e078c45",
+        "matches_saved_content": true,
+        "decoded_size": [
+          1600,
+          1067
+        ]
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+        "path": "sitemap.xml",
+        "checked_utc": "2026-12-04T12:33:56.978965+00:00",
+        "status": 200,
+        "content_type": "application/xml",
+        "bytes": 7879,
+        "sha256": "17bdc3badcd84fef70e8974f96bc825bf6671a4b70bf1db33606997d099747ba",
+        "expected_sha256": "17bdc3badcd84fef70e8974f96bc825bf6671a4b70bf1db33606997d099747ba",
+        "matches_saved_content": true,
+        "sitemap_urls": 60
+      }
+    ],
+    "all_match": true,
+    "html_verified": 8,
+    "image_verified": 1,
+    "sitemap_verified": 1
+  },
+  "validation": {
+    "new_primary_articles": 1,
+    "new_language_versions": 2,
+    "substantive_existing_article_improvements": 0,
+    "supporting_html_changes": 5,
+    "public_html_new_or_updated": 8,
+    "text_files_saved_initial": 12,
+    "image_assets_saved": 1,
+    "prefectures": 47,
+    "destination_articles": 51,
+    "site_html_pages": 60,
+    "sitemap_urls": 60,
+    "image_selected": 1,
+    "image_processed": 1,
+    "image_html_placements": 4,
+    "validation": "passed",
+    "internal_links_checked": 254,
+    "all_new_internal_targets_and_available_fragments_valid": true,
+    "image_attribution_4_html": true,
+    "unchanged_other_prefecture_and_image_rows": true,
+    "responsive_structure": "viewport, width100% photo, flex wrapping, local horizontal table scroll, 520px media query; mobile-width screenshot not tested"
+  }
+}

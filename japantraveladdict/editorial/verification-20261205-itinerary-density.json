@@ -1,0 +1,1641 @@
+{
+  "checked_utc": "2026-12-04T23:24:06.766095+00:00",
+  "all_requests_successful": true,
+  "all_changed_html_matches": true,
+  "html_urls_checked": 73,
+  "html_http200": 73,
+  "changed_html_verified": 13,
+  "retained_images_verified": 10,
+  "sitemap_urls": 73,
+  "results": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "checked_utc": "2026-12-04T23:24:06.765208+00:00",
+      "status": 200,
+      "bytes": 18706,
+      "sha256": "821c54fab5cf169cb82bda3b06bc90a6c30059412bf1c1302b0e85c1250db59b",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "写真をめくるように、日本を旅しよう。",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/matsumoto.html",
+      "checked_utc": "2026-12-04T23:21:45.939540+00:00",
+      "status": 200,
+      "bytes": 8484,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a946e6decc5de42ffd001cc3f71fa54ab590190b03b72ce8666fb34f81576e10",
+      "kind": "html",
+      "h1": "長野｜松本城から始める城下町旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/matsumoto.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html",
+      "checked_utc": "2026-12-04T23:21:45.940088+00:00",
+      "status": 200,
+      "bytes": 7139,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d89d36f3c1363262e6a586d3dca5bf485dc58d83027a98167e802c92c28b5d15",
+      "kind": "html",
+      "h1": "静岡｜静岡県立美術館",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html",
+      "checked_utc": "2026-12-04T23:21:45.940633+00:00",
+      "status": 200,
+      "bytes": 8154,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9958ca9b326df1eee33a8a146072b3d6d6fa898f064b1edd78d704c3c656755e",
+      "kind": "html",
+      "h1": "滋賀｜早朝発・1泊2日ドライブ",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/stay.html",
+      "checked_utc": "2026-12-04T23:21:45.941196+00:00",
+      "status": 200,
+      "bytes": 4715,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ade6cb18762ab4d238268e8d3f8c969c1d653475fb185252f7701c3628847822",
+      "kind": "html",
+      "h1": "宿泊エリアガイド",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/stay.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "checked_utc": "2026-12-04T23:21:45.941667+00:00",
+      "status": 200,
+      "bytes": 47408,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ffd18e02249f8236c668ca1ff6a57568aa8218c9a1f97060ceafbe981c90bf83",
+      "kind": "html",
+      "h1": "English | Explore Japan",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+      ],
+      "tables": 6
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "checked_utc": "2026-12-04T23:21:45.942628+00:00",
+      "status": 200,
+      "bytes": 46044,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "4959bbfde7b8f23c0eed1ff96d456bc1ac5617f2e88e92eae8f6d0162a133a88",
+      "kind": "html",
+      "h1": "简体中文｜探索日本",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+      ],
+      "tables": 6
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/stay-regions.html",
+      "checked_utc": "2026-12-04T23:21:45.943236+00:00",
+      "status": 200,
+      "bytes": 4812,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a5779db051415e784a9a11cc48ec4f20efc04438a7bf195dcf2b243f6e59bd64",
+      "kind": "html",
+      "h1": "泊まる町の選び方｜福井・滋賀・奈良",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/stay-regions.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/policy.html",
+      "checked_utc": "2026-12-04T23:21:45.945498+00:00",
+      "status": 200,
+      "bytes": 3192,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "f55f50df28e1d6ee782f440676e17340440a2fa973796160c9b18cac9d1d87fc",
+      "kind": "html",
+      "h1": "運営・広告掲載ポリシー",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/policy.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html",
+      "checked_utc": "2026-12-04T23:21:45.946641+00:00",
+      "status": 200,
+      "bytes": 5951,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "5c84e9853bf8cff0f96cec72c158fb3db8613a6fb332108d42c0036ba77209c2",
+      "kind": "html",
+      "h1": "奈良｜法隆寺・依水園",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shiga-gardens.html",
+      "checked_utc": "2026-12-04T23:21:52.491039+00:00",
+      "status": 200,
+      "bytes": 4157,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c64f801b2c51a3a47b74c33c760519da84dc4899c0f40d02f79d32c993c77853",
+      "kind": "html",
+      "h1": "滋賀｜玄宮園・八幡堀・佐川美術館（ゆったりコース）",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/shiga-gardens.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html",
+      "checked_utc": "2026-12-04T23:21:52.491941+00:00",
+      "status": 200,
+      "bytes": 10329,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "af681280a11e287c87e2e27ee15e78b0fd1f986a4dccac387ea2f199d5fd4475",
+      "kind": "html",
+      "h1": "福井｜養浩館庭園・永平寺",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kashima.html",
+      "checked_utc": "2026-12-04T23:21:52.495886+00:00",
+      "status": 200,
+      "bytes": 7237,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "778afccf281bfb534ddbfd3597190d3c2a84ad4ca294667b9877963548dc31f5",
+      "kind": "html",
+      "h1": "茨城｜鹿島神宮、早朝の森を歩く",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kashima.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/genkyuen.html",
+      "checked_utc": "2026-12-04T23:21:52.537028+00:00",
+      "status": 200,
+      "bytes": 4932,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c658dd782f9d7b8be30b6690b190630125fb703086a358b4548bedf079b24996",
+      "kind": "html",
+      "h1": "滋賀｜玄宮園・楽々園、天守を借景に歩く大名庭園",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/genkyuen.html"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sagawa.html",
+      "checked_utc": "2026-12-04T23:21:52.541175+00:00",
+      "status": 200,
+      "bytes": 5030,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c588dffb445ef2f92cf1792aecc7b9129cbd2858f6ae23df97977aafc894516a",
+      "kind": "html",
+      "h1": "滋賀｜佐川美術館、水庭と建築を歩く",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/sagawa.html"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html",
+      "checked_utc": "2026-12-04T23:21:52.544558+00:00",
+      "status": 200,
+      "bytes": 26476,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d609aa40a7286447351ce3d8ea72131722eebafb21c938b3b3c6f53c66c85cf4",
+      "kind": "html",
+      "h1": "北海道｜洞爺湖泊と室蘭、ホタテとやきとりを楽しむ1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html"
+      ],
+      "tables": 2
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kakunodate.html",
+      "checked_utc": "2026-12-04T23:21:52.552335+00:00",
+      "status": 200,
+      "bytes": 8394,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1b5ff5214b048246fbdf12ecf6e877b77f30ebcf4b743eb2e6dc4e7069bdf249",
+      "kind": "html",
+      "h1": "秋田｜角館、黒板塀と武家屋敷の町を歩く",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kakunodate.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html",
+      "checked_utc": "2026-12-04T23:21:52.556655+00:00",
+      "status": 200,
+      "bytes": 23159,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ed9b204bbc5b7544429fcf3ec18338690ffd05c9b23c21ac892c56f61521764d",
+      "kind": "html",
+      "h1": "佐賀｜唐津城と波戸岬、イカ・地魚を味わう1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "checked_utc": "2026-12-04T23:21:52.557372+00:00",
+      "status": 200,
+      "bytes": 7697,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0d98bb94b4efe1bfd1a31b95e10db310189a0add8c00171dbad0c4cf074d1997",
+      "kind": "html",
+      "h1": "47都道府県から旅先を探す",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html",
+      "checked_utc": "2026-12-04T23:21:52.600592+00:00",
+      "status": 200,
+      "bytes": 26274,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2f80c2832a97c3d57965b1fb155756727de952506fd7da0a147f5ab50412c965",
+      "kind": "html",
+      "h1": "鳥取｜東郷湖の朝と倉吉泊、餅しゃぶと地魚の1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html"
+      ],
+      "tables": 2
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html",
+      "checked_utc": "2026-12-04T23:21:55.969247+00:00",
+      "status": 200,
+      "bytes": 20706,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d706db1aee98d76c2055e140cca3be799745b844fa7c66631d2738e075885ef0",
+      "kind": "html",
+      "h1": "高知｜桂浜の朝と高知市の夜、城と庭園を巡る1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html",
+      "checked_utc": "2026-12-04T23:21:55.974579+00:00",
+      "status": 200,
+      "bytes": 25539,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "0d2723633fbaf1889f1d80a879fd4e18e435461392b700c5b97049334b81dd84",
+      "kind": "html",
+      "h1": "沖縄｜瀬長島の朝と那覇の夜、福州園を巡る1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html"
+      ],
+      "tables": 2
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html",
+      "checked_utc": "2026-12-04T23:21:55.975009+00:00",
+      "status": 200,
+      "bytes": 25491,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "fdaf2a181bfa94c35829521c4c58bb49496ffc5974199b2dcf2bf32ae94a2a0f",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "石川｜兼六園の朝と金沢おでんの夜、加賀料理とハントンライスの1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html",
+      "checked_utc": "2026-12-04T23:21:55.979938+00:00",
+      "status": 200,
+      "bytes": 24320,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c1d2ca9d712cd53a5694023d7c30fe72d4abd7cc574d6fd79eeeca3267a398e7",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "青森｜弘前公園の朝と津軽料理の夜、中みそと美術館の1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/okayama-korakuen.html",
+      "checked_utc": "2026-12-04T23:21:55.996580+00:00",
+      "status": 200,
+      "bytes": 6292,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "dec8f50d02b577f98e1212fab5be8301d2bb3e1e5dc0c8bea5dfff494ce5739b",
+      "kind": "html",
+      "h1": "岡山｜岡山後楽園、朝の庭園散策と一泊旅行の組み方",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/okayama-korakuen.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nagasaki-peace.html",
+      "checked_utc": "2026-12-04T23:21:56.016586+00:00",
+      "status": 200,
+      "bytes": 8941,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2cf161ca7b65af04ddc9342514879a789f95a781c43cdc624025f1964a0001fa",
+      "kind": "html",
+      "h1": "長崎｜平和公園と原爆資料館、祈りと学びの半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/nagasaki-peace.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html",
+      "checked_utc": "2026-12-04T23:21:56.024871+00:00",
+      "status": 200,
+      "bytes": 9645,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a0d95a90f825d7693be1350d8fe62a35c7275f2be911f3cda1ee9f475af617ed",
+      "kind": "html",
+      "h1": "香川｜栗林公園、朝の庭園散策と和船の組み方",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html",
+      "checked_utc": "2026-12-04T23:21:56.025204+00:00",
+      "status": 200,
+      "bytes": 25523,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b859f4d1507f1bc60ac29a9b8df32af4bc71c2d78db199c4b6620afe1e1a6c62",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "宮城｜瑞巌寺・円通院・五大堂から仙台泊、観光充実の1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html",
+      "checked_utc": "2026-12-04T23:21:56.032300+00:00",
+      "status": 200,
+      "bytes": 12757,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "f0d64f6272d8202046fc6dad09776c0a9f328c09f92f1abfa5eb6cf195a604fc",
+      "kind": "html",
+      "h1": "島根｜松江城、天守と本丸の時間を分ける城下町旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nagoya-castle.html",
+      "checked_utc": "2026-12-04T23:21:56.056826+00:00",
+      "status": 200,
+      "bytes": 4852,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b0c97601523f3d846c3e47791931ac38f7766ac4b228f003dd60f32d770940b1",
+      "kind": "html",
+      "h1": "愛知｜名古屋城、本丸御殿を中心に巡る半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/nagoya-castle.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kinkakuji.html",
+      "checked_utc": "2026-12-04T23:22:00.492132+00:00",
+      "status": 200,
+      "bytes": 3894,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "cb119e58d9fef68eba7b5b1e29677a6a588101c514f67cb14fd0ede61672c7b5",
+      "kind": "html",
+      "h1": "京都｜金閣寺、開門に合わせる庭園散策",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kinkakuji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/dazaifu.html",
+      "checked_utc": "2026-12-04T23:22:00.495324+00:00",
+      "status": 200,
+      "bytes": 4230,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "4864ed53ac7af4c097bcec8e9532c686db3cf1e45c1ef56c71391fc2e8f06b6e",
+      "kind": "html",
+      "h1": "福岡｜太宰府天満宮、冬の朝参拝と参道散策",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/dazaifu.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/chusonji.html",
+      "checked_utc": "2026-12-04T23:22:00.496605+00:00",
+      "status": 200,
+      "bytes": 4380,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b4c5303193d4a6b12dc891400808c657b534dfef9d83ba74cff5004e629f94b3",
+      "kind": "html",
+      "h1": "岩手｜中尊寺、金色堂と讃衡蔵をゆっくり巡る",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/chusonji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiryuji.html",
+      "checked_utc": "2026-12-04T23:22:00.532874+00:00",
+      "status": 200,
+      "bytes": 4389,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "afa49d380e645ed0804801eea0e5120ca0476bd490b85ae1574dfb24e9ad88ff",
+      "kind": "html",
+      "h1": "富山｜瑞龍寺、伽藍の軸線をたどる高岡の朝",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zuiryuji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/senganen.html",
+      "checked_utc": "2026-12-04T23:22:00.533345+00:00",
+      "status": 200,
+      "bytes": 4558,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "13882cf7c28fcbb61ccfb7228bd800949eafe778ba6f1cdda982c2d4c489ce5c",
+      "kind": "html",
+      "h1": "鹿児島｜仙巌園、庭園・御殿・尚古集成館を巡る",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/senganen.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/dogo-onsen.html",
+      "checked_utc": "2026-12-04T23:22:00.533691+00:00",
+      "status": 200,
+      "bytes": 8582,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1195cddb90356b4e521d09021fbb5ee715d6fed530120823443f1f883c75ea47",
+      "kind": "html",
+      "h1": "愛媛｜道後温泉本館、朝湯と温泉街で過ごす一泊",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/dogo-onsen.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shukkeien.html",
+      "checked_utc": "2026-12-04T23:22:00.540951+00:00",
+      "status": 200,
+      "bytes": 9571,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e6618af2ef20bcebfb4292aedd4f6e67257605c80f3a74fd213dae4558d0c775",
+      "kind": "html",
+      "h1": "広島｜縮景園、朝の庭園散策と街なかの半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/shukkeien.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/yamadera.html",
+      "checked_utc": "2026-12-04T23:22:00.542855+00:00",
+      "status": 200,
+      "bytes": 9591,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c4aae2b10edf7374f879ce1a61824f65c8a0c044b4d686ebd8a7a98806146568",
+      "kind": "html",
+      "h1": "山形｜山寺・立石寺、石段を登る朝の参拝計画",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/yamadera.html"
+      ],
+      "tables": 1
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/takachiho.html",
+      "checked_utc": "2026-12-04T23:22:00.548441+00:00",
+      "status": 200,
+      "bytes": 4798,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ac098a68db7981e9f34d0286a1ea010b2e4acd061d36accf06fe47f7d0798eed",
+      "kind": "html",
+      "h1": "宮崎｜高千穂峡、遊歩道とボートを分けて計画する",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/takachiho.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/tsurugajo.html",
+      "checked_utc": "2026-12-04T23:22:00.556365+00:00",
+      "status": 200,
+      "bytes": 4629,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "b280ec0a8fbeb69f35d0bbac8676cfb0a6983f1c69af612d073ed472030306bd",
+      "kind": "html",
+      "h1": "福島｜鶴ヶ城、赤瓦の天守と会津の歴史を巡る",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/tsurugajo.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/uzunomichi.html",
+      "checked_utc": "2026-12-04T23:22:06.687807+00:00",
+      "status": 200,
+      "bytes": 4289,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1d339e2b105efdaa98a4a7ce61ca393dbd76cb6f780cd62fa119b1a9a3fb9145",
+      "kind": "html",
+      "h1": "徳島｜渦の道、潮見表から組む鳴門の半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/uzunomichi.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/beppu-jigoku.html",
+      "checked_utc": "2026-12-04T23:22:06.699941+00:00",
+      "status": 200,
+      "bytes": 6120,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ee9b01ccdd76e743e8cfb218e7b921e96124104b05c85a3f86f92d08f3c697bc",
+      "kind": "html",
+      "h1": "大分｜別府地獄めぐり、二つのエリアで組む温泉街の一泊",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/beppu-jigoku.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/chofu-garden.html",
+      "checked_utc": "2026-12-04T23:22:06.703226+00:00",
+      "status": 200,
+      "bytes": 4842,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "3c116f4741753452ead2ab05baa5a71242477078929670fa4419a2659d552824",
+      "kind": "html",
+      "h1": "山口｜長府庭園、池と書院を巡る城下町の半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/chofu-garden.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/yahiko.html",
+      "checked_utc": "2026-12-04T23:22:06.709389+00:00",
+      "status": 200,
+      "bytes": 3497,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a28046caf530c55c26e0889f44bb44cbfc043a8a2e8bbdaecb51b3da1e66df66",
+      "kind": "html",
+      "h1": "新潟｜彌彦神社、麓の参拝と宝物殿を分ける朝の計画",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/yahiko.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/himeji-castle.html",
+      "checked_utc": "2026-12-04T23:22:06.720278+00:00",
+      "status": 200,
+      "bytes": 4579,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "47c1bff65c499f69e03e9fd679867e24fb048630bea969bb55aff43574096329",
+      "kind": "html",
+      "h1": "兵庫｜姫路城、冬の天守見学と夜景を分ける一泊",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/himeji-castle.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/suizenji.html",
+      "checked_utc": "2026-12-04T23:22:06.744430+00:00",
+      "status": 200,
+      "bytes": 3686,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "3dba77f8b9278ed38d196bfbfdd94d93edf81cd286c73893f019bf6ffde5c714",
+      "kind": "html",
+      "h1": "熊本｜水前寺成趣園、湧水の庭を巡る朝の半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/suizenji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/gujo-hachiman.html",
+      "checked_utc": "2026-12-04T23:22:06.748356+00:00",
+      "status": 200,
+      "bytes": 3943,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "8ebea5b7a881076246d459bf31edc7949392c49b0ed4b5cacff19507e052a952",
+      "kind": "html",
+      "h1": "岐阜｜郡上八幡城、冬の登城と水の町を分ける一泊",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/gujo-hachiman.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ise-jingu.html",
+      "checked_utc": "2026-12-04T23:22:06.756581+00:00",
+      "status": 200,
+      "bytes": 3973,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "ebb6ab43c4b404700649030da7062d715af9a1addfd666e784428ba62cc4f940",
+      "kind": "html",
+      "h1": "三重｜伊勢神宮、外宮と内宮を分けて巡る冬の朝",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/ise-jingu.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/erinji.html",
+      "checked_utc": "2026-12-04T23:22:06.756929+00:00",
+      "status": 200,
+      "bytes": 4229,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "c8d667f5f56c3412f9b44e86b7361df3ce0a197d6a101ee3b6566907e08a07f1",
+      "kind": "html",
+      "h1": "恵林寺｜甲州の庭園と武田信玄ゆかりの禅寺",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/erinji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kongobuji.html",
+      "checked_utc": "2026-12-04T23:22:06.800130+00:00",
+      "status": 200,
+      "bytes": 4428,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "e3ce1f0870b7b03c4bccf4883446c4c9bf5bdce78b930276b62e75b5529f51dc",
+      "kind": "html",
+      "h1": "金剛峯寺｜高野山で庭と伽藍を訪ねる",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kongobuji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shitennoji.html",
+      "checked_utc": "2026-12-04T23:22:11.175118+00:00",
+      "status": 200,
+      "bytes": 4462,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "627311bb1506f654369a8535ce835ebfc6dde52eea8c06c65f47817d8f538e32",
+      "kind": "html",
+      "h1": "四天王寺｜冬の拝観と天王寺の半日散歩",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/shitennoji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/naritasan.html",
+      "checked_utc": "2026-12-04T23:22:11.179769+00:00",
+      "status": 200,
+      "bytes": 4247,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "9263490e60ceb807f52056daa0733bcb4eb40dc12b38fab17874761e104bdd45",
+      "kind": "html",
+      "h1": "成田山新勝寺｜参拝と公園を分ける半日旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/naritasan.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenchoji.html",
+      "checked_utc": "2026-12-04T23:22:11.218384+00:00",
+      "status": 200,
+      "bytes": 3694,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "758f4205fa8b3cce75665b29b5568bc0835291d5aa7fa8a184191c51a81dd2a6",
+      "kind": "html",
+      "h1": "建長寺｜伽藍と庭を巡る半日",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kenchoji.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/rikugien.html",
+      "checked_utc": "2026-12-04T23:22:11.218672+00:00",
+      "status": 200,
+      "bytes": 4064,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "fa1700a66ba9b43e7bafc290ece7584d46a00c8b2e9f6d7d95ab2cf487ab5a8e",
+      "kind": "html",
+      "h1": "六義園｜池を巡る東京の庭園散歩",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/rikugien.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ikaho.html",
+      "checked_utc": "2026-12-04T23:22:11.219182+00:00",
+      "status": 200,
+      "bytes": 4272,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "23e5de4433464802a7b973e3e7f15e3aa20916e5399b4b1f03161c5459b0ab3a",
+      "kind": "html",
+      "h1": "伊香保石段街｜365段を急がず楽しむ温泉の一泊",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/ikaho.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kawagoe.html",
+      "checked_utc": "2026-12-04T23:22:11.220939+00:00",
+      "status": 200,
+      "bytes": 4332,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "d4a322ef58b76267dd3b45e2ca9b24a6d5838a1dc7434b8b6b081cec0a3aecd9",
+      "kind": "html",
+      "h1": "川越・時の鐘｜蔵の町で音を待つ半日散歩",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kawagoe.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shinkyo.html",
+      "checked_utc": "2026-12-04T23:22:11.233448+00:00",
+      "status": 200,
+      "bytes": 4286,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2c3a38e871d1f535fe5acf74e4cfec65814754595d11aac88fc1833e9e673b4c",
+      "kind": "html",
+      "h1": "神橋｜冬の渡橋と門前散歩",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/shinkyo.html"
+      ],
+      "tables": 0
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html",
+      "checked_utc": "2026-12-04T23:22:11.260494+00:00",
+      "status": 200,
+      "bytes": 18900,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "414a6f47a22d0127f45be11933b1b6e411ec0fc7d0ddcbae33a2107a4845c4fe",
+      "kind": "html",
+      "h1": "秋田｜にかほの朝と本荘の夜、発酵料理と地魚の1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html",
+      "checked_utc": "2026-12-04T23:22:11.264358+00:00",
+      "status": 200,
+      "bytes": 15299,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "97bcc78a1f27249341eaffae20d53d2932a09a03d09fd2235932d97ccf3856ce",
+      "kind": "html",
+      "h1": "Akita coast road trip: Nikaho mornings and a night in Honjo",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html",
+      "checked_utc": "2026-12-04T23:22:11.272598+00:00",
+      "status": 200,
+      "bytes": 15258,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "bb0eacbeb5b2978cb5bbf35034a38996e750f6a6b2c625f5a065b06c78a20592",
+      "kind": "html",
+      "h1": "秋田两日自驾｜仁贺保的清晨、本庄的夜晚与当地美食",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html",
+      "checked_utc": "2026-12-04T23:22:14.912260+00:00",
+      "status": 200,
+      "bytes": 23189,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "fe0f582d0fe75c5107aa74e3454d47153923ef0de512f0bc151777cc76adb5fe",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "広島｜宮島の朝と広島市泊、穴子・牡蠣・お好み焼きの1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html",
+      "checked_utc": "2026-12-04T23:22:14.952641+00:00",
+      "status": 200,
+      "bytes": 19884,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "cb9dd61e055839243e7738a1b9f2c0376461f1b077fd0eebdefaf32935b411c5",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "Hiroshima road trip: Miyajima morning, city night and local food",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html",
+      "checked_utc": "2026-12-04T23:22:14.955922+00:00",
+      "status": 200,
+      "bytes": 18997,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "dcd04053b4360af353cbe3d971ab35ea86353e47a779318ab028808c5bbf2b03",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "广岛两日自驾｜宫岛清晨、广岛市住宿与穴子牡蛎美食",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html",
+      "checked_utc": "2026-12-04T23:22:14.956709+00:00",
+      "status": 200,
+      "bytes": 18917,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "1a382c53b46a526e18d057067179f22f3a501c43eee4d395d2327a08bf07e2f4",
+      "kind": "html",
+      "h1": "Karatsu road trip: Cape Hado mornings, squid lunch and a local-fish night",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html",
+      "checked_utc": "2026-12-04T23:22:14.956979+00:00",
+      "status": 200,
+      "bytes": 17588,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "aa12e801d5550737746bd19f65660f55db2f5aeb6310d10fe46687ce426683f1",
+      "kind": "html",
+      "h1": "佐贺两日自驾｜唐津城与波户岬，活鱿鱼、地鱼和城下町",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html",
+      "checked_utc": "2026-12-04T23:22:14.957681+00:00",
+      "status": 200,
+      "bytes": 17497,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "20b576055e73fb7cc868851d2ede700e45d6231ccdd221d8cc6977ec4acd673a",
+      "kind": "html",
+      "h1": "Kochi road trip: Katsurahama mornings, local-food nights and castle gardens",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html",
+      "checked_utc": "2026-12-04T23:22:14.974373+00:00",
+      "status": 200,
+      "bytes": 16776,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "13e6cde8800f28e21d8dcd0739fd9a33c34824a99b82d0b04f6c0689e3086d51",
+      "kind": "html",
+      "h1": "高知两日自驾｜桂滨清晨、土佐料理之夜与城堡庭园",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html",
+      "checked_utc": "2026-12-04T23:22:15.005168+00:00",
+      "status": 200,
+      "bytes": 22679,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "25a261ca571182ef3c446fcc7470882781c19a8a2b344cde43e362136158e936",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "Kanazawa road trip: Kenrokuen mornings, Kaga cuisine and an oden night",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html",
+      "checked_utc": "2026-12-04T23:22:15.005660+00:00",
+      "status": 200,
+      "bytes": 20937,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "5471e527c70468d10931b2cc27f8d00a0873d7cbc1c1a7830a54b1661e62eec4",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "石川金泽两日自驾｜兼六园清晨、加贺料理与关东煮之夜",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html",
+      "checked_utc": "2026-12-04T23:22:15.006048+00:00",
+      "status": 200,
+      "bytes": 23442,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "a9567dc34e1c9bbd941f3510c192e338b269aedd3779d0e28fb7bb738aa478a5",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "Miyagi road trip: Zuiganji, Entsuin, Godaido and a full Sendai day",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html",
+      "checked_utc": "2026-12-04T23:22:18.317651+00:00",
+      "status": 200,
+      "bytes": 22314,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "3495def8864f1a697308254e9ce9772d24a7e22c226e2d359a0ba1f1d7b843e3",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "宫城两日自驾｜瑞岩寺、圆通院、五大堂与仙台文化",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html",
+      "checked_utc": "2026-12-04T23:22:18.365052+00:00",
+      "status": 200,
+      "bytes": 21247,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "957ebabf7428b87113df7fe18800d336c48e147de0cf2020d0d32e2c6a0f463c",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "Aomori road trip: Hirosaki winter mornings, Tsugaru food and Nakamiso ramen",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html",
+      "checked_utc": "2026-12-04T23:22:18.365593+00:00",
+      "status": 200,
+      "bytes": 20256,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "5fb5fad4828ae3391b5309dd62b192297c7d1464b143b4f6ab92416a86b11b77",
+      "matches_saved_content": true,
+      "kind": "html",
+      "h1": "青森两日自驾｜弘前公园、津轻料理之夜、中みそ与砖仓美术馆",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html"
+      ],
+      "tables": 3
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "checked_utc": "2026-12-04T23:22:18.366059+00:00",
+      "status": 200,
+      "bytes": 9546,
+      "content_type": "application/xml",
+      "sha256": "ed2a1fb3ae66fbfd48fc28b14f8a3043ae504369e74eed00f0b5e38fac289272",
+      "kind": "sitemap",
+      "matches_saved_content": true,
+      "urls": 73
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/hirosaki-castle-winter-20110115.webp",
+      "checked_utc": "2026-12-04T23:22:18.368685+00:00",
+      "status": 200,
+      "bytes": 209712,
+      "content_type": "image/webp",
+      "sha256": "d2082bfc4f3132af07ae40999fb64cc414505104894f11ab4514235806838929",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        1200
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kanazawa-station-20121208.webp",
+      "checked_utc": "2026-12-04T23:22:18.369206+00:00",
+      "status": 200,
+      "bytes": 62388,
+      "content_type": "image/webp",
+      "sha256": "210d986a3bb3739e6f52f65f0089835c3aec7f86322d62aac2778ce146c6dbe1",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        569
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/karatsu-panorama-20101205.webp",
+      "checked_utc": "2026-12-04T23:22:18.372572+00:00",
+      "status": 200,
+      "bytes": 103106,
+      "content_type": "image/webp",
+      "sha256": "79ae4fcdba19975fae6457cb29d825ff45f994022e34a2c7451e3641202f8c8c",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        897
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/katsurahama-20140207.webp",
+      "checked_utc": "2026-12-04T23:22:18.392845+00:00",
+      "status": 200,
+      "bytes": 111444,
+      "content_type": "image/webp",
+      "sha256": "0f446fc4879ceb1763f2fc16f8ccc7bcdf8f9556c720b7d81d5b73329e7e5a48",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        902
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kisakata-kujukushima-20110717.webp",
+      "checked_utc": "2026-12-04T23:22:18.396627+00:00",
+      "status": 200,
+      "bytes": 206574,
+      "content_type": "image/webp",
+      "sha256": "6b78803b90fb910ac0359e68f41a86efc0bf664e656476d5b958b5727e078c45",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        1067
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kurayoshi-shirakabe-20170423.webp",
+      "checked_utc": "2026-12-04T23:22:18.408637+00:00",
+      "status": 200,
+      "bytes": 78400,
+      "content_type": "image/webp",
+      "sha256": "956b959ab82c838b3541aa6f562f71854b20d956c09ca67e0f81a82dd8675bca",
+      "kind": "retained_image",
+      "size": [
+        1200,
+        1099
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/matsushima-bay-20251020.webp",
+      "checked_utc": "2026-12-04T23:22:22.249224+00:00",
+      "status": 200,
+      "bytes": 87334,
+      "content_type": "image/webp",
+      "sha256": "c782c16fe62e0d99d3afe8ade732f285a4c957deb1022bb6ebb9823055e06439",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        683
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/miyajima-ferry-20140707.webp",
+      "checked_utc": "2026-12-04T23:22:22.249696+00:00",
+      "status": 200,
+      "bytes": 62744,
+      "content_type": "image/webp",
+      "sha256": "a0cea80cffe74c81f1f6f5c727a97dee3c89648aa230e937ac0d4c355ee22c02",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        901
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/senaga-coast-20250116.webp",
+      "checked_utc": "2026-12-04T23:22:22.252838+00:00",
+      "status": 200,
+      "bytes": 222420,
+      "content_type": "image/webp",
+      "sha256": "43cc1bea68eb09c278ad1a6b03b7b6ce5795845e45bd8b411f33f7c6383159be",
+      "kind": "retained_image",
+      "size": [
+        1200,
+        900
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/toya-nakajima-2015.webp",
+      "checked_utc": "2026-12-04T23:22:22.272990+00:00",
+      "status": 200,
+      "bytes": 109260,
+      "content_type": "image/webp",
+      "sha256": "62d3dbcbdde2bcb164d86dfda7edf510745852ff12354b9b05b708a3ed142249",
+      "kind": "retained_image",
+      "size": [
+        1600,
+        1066
+      ]
+    }
+  ],
+  "start_utc": "2026-12-04T22:55:44.732Z",
+  "article_commit": "b88745689b3e427ff36f6c221d8a4e624b2f2c0f",
+  "base_commit": "cc1e9f7c840c0dff393d92cef5a3fc74b99506d8",
+  "workflow_url": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47446039740",
+  "workflow_conclusion": "success",
+  "browser_checks": {
+    "miyagi_ja": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html#day1",
+      "day1Rows": 16,
+      "entuuin": true,
+      "godaido": true,
+      "tables": 3,
+      "photoLoaded": true,
+      "viewport": 1363,
+      "documentWidth": 1348,
+      "visual": "Screenshot verified three-column schedule without overflow."
+    },
+    "language_switch": {
+      "actions": "日本語 → English → 简体中文 → 日本語",
+      "englishStops": true,
+      "chineseStops": true
+    },
+    "hirosaki": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html",
+      "oldLibrary": true,
+      "teacherResidence": true,
+      "saishoin": true,
+      "tables": 3,
+      "photoLoaded": true
+    },
+    "kenrokuen": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html",
+      "seisonkaku": true,
+      "oyama": true,
+      "tables": 3,
+      "photoLoaded": true
+    },
+    "hiroshima": {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html",
+      "daishoin": true,
+      "senjokaku": true,
+      "tables": 3,
+      "photoLoaded": true
+    },
+    "actual_mobile_visual_check": false
+  },
+  "local_validation": {
+    "status": "passed",
+    "html_pages": 13,
+    "changed_paths": 17,
+    "prefectures_reviewed": 47,
+    "primary_articles_reviewed": 52,
+    "top_models_reviewed": 14,
+    "top_models_with_two_day_tables": 10,
+    "top_models_outline_only": 4,
+    "new_primary_articles": 0,
+    "existing_primary_rewrites": 4,
+    "language_page_updates": 8,
+    "new_independent_attractions": 11,
+    "internal_references_checked": 306,
+    "retained_image_elements": 23,
+    "new_images": 0,
+    "retained_credits_and_captions": true,
+    "scope": "japantraveladdict/ only",
+    "timeline_checks": [
+      {
+        "path": "zuiganji.html",
+        "day": 1,
+        "rows": 16,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "zuiganji.html",
+        "day": 2,
+        "rows": 14,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "zuiganji-en.html",
+        "day": 1,
+        "rows": 16,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "zuiganji-en.html",
+        "day": 2,
+        "rows": 14,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "zuiganji-zh.html",
+        "day": 1,
+        "rows": 16,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "zuiganji-zh.html",
+        "day": 2,
+        "rows": 14,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "hirosaki.html",
+        "day": 1,
+        "rows": 12,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "hirosaki.html",
+        "day": 2,
+        "rows": 10,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "hirosaki-en.html",
+        "day": 1,
+        "rows": 12,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "hirosaki-en.html",
+        "day": 2,
+        "rows": 10,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "hirosaki-zh.html",
+        "day": 1,
+        "rows": 12,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "hirosaki-zh.html",
+        "day": 2,
+        "rows": 10,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "kenrokuen.html",
+        "day": 1,
+        "rows": 15,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "kenrokuen.html",
+        "day": 2,
+        "rows": 13,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "kenrokuen-en.html",
+        "day": 1,
+        "rows": 15,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "kenrokuen-en.html",
+        "day": 2,
+        "rows": 13,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "kenrokuen-zh.html",
+        "day": 1,
+        "rows": 15,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "kenrokuen-zh.html",
+        "day": 2,
+        "rows": 13,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "miyajima-hiroshima-drive.html",
+        "day": 1,
+        "rows": 19,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "miyajima-hiroshima-drive.html",
+        "day": 2,
+        "rows": 9,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "miyajima-hiroshima-drive-en.html",
+        "day": 1,
+        "rows": 19,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "miyajima-hiroshima-drive-en.html",
+        "day": 2,
+        "rows": 8,
+        "end_minutes": 1020,
+        "chronological": true
+      },
+      {
+        "path": "miyajima-hiroshima-drive-zh.html",
+        "day": 1,
+        "rows": 19,
+        "end_minutes": 1200,
+        "chronological": true
+      },
+      {
+        "path": "miyajima-hiroshima-drive-zh.html",
+        "day": 2,
+        "rows": 8,
+        "end_minutes": 1020,
+        "chronological": true
+      }
+    ],
+    "errors": [],
+    "mobile_visual_test": false
+  },
+  "primary_source_checks": [
+    {
+      "name": "entsuin",
+      "url": "https://www.entuuin.or.jp/",
+      "status": 200,
+      "final_url": "https://www.entuuin.or.jp/",
+      "sha256": "2797e24e552b47f837ce503ae579260b4480c66fa2267b50f63e76ca7fc748cd"
+    },
+    {
+      "name": "godaido",
+      "url": "https://www.matsushima-kanko.com/miru/detail.php?id=141",
+      "status": 200,
+      "final_url": "https://www.matsushima-kanko.com/miru/detail.php?id=141",
+      "sha256": "d39f72f0528b3d1c845505bc989a269338eda93e38a8582802bc990c6d3660ce"
+    },
+    {
+      "name": "hachiman",
+      "url": "https://www.oosaki-hachiman.or.jp/",
+      "status": 200,
+      "final_url": "https://www.oosaki-hachiman.or.jp/",
+      "sha256": "fe3768b418a643a33f9d68001aa03db64b4b38f5e34b663970025a27cd8819b5"
+    },
+    {
+      "name": "bansui",
+      "url": "https://www.city.sendai.jp/sesakukoho/kurashi/shisetsu/kokyo/bunka/bunka-tenji/1518.html",
+      "status": 200,
+      "final_url": "https://www.city.sendai.jp/sesakukoho/kurashi/shisetsu/kokyo/bunka/bunka-tenji/1518.html",
+      "sha256": "7c3b97bd8ce457ffa973efb1170d21389bf4a27a01560875a5bc4a601f44072e"
+    },
+    {
+      "name": "old-library",
+      "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00403281544495284",
+      "status": 200,
+      "final_url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00403281544495284",
+      "sha256": "ede80ba5a09a6a213d8aa396fabdc11c1ea3f706253acac58d512b9c6b6b1c1e"
+    },
+    {
+      "name": "teacher",
+      "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00403281507467095",
+      "status": 200,
+      "final_url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00403281507467095",
+      "sha256": "853acece727243e441b55f5b8748f812a5d2493e541138be33d7c0a605861cb9"
+    },
+    {
+      "name": "saishoin",
+      "url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00403281645099283",
+      "status": 200,
+      "final_url": "https://www.hirosaki-kanko.or.jp/details.html?id=CNT00403281645099283",
+      "sha256": "a77a129d54bc11e25bd7f75c72b34701b641f0fa2a98614f7a8f36f3ccb1071d"
+    },
+    {
+      "name": "seisonkaku",
+      "url": "https://www.seisonkaku.com/",
+      "status": 200,
+      "final_url": "https://www.seisonkaku.com/",
+      "sha256": "05dffe199778a89d7595d1c1ebdf039ac79095bac23289a9c4fccb7a6a3e57b4"
+    },
+    {
+      "name": "oyama",
+      "url": "https://www.oyama-jinja.or.jp/",
+      "status": 200,
+      "final_url": "https://www.oyama-jinja.or.jp/",
+      "sha256": "ddb96771cd9a3289535be9aab3709dd73623d21faa7b597d903976a8b2883b3d"
+    },
+    {
+      "name": "oyama-tourism",
+      "url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50021.html",
+      "status": 200,
+      "final_url": "https://www.kanazawa-kankoukyoukai.or.jp/spot/detail_50021.html",
+      "sha256": "7827aeb7b72208dc2cf373c4962da87484cc70a7a25a9256032efe532d6a8daf"
+    },
+    {
+      "name": "daishoin",
+      "url": "https://daisho-in.com/index.html",
+      "status": 200,
+      "final_url": "https://daisho-in.com/index.html",
+      "sha256": "5eec44136abacad5402fcdd5bb1ca3eb346d7bfd2c77bdd4ab103531da90f1a1"
+    },
+    {
+      "name": "senjokaku",
+      "url": "https://www.itsukushimajinja.jp/jp/admission.html",
+      "status": 200,
+      "final_url": "https://www.itsukushimajinja.jp/jp/admission.html",
+      "sha256": "362c4a52b94cd88b41855ea654cc4dcf54d56dd98cfadf5e10913f04665a4672"
+    },
+    {
+      "name": "ferry",
+      "url": "https://jr-miyajimaferry.co.jp/timetable/",
+      "status": 200,
+      "final_url": "https://jr-miyajimaferry.co.jp/timetable/",
+      "sha256": "5bb1c7a774137f821fcada82cb9127149bfc40ab6f989905a852467550eecc55"
+    },
+    {
+      "name": "suishin",
+      "url": "https://www.suishin.or.jp/honten/",
+      "status": 200,
+      "final_url": "https://www.suishin.or.jp/honten/",
+      "sha256": "2111c31606f99c4877e04eed4fdd353be4b4ceb008923415deae57aab5f611f9"
+    }
+  ],
+  "counts": {
+    "new_primary_articles": 0,
+    "existing_primary_articles_improved": 4,
+    "language_pages_improved": 8,
+    "public_support_pages_improved": 1,
+    "changed_html_published_verified": 13,
+    "unique_saved_paths_after_record_commit": 19,
+    "new_image_selections": 0,
+    "new_image_processing": 0,
+    "new_images_published": 0,
+    "previously_published_image_files_verified": 10,
+    "primary_articles_total": 52,
+    "prefectures_with_entry_article": 47,
+    "public_sitemap_pages_http200": 73,
+    "new_independent_attractions_added": 11
+  },
+  "initial_publication_check": {
+    "at": "2026-12-04T23:22:25.874753+00:00",
+    "changed_html_matches": 12,
+    "mismatch": "index.html returned old bytes while deployment was transitioning; exact cause not established.",
+    "resolved": "Home page fetched again after successful Pages run; all 13 changed HTML now match saved content."
+  },
+  "operational_errors": [
+    {
+      "stage": "local text patch",
+      "actual_error": "Failed to read file to update .../itinerary-review/validate.py: exec-server transport closed",
+      "cause_confirmed": "Execution environment connection interrupted temporarily.",
+      "root_cause": "unknown",
+      "resolution": "Reconnected, checked file contents and reapplied patch successfully."
+    },
+    {
+      "stage": "local validation",
+      "actual_error": "Confirmation-date format and English After 20:00 were rejected by the first checker; Hiroshima retained the prior 4 December date.",
+      "resolution": "Supported localized date/time formats; Hiroshima sources dated 4–5 December after adding 5 December verification; validation passed."
+    },
+    {
+      "stage": "editorial CSV verification",
+      "actual_error": "Hiroshima audit row retained 11:25 from an earlier candidate while the published timetable correctly used 11:40.",
+      "resolution": "Corrected audit row to 11:40 before final record commit. No public itinerary change required."
+    }
+  ],
+  "record_created_utc": "2026-12-04T23:26:20.530281+00:00",
+  "elapsed_to_record_creation_seconds": 1835.798281,
+  "measurement_note": "Start and verification/record checkpoints are measured; final end and full elapsed duration are reported in the completion chat after record-save verification."
+}

@@ -1,0 +1,12 @@
+Title: Kanazawa Station Higashiguchi
+Photographer: TTTNIS
+Photographed: 2012-12-08
+Source: https://commons.wikimedia.org/wiki/File:Kanazawa_Station_Higashiguchi.jpg
+Original: https://upload.wikimedia.org/wikipedia/commons/c/c6/Kanazawa_Station_Higashiguchi.jpg
+Licence: CC0 1.0 Universal Public Domain Dedication
+Licence URL: https://creativecommons.org/publicdomain/zero/1.0/
+Changes: resized from 4867x1731 to 1600x569 and converted to WebP (quality 82), full frame preserved. No scenery alteration. EXIF not carried over.
+The original photographer does not endorse this website. CC0 applies to the photograph; no exclusive website copyright is asserted over it.
+Checked: 2026-12-05
+Original SHA256: a6888e6046737da34bcbf55935ac1edf6ed9cdc314406c7068ea51895d6c48cb
+WebP SHA256: 210d986a3bb3739e6f52f65f0089835c3aec7f86322d62aac2778ce146c6dbe1

@@ -1,0 +1,493 @@
+{
+  "run": "2026-12-04T19:15:00+09:00",
+  "timing": {
+    "start_utc": "2026-12-04T10:12:36.121Z",
+    "end_utc": "2026-12-04T10:29:15.370Z",
+    "start_jst": "2026-12-04 19:12:36.121",
+    "end_jst": "2026-12-04 19:29:15.370",
+    "elapsed_seconds": 999.249,
+    "base_sha": "594e54d00a4f0c35b8f27536ced15f6f8e40a530",
+    "first_content_sha": "4a9d932149a420770b631ea4c1c4475818fa5160",
+    "content_sha": "bb3fd3ac323ad05f0647348921992619228ed98d",
+    "pages_run_url": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47316005920",
+    "pages_conclusion": "success"
+  },
+  "counts": {
+    "new_articles": 0,
+    "improved_articles": 1,
+    "auxiliary_html_updated": 4,
+    "unique_saved_paths": 10,
+    "public_html_verified": 5,
+    "images_selected": 1,
+    "images_processed": 1,
+    "unique_images_published": 1,
+    "image_html_placements": 4,
+    "public_image_verified": 1,
+    "unreflected_current_work": 0,
+    "prefectures": 47,
+    "destination_articles": 50,
+    "site_html_pages": 57
+  },
+  "verification": {
+    "checked_utc": "2026-12-04T10:29:00.567687+00:00",
+    "results": [
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html",
+        "path": "kurayoshi.html",
+        "checked_utc": "2026-12-04T10:28:53.683553+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 26274,
+        "sha256": "2f80c2832a97c3d57965b1fb155756727de952506fd7da0a147f5ab50412c965",
+        "expected_sha256": "2f80c2832a97c3d57965b1fb155756727de952506fd7da0a147f5ab50412c965",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+        "path": "en.html",
+        "checked_utc": "2026-12-04T10:28:53.684991+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 34110,
+        "sha256": "c7dfd059f3b11fa2d01a599a068771be513d1a514afb6c3c1c8ea9297eb7456c",
+        "expected_sha256": "c7dfd059f3b11fa2d01a599a068771be513d1a514afb6c3c1c8ea9297eb7456c",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+        "path": "zh.html",
+        "checked_utc": "2026-12-04T10:28:53.685855+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 33486,
+        "sha256": "1e5d3de12c72fecee5bfdb6c40c3311e563992664b1c9133dccbfbee1c48e466",
+        "expected_sha256": "1e5d3de12c72fecee5bfdb6c40c3311e563992664b1c9133dccbfbee1c48e466",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+        "path": "index.html",
+        "checked_utc": "2026-12-04T10:28:53.686913+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12334,
+        "sha256": "9d7a0f2d7023576376dd7d5958b0abb0dbba06650f3839a2837c472b668dc963",
+        "expected_sha256": "9d7a0f2d7023576376dd7d5958b0abb0dbba06650f3839a2837c472b668dc963",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+        "path": "prefectures.html",
+        "checked_utc": "2026-12-04T10:28:53.687671+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7342,
+        "sha256": "a9207df355e02f40b565a2c774f761347808716c80e7e0f4610641cbfcadd5a6",
+        "expected_sha256": "a9207df355e02f40b565a2c774f761347808716c80e7e0f4610641cbfcadd5a6",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kurayoshi-shirakabe-20170423.webp",
+        "path": "assets/images/kurayoshi-shirakabe-20170423.webp",
+        "checked_utc": "2026-12-04T10:28:53.688924+00:00",
+        "status": 200,
+        "content_type": "image/webp",
+        "bytes": 78400,
+        "sha256": "956b959ab82c838b3541aa6f562f71854b20d956c09ca67e0f81a82dd8675bca",
+        "decoded_size": [
+          1200,
+          1099
+        ],
+        "expected_sha256": "956b959ab82c838b3541aa6f562f71854b20d956c09ca67e0f81a82dd8675bca",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+        "path": "sitemap.xml",
+        "checked_utc": "2026-12-04T10:28:53.689912+00:00",
+        "status": 200,
+        "content_type": "application/xml",
+        "bytes": 6544,
+        "sha256": "e2dfcaab1d0eb2eb29a4edd62bdfb245f7a9464608b857552b2a82a366a9b272",
+        "expected_sha256": "e2dfcaab1d0eb2eb29a4edd62bdfb245f7a9464608b857552b2a82a366a9b272",
+        "matches_saved_content": true
+      }
+    ],
+    "html_verified": 5,
+    "image_verified": 1,
+    "sitemap_verified": 1
+  },
+  "preflight": {
+    "checks": {
+      "changed_text_files": [
+        "kurayoshi.html",
+        "en.html",
+        "zh.html",
+        "index.html",
+        "prefectures.html",
+        "editorial/image-ledger.csv",
+        "editorial/tottori-roadtrip-review-20261204-1915.md"
+      ],
+      "public_html_pages": 5,
+      "new_articles": 0,
+      "improved_articles": 1,
+      "prefectures": 47,
+      "destination_articles": 50,
+      "sitemap_urls": 57,
+      "validation": "passed",
+      "internal_links_checked": 182,
+      "image_exif_entries": 0,
+      "old_ledger_rows_preserved": true,
+      "image_final_preview_inspected": true,
+      "mobile_visual_validation": false,
+      "source_encoding_retry": "UTF-8 explicit decode succeeded for Manyoshi operator homepage",
+      "modified_paths_outside_travel_directory": 0
+    },
+    "files": [
+      {
+        "path": "japantraveladdict/editorial/image-ledger.csv",
+        "bytes": 12366,
+        "sha256": "ef9812665b0cd6132305e3db0f880887339a1cc5bfa83f9776107ed5a31f58cf"
+      },
+      {
+        "path": "japantraveladdict/editorial/tottori-roadtrip-review-20261204-1915.md",
+        "bytes": 5913,
+        "sha256": "0a6a8e83959d1c1feffbd281a003d06eddf6017a3f62055daf98c4ffdc3dbda6"
+      },
+      {
+        "path": "japantraveladdict/en.html",
+        "bytes": 34110,
+        "sha256": "c7dfd059f3b11fa2d01a599a068771be513d1a514afb6c3c1c8ea9297eb7456c"
+      },
+      {
+        "path": "japantraveladdict/index.html",
+        "bytes": 12334,
+        "sha256": "9d7a0f2d7023576376dd7d5958b0abb0dbba06650f3839a2837c472b668dc963"
+      },
+      {
+        "path": "japantraveladdict/kurayoshi.html",
+        "bytes": 26274,
+        "sha256": "2f80c2832a97c3d57965b1fb155756727de952506fd7da0a147f5ab50412c965"
+      },
+      {
+        "path": "japantraveladdict/prefectures.html",
+        "bytes": 7342,
+        "sha256": "a9207df355e02f40b565a2c774f761347808716c80e7e0f4610641cbfcadd5a6"
+      },
+      {
+        "path": "japantraveladdict/zh.html",
+        "bytes": 33486,
+        "sha256": "1e5d3de12c72fecee5bfdb6c40c3311e563992664b1c9133dccbfbee1c48e466"
+      },
+      {
+        "path": "japantraveladdict/assets/images/kurayoshi-shirakabe-20170423.webp",
+        "bytes": 78400,
+        "size": [
+          1200,
+          1099
+        ],
+        "sha256": "956b959ab82c838b3541aa6f562f71854b20d956c09ca67e0f81a82dd8675bca",
+        "git_blob_sha": "7532566efb398309eb477d43e02f9a70737eff9f",
+        "base64_length": 104536
+      }
+    ],
+    "coverage": [
+      {
+        "prefecture": "北海道",
+        "region": "北海道",
+        "destination_article_count": "1",
+        "slugs": "lake-toya"
+      },
+      {
+        "prefecture": "青森県",
+        "region": "東北",
+        "destination_article_count": "1",
+        "slugs": "hirosaki"
+      },
+      {
+        "prefecture": "岩手県",
+        "region": "東北",
+        "destination_article_count": "1",
+        "slugs": "chusonji"
+      },
+      {
+        "prefecture": "宮城県",
+        "region": "東北",
+        "destination_article_count": "1",
+        "slugs": "zuiganji"
+      },
+      {
+        "prefecture": "秋田県",
+        "region": "東北",
+        "destination_article_count": "1",
+        "slugs": "kakunodate"
+      },
+      {
+        "prefecture": "山形県",
+        "region": "東北",
+        "destination_article_count": "1",
+        "slugs": "yamadera"
+      },
+      {
+        "prefecture": "福島県",
+        "region": "東北",
+        "destination_article_count": "1",
+        "slugs": "tsurugajo"
+      },
+      {
+        "prefecture": "茨城県",
+        "region": "関東",
+        "destination_article_count": "1",
+        "slugs": "kashima"
+      },
+      {
+        "prefecture": "栃木県",
+        "region": "関東",
+        "destination_article_count": "1",
+        "slugs": "shinkyo"
+      },
+      {
+        "prefecture": "群馬県",
+        "region": "関東",
+        "destination_article_count": "1",
+        "slugs": "ikaho"
+      },
+      {
+        "prefecture": "埼玉県",
+        "region": "関東",
+        "destination_article_count": "1",
+        "slugs": "kawagoe"
+      },
+      {
+        "prefecture": "千葉県",
+        "region": "関東",
+        "destination_article_count": "1",
+        "slugs": "naritasan"
+      },
+      {
+        "prefecture": "東京都",
+        "region": "関東",
+        "destination_article_count": "1",
+        "slugs": "rikugien"
+      },
+      {
+        "prefecture": "神奈川県",
+        "region": "関東",
+        "destination_article_count": "1",
+        "slugs": "kenchoji"
+      },
+      {
+        "prefecture": "新潟県",
+        "region": "甲信越",
+        "destination_article_count": "1",
+        "slugs": "yahiko"
+      },
+      {
+        "prefecture": "山梨県",
+        "region": "甲信越",
+        "destination_article_count": "1",
+        "slugs": "erinji"
+      },
+      {
+        "prefecture": "長野県",
+        "region": "甲信越",
+        "destination_article_count": "1",
+        "slugs": "matsumoto"
+      },
+      {
+        "prefecture": "富山県",
+        "region": "北陸",
+        "destination_article_count": "1",
+        "slugs": "zuiryuji"
+      },
+      {
+        "prefecture": "石川県",
+        "region": "北陸",
+        "destination_article_count": "1",
+        "slugs": "kenrokuen"
+      },
+      {
+        "prefecture": "福井県",
+        "region": "北陸",
+        "destination_article_count": "1",
+        "slugs": "fukui-drive"
+      },
+      {
+        "prefecture": "岐阜県",
+        "region": "東海",
+        "destination_article_count": "1",
+        "slugs": "gujo-hachiman"
+      },
+      {
+        "prefecture": "静岡県",
+        "region": "東海",
+        "destination_article_count": "1",
+        "slugs": "shizuoka-art"
+      },
+      {
+        "prefecture": "愛知県",
+        "region": "東海",
+        "destination_article_count": "1",
+        "slugs": "nagoya-castle"
+      },
+      {
+        "prefecture": "三重県",
+        "region": "東海",
+        "destination_article_count": "1",
+        "slugs": "ise-jingu"
+      },
+      {
+        "prefecture": "滋賀県",
+        "region": "近畿",
+        "destination_article_count": "4",
+        "slugs": "shiga-drive;shiga-gardens;genkyuen;sagawa"
+      },
+      {
+        "prefecture": "京都府",
+        "region": "近畿",
+        "destination_article_count": "1",
+        "slugs": "kinkakuji"
+      },
+      {
+        "prefecture": "大阪府",
+        "region": "近畿",
+        "destination_article_count": "1",
+        "slugs": "shitennoji"
+      },
+      {
+        "prefecture": "兵庫県",
+        "region": "近畿",
+        "destination_article_count": "1",
+        "slugs": "himeji-castle"
+      },
+      {
+        "prefecture": "奈良県",
+        "region": "近畿",
+        "destination_article_count": "1",
+        "slugs": "nara-drive"
+      },
+      {
+        "prefecture": "和歌山県",
+        "region": "近畿",
+        "destination_article_count": "1",
+        "slugs": "kongobuji"
+      },
+      {
+        "prefecture": "鳥取県",
+        "region": "中国",
+        "destination_article_count": "1",
+        "slugs": "kurayoshi"
+      },
+      {
+        "prefecture": "島根県",
+        "region": "中国",
+        "destination_article_count": "1",
+        "slugs": "matsue-castle"
+      },
+      {
+        "prefecture": "岡山県",
+        "region": "中国",
+        "destination_article_count": "1",
+        "slugs": "okayama-korakuen"
+      },
+      {
+        "prefecture": "広島県",
+        "region": "中国",
+        "destination_article_count": "1",
+        "slugs": "shukkeien"
+      },
+      {
+        "prefecture": "山口県",
+        "region": "中国",
+        "destination_article_count": "1",
+        "slugs": "chofu-garden"
+      },
+      {
+        "prefecture": "徳島県",
+        "region": "四国",
+        "destination_article_count": "1",
+        "slugs": "uzunomichi"
+      },
+      {
+        "prefecture": "香川県",
+        "region": "四国",
+        "destination_article_count": "1",
+        "slugs": "ritsurin"
+      },
+      {
+        "prefecture": "愛媛県",
+        "region": "四国",
+        "destination_article_count": "1",
+        "slugs": "dogo-onsen"
+      },
+      {
+        "prefecture": "高知県",
+        "region": "四国",
+        "destination_article_count": "1",
+        "slugs": "kochi-castle"
+      },
+      {
+        "prefecture": "福岡県",
+        "region": "九州",
+        "destination_article_count": "1",
+        "slugs": "dazaifu"
+      },
+      {
+        "prefecture": "佐賀県",
+        "region": "九州",
+        "destination_article_count": "1",
+        "slugs": "karatsu-castle"
+      },
+      {
+        "prefecture": "長崎県",
+        "region": "九州",
+        "destination_article_count": "1",
+        "slugs": "nagasaki-peace"
+      },
+      {
+        "prefecture": "熊本県",
+        "region": "九州",
+        "destination_article_count": "1",
+        "slugs": "suizenji"
+      },
+      {
+        "prefecture": "大分県",
+        "region": "九州",
+        "destination_article_count": "1",
+        "slugs": "beppu-jigoku"
+      },
+      {
+        "prefecture": "宮崎県",
+        "region": "九州",
+        "destination_article_count": "1",
+        "slugs": "takachiho"
+      },
+      {
+        "prefecture": "鹿児島県",
+        "region": "九州",
+        "destination_article_count": "1",
+        "slugs": "senganen"
+      },
+      {
+        "prefecture": "沖縄県",
+        "region": "沖縄",
+        "destination_article_count": "1",
+        "slugs": "fukushuen"
+      }
+    ]
+  },
+  "errors": [
+    {
+      "stage": "official HTTPS fetch",
+      "error": "HTTP Error 503: Service Unavailable",
+      "cause": "HTTPS response failure confirmed; server-side cause unknown",
+      "resolution": "http official site and tourism association compared"
+    },
+    {
+      "stage": "source text recovery",
+      "error": "UnicodeDecodeError: invalid continuation byte",
+      "cause": "post-normalization encoding reconstruction failed",
+      "resolution": "raw HTML explicitly decoded as UTF-8; hours verified"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "timing": {
+    "start_utc": "2026-12-04T12:50:03.623Z",
+    "end_utc": "2026-12-04T12:57:23.193Z",
+    "start_jst": "2026-12-04 21:50:03.623",
+    "end_jst": "2026-12-04 21:57:23.193",
+    "elapsed_seconds": 439.57
+  },
+  "content_commit": "7e2140a285174df657a7cf3d7be3da57bcad8250",
+  "automation": {
+    "title": "旅行サイト・毎時制作",
+    "is_enabled": true,
+    "schedule_unchanged": true,
+    "rule_added": true
+  },
+  "counts": {
+    "new_articles": 0,
+    "existing_guide_improved": 1,
+    "supporting_html_updates": 4,
+    "unique_saved_paths": 10,
+    "public_html_verified": 5,
+    "images_selected": 0,
+    "images_processed": 0,
+    "images_published": 0,
+    "model_courses_reviewed": 8,
+    "prefectures": 47,
+    "destination_articles": 51,
+    "site_html": 60
+  },
+  "verification": {
+    "results": [
+      {
+        "file": "index.html",
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+        "checked_utc": "2026-12-04T12:55:56.055878+00:00",
+        "status": 200,
+        "matches": true,
+        "sha256": "26966582b7987db9a44fc3ef2fbc332a5795eaee96e49d8732abc581604d5e89",
+        "expected_sha256": "26966582b7987db9a44fc3ef2fbc332a5795eaee96e49d8732abc581604d5e89",
+        "bytes": 14052
+      },
+      {
+        "file": "stay.html",
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/stay.html",
+        "checked_utc": "2026-12-04T12:55:56.056975+00:00",
+        "status": 200,
+        "matches": true,
+        "sha256": "ade6cb18762ab4d238268e8d3f8c969c1d653475fb185252f7701c3628847822",
+        "expected_sha256": "ade6cb18762ab4d238268e8d3f8c969c1d653475fb185252f7701c3628847822",
+        "bytes": 4715
+      },
+      {
+        "file": "fukui-drive.html",
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html",
+        "checked_utc": "2026-12-04T12:55:56.058033+00:00",
+        "status": 200,
+        "matches": true,
+        "sha256": "af681280a11e287c87e2e27ee15e78b0fd1f986a4dccac387ea2f199d5fd4475",
+        "expected_sha256": "af681280a11e287c87e2e27ee15e78b0fd1f986a4dccac387ea2f199d5fd4475",
+        "bytes": 10329
+      },
+      {
+        "file": "en.html",
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+        "checked_utc": "2026-12-04T12:55:56.058780+00:00",
+        "status": 200,
+        "matches": true,
+        "sha256": "fc522b18aa3e82da6c810566828ba7c91b2a7707af085cf1d27469903de8f2b1",
+        "expected_sha256": "fc522b18aa3e82da6c810566828ba7c91b2a7707af085cf1d27469903de8f2b1",
+        "bytes": 46347
+      },
+      {
+        "file": "zh.html",
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+        "checked_utc": "2026-12-04T12:55:56.059354+00:00",
+        "status": 200,
+        "matches": true,
+        "sha256": "6917b532934b29d0257824d52ceed0b0b657181a659a592d2e5041500f101bd8",
+        "expected_sha256": "6917b532934b29d0257824d52ceed0b0b657181a659a592d2e5041500f101bd8",
+        "bytes": 45040
+      }
+    ],
+    "verified_html": 5,
+    "all_match": true
+  },
+  "validation": {
+    "html_updated": 5,
+    "new_articles": 0,
+    "existing_guide_improved": 1,
+    "supporting_html_updated": 4,
+    "editorial_policies_updated": 2,
+    "model_courses_reviewed": 8,
+    "internal_links_checked": 143,
+    "scope_only_japantraveladdict": true,
+    "existing_canonicals_preserved": true,
+    "validation": "passed"
+  }
+}

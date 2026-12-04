@@ -1,0 +1,169 @@
+{
+  "run": "2026-12-04T20:15:00+09:00",
+  "timing": {
+    "start_utc": "2026-12-04T11:13:10.971Z",
+    "end_utc": "2026-12-04T11:28:55.666Z",
+    "start_jst": "2026-12-04 20:13:10.971",
+    "end_jst": "2026-12-04 20:28:55.666",
+    "elapsed_seconds": 944.695,
+    "base_sha": "d4b937d691d2368327041c26a6e3906946d83ef1",
+    "first_content_sha": "37da5a4a3d74555ef4c59864a8397fbf55d0197d",
+    "content_sha": "338f8b9ec95cd366d2708c46943b033b301e52c8",
+    "pages_run_url": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47325262304",
+    "pages_conclusion": "success"
+  },
+  "counts": {
+    "new_articles": 0,
+    "improved_articles": 1,
+    "auxiliary_html_updated": 4,
+    "unique_saved_paths": 9,
+    "public_html_verified": 5,
+    "image_reselected_existing": 1,
+    "new_images_selected": 0,
+    "images_processed": 0,
+    "new_image_assets": 0,
+    "unique_images_reused_published": 1,
+    "additional_image_placements": 3,
+    "total_image_placements": 5,
+    "image_html_pages": 4,
+    "public_image_verified": 1,
+    "current_work_unreflected": 0,
+    "prefectures": 47,
+    "destination_articles": 50,
+    "site_html_pages": 57
+  },
+  "verification": {
+    "checked_utc": "2026-12-04T11:27:19.285934+00:00",
+    "results": [
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html",
+        "path": "lake-toya.html",
+        "checked_utc": "2026-12-04T11:27:12.435277+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 26476,
+        "sha256": "d609aa40a7286447351ce3d8ea72131722eebafb21c938b3b3c6f53c66c85cf4",
+        "expected_sha256": "d609aa40a7286447351ce3d8ea72131722eebafb21c938b3b3c6f53c66c85cf4",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+        "path": "en.html",
+        "checked_utc": "2026-12-04T11:27:12.435996+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 45884,
+        "sha256": "74aae5a7c13dc444047d2ac896a9f1385035a67956d1bf3bd0e39f863bf22011",
+        "expected_sha256": "74aae5a7c13dc444047d2ac896a9f1385035a67956d1bf3bd0e39f863bf22011",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+        "path": "zh.html",
+        "checked_utc": "2026-12-04T11:27:12.436434+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 44613,
+        "sha256": "2ec9cf1864b0508a29a3782e5b0464dc5ede7bba55ebdc3756fa8972a66e91ad",
+        "expected_sha256": "2ec9cf1864b0508a29a3782e5b0464dc5ede7bba55ebdc3756fa8972a66e91ad",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+        "path": "index.html",
+        "checked_utc": "2026-12-04T11:27:12.436969+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 12819,
+        "sha256": "834f976e56bc388d85eed22e4921429ded59a9547a1bbf94dae051dc7717d921",
+        "expected_sha256": "834f976e56bc388d85eed22e4921429ded59a9547a1bbf94dae051dc7717d921",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+        "path": "prefectures.html",
+        "checked_utc": "2026-12-04T11:27:12.437562+00:00",
+        "status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "bytes": 7362,
+        "sha256": "66ed9a986775b5c9c434a6d10b8615196a1317c681143ef26b2edb9964e7d7af",
+        "expected_sha256": "66ed9a986775b5c9c434a6d10b8615196a1317c681143ef26b2edb9964e7d7af",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/toya-nakajima-2015.webp",
+        "path": "assets/images/toya-nakajima-2015.webp",
+        "checked_utc": "2026-12-04T11:27:12.438432+00:00",
+        "status": 200,
+        "content_type": "image/webp",
+        "bytes": 109260,
+        "sha256": "62d3dbcbdde2bcb164d86dfda7edf510745852ff12354b9b05b708a3ed142249",
+        "decoded_size": [
+          1600,
+          1066
+        ],
+        "expected_sha256": "62d3dbcbdde2bcb164d86dfda7edf510745852ff12354b9b05b708a3ed142249",
+        "matches_saved_content": true
+      },
+      {
+        "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+        "path": "sitemap.xml",
+        "checked_utc": "2026-12-04T11:27:12.440237+00:00",
+        "status": 200,
+        "content_type": "application/xml",
+        "bytes": 6544,
+        "sha256": "e2dfcaab1d0eb2eb29a4edd62bdfb245f7a9464608b857552b2a82a366a9b272",
+        "expected_sha256": "e2dfcaab1d0eb2eb29a4edd62bdfb245f7a9464608b857552b2a82a366a9b272",
+        "matches_saved_content": true
+      }
+    ],
+    "html_verified": 5,
+    "image_verified": 1,
+    "sitemap_verified": 1
+  },
+  "validation": {
+    "text_files_saved": 7,
+    "public_html_updated": 5,
+    "new_articles": 0,
+    "improved_articles": 1,
+    "prefectures": 47,
+    "destination_articles": 50,
+    "site_html_pages": 57,
+    "sitemap_urls": 57,
+    "image_reselected": 1,
+    "image_processed": 0,
+    "new_image_assets": 0,
+    "additional_image_placements": 3,
+    "total_image_placements": 5,
+    "image_html_pages": 4,
+    "validation": "passed",
+    "internal_links_checked": 190,
+    "all_internal_targets_and_fragments_valid": true,
+    "unchanged_other_image_ledger_rows": true,
+    "public_asset_matches_main_git_blob": true,
+    "image_exif_entries": 0,
+    "mobile_visual_validation": "not_performed",
+    "official_sources": 18,
+    "desktop_browser_visual_validation": true,
+    "language_links_browser_verified": [
+      "ja_to_en_to_zh"
+    ]
+  },
+  "photo_original_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Naka-jima_island%2C_Lake_Toya%2C_Hokkaio_-_Jun_21%2C_2015.jpg",
+  "photo_blob_sha": "f224c9f230ee8d6f4aa33a4439d74128bc1a5e09",
+  "errors": [
+    {
+      "stage": "official primary page fetch",
+      "error": "HTTP Error 503: Service Unavailable; search tool Internal Error",
+      "confirmed": "503 returned by direct request",
+      "unknown": "origin server versus intermediary cause",
+      "resolution": "official search content and tourism association compared; exact holiday dates not asserted"
+    },
+    {
+      "stage": "candidate old-station URL",
+      "error": "Internal Error / URL is not accessible via this tool",
+      "unknown": "initial path versus server response",
+      "resolution": "followed the actual tourism-site heritage link to permanent facility details"
+    }
+  ]
+}

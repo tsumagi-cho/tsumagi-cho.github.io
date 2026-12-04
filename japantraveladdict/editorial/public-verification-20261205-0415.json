@@ -1,0 +1,206 @@
+{
+  "checked_utc": "2026-12-04T19:27:13.356314+00:00",
+  "results": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html",
+      "path": "zuiganji.html",
+      "checked_utc": "2026-12-04T19:27:07.158990+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 23487,
+      "sha256": "61aa9d4ecd7cd6a0d748cbcc8ed081c369c4b5a5a4b3eafdf6798f8d21f183cc",
+      "expected_sha256": "61aa9d4ecd7cd6a0d748cbcc8ed081c369c4b5a5a4b3eafdf6798f8d21f183cc",
+      "matches_saved_content": true,
+      "h1": "宮城｜松島の朝と仙台の夜、牛たん・せり鍋の1泊2日車旅",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "zuiganji.html",
+        "zuiganji-en.html",
+        "zuiganji-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html",
+      "path": "zuiganji-en.html",
+      "checked_utc": "2026-12-04T19:27:07.159908+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 21555,
+      "sha256": "a97623a80166b5ebb7caa025fb922ff0784ea7350a050bb7f6ef6adcc710f9df",
+      "expected_sha256": "a97623a80166b5ebb7caa025fb922ff0784ea7350a050bb7f6ef6adcc710f9df",
+      "matches_saved_content": true,
+      "h1": "Miyagi road trip: Matsushima mornings, Sendai beef tongue and seri hotpot",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "zuiganji.html",
+        "zuiganji-en.html",
+        "zuiganji-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html",
+      "path": "zuiganji-zh.html",
+      "checked_utc": "2026-12-04T19:27:07.160463+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 20499,
+      "sha256": "a4d4e8d8480850a8617b96110e71a315aabfc2488cfb137a19f61e09c44e490e",
+      "expected_sha256": "a4d4e8d8480850a8617b96110e71a315aabfc2488cfb137a19f61e09c44e490e",
+      "matches_saved_content": true,
+      "h1": "宫城两日自驾｜松岛清晨、仙台牛舌与水芹锅之夜",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html"
+      ],
+      "tables": 3,
+      "language_links": [
+        "zuiganji.html",
+        "zuiganji-en.html",
+        "zuiganji-zh.html"
+      ],
+      "photo_attribution_present": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "path": "index.html",
+      "checked_utc": "2026-12-04T19:27:07.160766+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 17774,
+      "sha256": "3a1232921048792e3383edc640ae3ad202be83b07236a2ffe3ccf684214a45e9",
+      "expected_sha256": "3a1232921048792e3383edc640ae3ad202be83b07236a2ffe3ccf684214a45e9",
+      "matches_saved_content": true,
+      "h1": "写真をめくるように、日本を旅しよう。",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "path": "prefectures.html",
+      "checked_utc": "2026-12-04T19:27:07.161266+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 7674,
+      "sha256": "4cf13fb0b7ceb731e47396b3402721508e8d59a0b8b39eafc6a8b9cdb2ca7dd8",
+      "expected_sha256": "4cf13fb0b7ceb731e47396b3402721508e8d59a0b8b39eafc6a8b9cdb2ca7dd8",
+      "matches_saved_content": true,
+      "h1": "47都道府県から旅先を探す",
+      "lang": "ja",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "path": "en.html",
+      "checked_utc": "2026-12-04T19:27:07.162297+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 47253,
+      "sha256": "5c53ea0d82c336aa186e94e66aa313c71732317aae02f6ce625d83d2a9c26db4",
+      "expected_sha256": "5c53ea0d82c336aa186e94e66aa313c71732317aae02f6ce625d83d2a9c26db4",
+      "matches_saved_content": true,
+      "h1": "English | Explore Japan",
+      "lang": "en",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/en.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "path": "zh.html",
+      "checked_utc": "2026-12-04T19:27:07.164876+00:00",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 45885,
+      "sha256": "62b8196ffc698abdf323f38e0ac701ecd061763e753d3a5f29b102eddf9a4417",
+      "expected_sha256": "62b8196ffc698abdf323f38e0ac701ecd061763e753d3a5f29b102eddf9a4417",
+      "matches_saved_content": true,
+      "h1": "简体中文｜探索日本",
+      "lang": "zh-Hans",
+      "canonical": [
+        "https://tsumagi-cho.github.io/japantraveladdict/zh.html"
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/matsushima-bay-20251020.webp",
+      "path": "assets/images/matsushima-bay-20251020.webp",
+      "checked_utc": "2026-12-04T19:27:07.165820+00:00",
+      "status": 200,
+      "content_type": "image/webp",
+      "bytes": 87334,
+      "sha256": "c782c16fe62e0d99d3afe8ade732f285a4c957deb1022bb6ebb9823055e06439",
+      "expected_sha256": "c782c16fe62e0d99d3afe8ade732f285a4c957deb1022bb6ebb9823055e06439",
+      "matches_saved_content": true,
+      "decoded_size": [
+        1600,
+        683
+      ]
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/matsushima-bay-20251020.LICENSE.txt",
+      "path": "assets/images/matsushima-bay-20251020.LICENSE.txt",
+      "checked_utc": "2026-12-04T19:27:07.165366+00:00",
+      "status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "bytes": 950,
+      "sha256": "dac6b8f4ed3e507394eb27460c63bf65fbc02e1013640a74b6ee34c01e1abf3e",
+      "expected_sha256": "dac6b8f4ed3e507394eb27460c63bf65fbc02e1013640a74b6ee34c01e1abf3e",
+      "matches_saved_content": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "path": "sitemap.xml",
+      "checked_utc": "2026-12-04T19:27:07.165992+00:00",
+      "status": 200,
+      "content_type": "application/xml",
+      "bytes": 9316,
+      "sha256": "e9c996c2433f5aa9b231742df161773615d33a526ade3d76269e2eadf86204a2",
+      "expected_sha256": "e9c996c2433f5aa9b231742df161773615d33a526ade3d76269e2eadf86204a2",
+      "matches_saved_content": true,
+      "sitemap_urls": 71
+    }
+  ],
+  "all_match": true,
+  "html_verified": 7,
+  "image_verified": 1,
+  "sitemap_verified": 1,
+  "article_commit": "67a018f959a01687c2c2c15c5dd4de578d4d1936",
+  "base_commit": "c94ae2f6724a6dedab24416d65b9ec2cdb488618",
+  "workflow_run": 47408116660,
+  "workflow_conclusion": "success",
+  "browser_checks": {
+    "japanese": true,
+    "english": true,
+    "simplified_chinese": true,
+    "language_switch_observed": true,
+    "day2_anchor": true,
+    "desktop_screenshot_header": true,
+    "desktop_screenshot_timetable": true,
+    "viewport": 1363,
+    "pageWidth": 1348,
+    "photoLoaded": true,
+    "photoWidth": 1600,
+    "tables": 3,
+    "mobile_visual_check": false,
+    "deliverable": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html#day2"
+  },
+  "counting_note": "7 HTML + WebP + LICENSE.txt + sitemap = 10 distinct public URLs; one unique photo used on four HTML pages.",
+  "initial_check": {
+    "checked_utc": "2026-12-04T19:25:39.801782+00:00",
+    "all_match": false,
+    "outcome": "Initial check during Pages build returned old content and/or 404 for new paths; after successful deployment every checked URL matches saved bytes."
+  }
+}

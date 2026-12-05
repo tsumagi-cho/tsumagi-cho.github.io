@@ -1,0 +1,17 @@
+{
+  "checked_html": 10,
+  "new_primary_articles": 0,
+  "revised_primary_articles": 2,
+  "new_language_pages": 2,
+  "new_full_two_day_courses": 0,
+  "prefectures": 47,
+  "primary_articles": 52,
+  "sitemap_html": 85,
+  "photo_new_selected": 0,
+  "photo_new_processed": 0,
+  "photo_reused_unique": 1,
+  "photo_new_placements": 2,
+  "image_sha256": "956b959ab82c838b3541aa6f562f71854b20d956c09ca67e0f81a82dd8675bca",
+  "errors": [],
+  "mobile_validation": "viewport, scrollable tables, column counts and links checked; no rendered mobile browser inspection"
+}

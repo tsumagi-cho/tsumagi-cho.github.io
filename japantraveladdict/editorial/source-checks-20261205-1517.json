@@ -1,0 +1,210 @@
+[
+  {
+    "url": "http://kitatei-manyoshi.com/",
+    "status": 200,
+    "sha256": "19f477253bcf9bc03920d819898e4ea7037163b32d48f0fce41b7607486d3492"
+  },
+  {
+    "url": "https://gottsuo.jp/ja/shop/013102/",
+    "status": 200,
+    "sha256": "67f61a29a9cb7d709ec6231bee9a323b9af9fe9754a8836e6da5840195e07875"
+  },
+  {
+    "url": "https://habotan.jp/menu/",
+    "status": 200,
+    "sha256": "26c1e273f20c4611967d728fa5f9e49e8e335920aea615ffad65e68f4810e24d"
+  },
+  {
+    "url": "https://hirome.co.jp/access.html",
+    "status": 200,
+    "sha256": "081919461c975caf1d8a84b21a583a5aade9acf3f173853f0857056c608c9019"
+  },
+  {
+    "url": "https://hirome.co.jp/shop-details.php?id=63",
+    "status": 200,
+    "sha256": "08c3c8ba39b44de9800ef642d271f73cf62b7b6a51dd72bbe750ad6541ef5f8f"
+  },
+  {
+    "url": "https://hotelno1.jp/kochi/",
+    "status": 200,
+    "sha256": "1810b7b370cd42eac1f586bd657484a4456460f1b44c942f69a4e4ec284869c9"
+  },
+  {
+    "url": "https://katsurahama-park.com/access/",
+    "status": 200,
+    "sha256": "2645a03f629cfd6a1b6f678ac16640db7a2aace8d53a49d892cf27f3b6e8a4f9"
+  },
+  {
+    "url": "https://katsurahama-park.com/faq.html",
+    "status": 200,
+    "sha256": "eea54d5957ba1d11c280401c9819f10d9108b9b73258916337c2609c6c4bdb92"
+  },
+  {
+    "url": "https://kazuoh.com/lunch/",
+    "status": 200,
+    "sha256": "117ab2e3c53e258e3d8479e6d209449af90493245e2437f7522f85b819477803"
+  },
+  {
+    "url": "https://kochi-tabi.jp/search_spot.html?ID=872&pcflg=PC",
+    "status": 200,
+    "sha256": "bbce36593feb7832f87fecc489066cf8b016cdece8dbb03c798e7925a37e5b60"
+  },
+  {
+    "url": "https://kochipark.jp/kochijyo/access/",
+    "status": 200,
+    "sha256": "1b9f6825866dafdc4bc5efdde99a7bfb98576c1f86eb6b42f731b739ca4f24ac"
+  },
+  {
+    "url": "https://kochipark.jp/kochijyo/usage-fee/",
+    "status": 200,
+    "sha256": "37dfd080fce7c2004f00accd78ee6a593f656dfb7ebddb6f42a84f0f5fd78fe7"
+  },
+  {
+    "url": "https://ryoma-kinenkan.jp/visit/access.html",
+    "status": 200,
+    "sha256": "1cfebf92ea2869674a71a29b1d957ea618a4e238555719ba2e7f505f827dc212"
+  },
+  {
+    "url": "https://ryoma-kinenkan.jp/visit/index.html",
+    "status": 200,
+    "sha256": "e67ecab32cc1159a85435e0d398f7f7c55d0f1f7cabc0e5477a0f2d337d99c93"
+  },
+  {
+    "url": "https://seisuian.jp/",
+    "status": 200,
+    "sha256": "95e75a6084effea40f4bc12a5854c3dd86b050f17f8f01bc2b5529b4762bd094"
+  },
+  {
+    "url": "https://tottori-moa.jp/visit/access/",
+    "status": 200,
+    "sha256": "bebb57c1e9fd4a55594564e738e1f937a641eee74a5cc99b0701366e66781692"
+  },
+  {
+    "url": "https://tottori-moa.jp/visit/info/",
+    "status": 200,
+    "sha256": "afbbdf48d27d47b299f7a957dd525a2457a8bd638c8a18818564abffe2f170a9"
+  },
+  {
+    "url": "https://www.city.kochi.kochi.jp/site/kanko/harimayabashi.html",
+    "status": 200,
+    "sha256": "243cd46fc077a96b6bfc16ec2897cee445715e2090865a8f07f45927f063f51d"
+  },
+  {
+    "url": "https://www.city.kochi.kochi.jp/site/kanko/katsurahamakouen.html",
+    "status": 200,
+    "sha256": "af68132566752f232c7fec3e31785857613ed3ec4c8d6b06303ef390d9971fbd"
+  },
+  {
+    "url": "https://www.e-hokuei.net/soshiki/8/1692.html",
+    "status": 200,
+    "sha256": "935f14791aacf01460f8cc2826869db50b26eb1007347ce15a7435a20945caa9"
+  },
+  {
+    "url": "https://www.encho-en.com/enchoen/access/",
+    "status": 200,
+    "sha256": "503e32474d87e1caa2e91a89b17e3a833432c1ecf0ba23124a0238ad87fb833d"
+  },
+  {
+    "url": "https://www.encho-en.com/enchoen/information/",
+    "status": 200,
+    "sha256": "96aa8a5a5e12ea11790783700090dc41895cc8cac837c388eca3cdb25bcdb71d"
+  },
+  {
+    "url": "https://www.gamf.jp/1723.html",
+    "status": 200,
+    "sha256": "a0673ef3377dcdd66aac138001ef9ee3d5c64f48b90ef93809052ffbec2c6d19"
+  },
+  {
+    "url": "https://www.gamf.jp/3814.html",
+    "status": 200,
+    "sha256": "44838de9249f4ee8fdabfcde7edd095162643cf65f289f2837b7441d24555799"
+  },
+  {
+    "url": "https://www.gamf.jp/42.html",
+    "status": 200,
+    "sha256": "8c4127067506237e85689eb4fdb5104b04c82af7703a3b9bd5211593cb324d49"
+  },
+  {
+    "url": "https://www.hawai-togo.jp/html/guide01_05.html",
+    "status": 200,
+    "sha256": "648668135cde332d2eb0292144250ff59404379cc66c01bbc0811a308ed62d35"
+  },
+  {
+    "url": "https://www.honke-yosakoi.jp/access",
+    "status": 200,
+    "sha256": "e1a3f2632e3e411bbd6ecb8fbb6255f8b14ec4c3c07c3a08fb45cdca60786dfc"
+  },
+  {
+    "url": "https://www.hotelno1.jp/kochi/facility.html",
+    "status": 200,
+    "sha256": "3e999c97aabe856a8f79347b17f980edd252c76138808fac093fe29fbda6c03f"
+  },
+  {
+    "url": "https://www.kfca.jp/mangakan/?page_id=79",
+    "status": 200,
+    "sha256": "f4dd5785718a9a381c678cc8dd5ade2928ac4a730f2826511b483ef66b99aec6"
+  },
+  {
+    "url": "https://www.kochi-johaku.jp/guide/",
+    "status": 200,
+    "sha256": "af8190185bb8e2cddd9b18aed8264f72f9acde1abdd7de2be6a5fec0fe5c282a"
+  },
+  {
+    "url": "https://www.kurayoshi-kankou.jp/access/",
+    "status": 200,
+    "sha256": "1d26752924671dadfee66f55d2526135be02c9d13d4aaed3f181f191f6ac9fc8"
+  },
+  {
+    "url": "https://www.kurayoshi-kankou.jp/discoverwest/",
+    "status": 200,
+    "sha256": "5ae032af5e4d949e8c954ac9bcbda715e47325076b2803ad7d0ab4c7e8e25ee0"
+  },
+  {
+    "url": "https://www.kurayoshi-kankou.jp/guide",
+    "status": 200,
+    "sha256": "a1d5ec0d426e440adaa0b728981c8145fc25d3aa993d7a578b8ab5147621ee36"
+  },
+  {
+    "url": "https://www.kurayoshi-kankou.jp/manyoshi",
+    "status": 200,
+    "sha256": "2e4b73605f871dfb4a55095b3a7378ffb534c92419f5f6e7598e3eead2495f2a"
+  },
+  {
+    "url": "https://www.kurayoshi-kankou.jp/toyotake/",
+    "status": 200,
+    "sha256": "ab99a5ad8f58320348bc4bf4068af0b1aef599f5af6060347dfd2d472bfec143"
+  },
+  {
+    "url": "https://www.kurayoshi-kankou.jp/utsubuki-kouen/",
+    "status": 200,
+    "sha256": "f14d9ed6838e44e816b7ac1a07e92ef50462fa972ba25c9b189f863ef5c4726e"
+  },
+  {
+    "url": "https://www.kurayoshi-kankou.jp/yodoya/",
+    "status": 200,
+    "sha256": "8319aecf040729ec77bb736871980076588060a8c20f1c31564cd1ab56f28f36"
+  },
+  {
+    "url": "https://www.makino.or.jp/guide/",
+    "status": 200,
+    "sha256": "a78a9b390770c49c32e176a938b0ab12452a39572af32998a76e44ed847f11c0"
+  },
+  {
+    "url": "https://www.pref.tottori.lg.jp/303439.htm",
+    "status": 200,
+    "sha256": "9f0f26ec6393a1655c74d56767702b80caa2978a8cfe213c2d0060f23b833d7d"
+  },
+  {
+    "url": "https://www.tottori-guide.jp/tourism/tour/view/159",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.tottori-guide.jp/tourism/tour/view/659",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://yukinavi.net/",
+    "status": 200,
+    "sha256": "216d8e9ecba22ad5e2339ba66d857d009d50f23724e0230aa9f7ae0fa2309898"
+  }
+]

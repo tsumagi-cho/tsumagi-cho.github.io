@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const counterId = ""; // Set to the newly issued public data-id. Never store the private management key.
-  const counterStyle = "30";
+  const counterStyle = "3300";
   if (!/^\d{5,20}$/.test(counterId)) return; // No external request or dummy counter before activation.
   if (!location.pathname.startsWith("/japantraveladdict/")) return;
   if (document.querySelector('script[src="https://www.stats4u.net/s4u.js"]')) return;

@@ -1,0 +1,769 @@
+{
+  "content_commit": "77907d85fec808f92a81977335424d20ab277007",
+  "workflow_run": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47484211892",
+  "checks": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "checked_utc": "2026-12-05T05:31:42.215124+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/",
+      "bytes": 19420,
+      "sha256": "c0664bf6f78d38f79991db84ec988fe287b99677370715a6868cb16be11ce35f"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/matsumoto.html",
+      "checked_utc": "2026-12-05T05:31:42.217121+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/matsumoto.html",
+      "bytes": 8484,
+      "sha256": "a946e6decc5de42ffd001cc3f71fa54ab590190b03b72ce8666fb34f81576e10"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html",
+      "checked_utc": "2026-12-05T05:31:42.217691+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html",
+      "bytes": 7139,
+      "sha256": "d89d36f3c1363262e6a586d3dca5bf485dc58d83027a98167e802c92c28b5d15"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html",
+      "checked_utc": "2026-12-05T05:31:42.218173+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html",
+      "bytes": 8154,
+      "sha256": "9958ca9b326df1eee33a8a146072b3d6d6fa898f064b1edd78d704c3c656755e"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/stay.html",
+      "checked_utc": "2026-12-05T05:31:42.218583+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/stay.html",
+      "bytes": 4715,
+      "sha256": "ade6cb18762ab4d238268e8d3f8c969c1d653475fb185252f7701c3628847822"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "checked_utc": "2026-12-05T05:31:42.219010+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "bytes": 44158,
+      "sha256": "2bc308925b69b46460ea06ae14cebb435a323de07795899fa35302e0bdf6b7cd",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "checked_utc": "2026-12-05T05:31:42.220384+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "bytes": 43035,
+      "sha256": "9ef46218b0df9f379df719550b73e05c8a2af702168365bb4cedff19ea24b039",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/stay-regions.html",
+      "checked_utc": "2026-12-05T05:31:42.224026+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/stay-regions.html",
+      "bytes": 4812,
+      "sha256": "a5779db051415e784a9a11cc48ec4f20efc04438a7bf195dcf2b243f6e59bd64"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/policy.html",
+      "checked_utc": "2026-12-05T05:31:48.177960+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/policy.html",
+      "bytes": 3192,
+      "sha256": "f55f50df28e1d6ee782f440676e17340440a2fa973796160c9b18cac9d1d87fc"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html",
+      "checked_utc": "2026-12-05T05:31:48.189149+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html",
+      "bytes": 21192,
+      "sha256": "27368339236597884acb1b7bc4e311dc6588e203bffffea364f7f5ae5ef15d29"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shiga-gardens.html",
+      "checked_utc": "2026-12-05T05:31:48.206825+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/shiga-gardens.html",
+      "bytes": 4157,
+      "sha256": "c64f801b2c51a3a47b74c33c760519da84dc4899c0f40d02f79d32c993c77853"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html",
+      "checked_utc": "2026-12-05T05:31:48.207179+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html",
+      "bytes": 18985,
+      "sha256": "5f3accd2dd219d6167048d725ecde326e35318aeca611d1796810957234f3699"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kashima.html",
+      "checked_utc": "2026-12-05T05:31:48.211022+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kashima.html",
+      "bytes": 7237,
+      "sha256": "778afccf281bfb534ddbfd3597190d3c2a84ad4ca294667b9877963548dc31f5"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/genkyuen.html",
+      "checked_utc": "2026-12-05T05:31:48.235171+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/genkyuen.html",
+      "bytes": 4932,
+      "sha256": "c658dd782f9d7b8be30b6690b190630125fb703086a358b4548bedf079b24996"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sagawa.html",
+      "checked_utc": "2026-12-05T05:31:48.238777+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/sagawa.html",
+      "bytes": 5030,
+      "sha256": "c588dffb445ef2f92cf1792aecc7b9129cbd2858f6ae23df97977aafc894516a"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html",
+      "checked_utc": "2026-12-05T05:31:48.246815+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html",
+      "bytes": 26476,
+      "sha256": "d609aa40a7286447351ce3d8ea72131722eebafb21c938b3b3c6f53c66c85cf4"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kakunodate.html",
+      "checked_utc": "2026-12-05T05:31:52.988056+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kakunodate.html",
+      "bytes": 8394,
+      "sha256": "1b5ff5214b048246fbdf12ecf6e877b77f30ebcf4b743eb2e6dc4e7069bdf249"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html",
+      "checked_utc": "2026-12-05T05:31:53.034836+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html",
+      "bytes": 23159,
+      "sha256": "ed9b204bbc5b7544429fcf3ec18338690ffd05c9b23c21ac892c56f61521764d"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "checked_utc": "2026-12-05T05:31:53.036051+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "bytes": 8013,
+      "sha256": "ef4a4de21ffb40be764e02d9e9d4ca7636933105dff574dae4cec9f15290e0f5",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html",
+      "checked_utc": "2026-12-05T05:31:53.042702+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html",
+      "bytes": 26274,
+      "sha256": "2f80c2832a97c3d57965b1fb155756727de952506fd7da0a147f5ab50412c965"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html",
+      "checked_utc": "2026-12-05T05:31:53.082898+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html",
+      "bytes": 20706,
+      "sha256": "d706db1aee98d76c2055e140cca3be799745b844fa7c66631d2738e075885ef0"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html",
+      "checked_utc": "2026-12-05T05:31:53.090861+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html",
+      "bytes": 25539,
+      "sha256": "0d2723633fbaf1889f1d80a879fd4e18e435461392b700c5b97049334b81dd84"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html",
+      "checked_utc": "2026-12-05T05:31:53.108896+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html",
+      "bytes": 25491,
+      "sha256": "fdaf2a181bfa94c35829521c4c58bb49496ffc5974199b2dcf2bf32ae94a2a0f"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html",
+      "checked_utc": "2026-12-05T05:31:53.191329+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html",
+      "bytes": 24320,
+      "sha256": "c1d2ca9d712cd53a5694023d7c30fe72d4abd7cc574d6fd79eeeca3267a398e7"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/okayama-korakuen.html",
+      "checked_utc": "2026-12-05T05:31:58.566809+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/okayama-korakuen.html",
+      "bytes": 6292,
+      "sha256": "dec8f50d02b577f98e1212fab5be8301d2bb3e1e5dc0c8bea5dfff494ce5739b"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nagasaki-peace.html",
+      "checked_utc": "2026-12-05T05:31:58.602807+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nagasaki-peace.html",
+      "bytes": 8941,
+      "sha256": "2cf161ca7b65af04ddc9342514879a789f95a781c43cdc624025f1964a0001fa"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html",
+      "checked_utc": "2026-12-05T05:31:58.638930+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html",
+      "bytes": 17362,
+      "sha256": "ad8ff9da1c35c3a9fb3a608f77b272eb2b91d77bf8eb136026ccf57ec082e54f",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html",
+      "checked_utc": "2026-12-05T05:31:58.646769+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html",
+      "bytes": 25523,
+      "sha256": "b859f4d1507f1bc60ac29a9b8df32af4bc71c2d78db199c4b6620afe1e1a6c62"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html",
+      "checked_utc": "2026-12-05T05:31:58.666761+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html",
+      "bytes": 19524,
+      "sha256": "40453daa029bba3a95baf45449a4995a9a538bbea9ea0b61dbb193ced03efdf2"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nagoya-castle.html",
+      "checked_utc": "2026-12-05T05:31:58.674712+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nagoya-castle.html",
+      "bytes": 4852,
+      "sha256": "b0c97601523f3d846c3e47791931ac38f7766ac4b228f003dd60f32d770940b1"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kinkakuji.html",
+      "checked_utc": "2026-12-05T05:31:58.686842+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kinkakuji.html",
+      "bytes": 3894,
+      "sha256": "cb119e58d9fef68eba7b5b1e29677a6a588101c514f67cb14fd0ede61672c7b5"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/dazaifu.html",
+      "checked_utc": "2026-12-05T05:31:58.694809+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/dazaifu.html",
+      "bytes": 4230,
+      "sha256": "4864ed53ac7af4c097bcec8e9532c686db3cf1e45c1ef56c71391fc2e8f06b6e"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/chusonji.html",
+      "checked_utc": "2026-12-05T05:32:03.714795+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/chusonji.html",
+      "bytes": 11255,
+      "sha256": "09bc570eb30b4ce6ede8e159b3a960357a07237335b8c99f470c36f45f43067f"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiryuji.html",
+      "checked_utc": "2026-12-05T05:32:03.758895+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/zuiryuji.html",
+      "bytes": 4389,
+      "sha256": "afa49d380e645ed0804801eea0e5120ca0476bd490b85ae1574dfb24e9ad88ff"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/senganen.html",
+      "checked_utc": "2026-12-05T05:32:03.770389+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/senganen.html",
+      "bytes": 4558,
+      "sha256": "13882cf7c28fcbb61ccfb7228bd800949eafe778ba6f1cdda982c2d4c489ce5c"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/dogo-onsen.html",
+      "checked_utc": "2026-12-05T05:32:03.771037+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/dogo-onsen.html",
+      "bytes": 8582,
+      "sha256": "1195cddb90356b4e521d09021fbb5ee715d6fed530120823443f1f883c75ea47"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shukkeien.html",
+      "checked_utc": "2026-12-05T05:32:03.778012+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/shukkeien.html",
+      "bytes": 9571,
+      "sha256": "e6618af2ef20bcebfb4292aedd4f6e67257605c80f3a74fd213dae4558d0c775"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/yamadera.html",
+      "checked_utc": "2026-12-05T05:32:03.807011+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/yamadera.html",
+      "bytes": 9591,
+      "sha256": "c4aae2b10edf7374f879ce1a61824f65c8a0c044b4d686ebd8a7a98806146568"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/takachiho.html",
+      "checked_utc": "2026-12-05T05:32:03.814764+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/takachiho.html",
+      "bytes": 4798,
+      "sha256": "ac098a68db7981e9f34d0286a1ea010b2e4acd061d36accf06fe47f7d0798eed"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/tsurugajo.html",
+      "checked_utc": "2026-12-05T05:32:03.826900+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/tsurugajo.html",
+      "bytes": 4629,
+      "sha256": "b280ec0a8fbeb69f35d0bbac8676cfb0a6983f1c69af612d073ed472030306bd"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/uzunomichi.html",
+      "checked_utc": "2026-12-05T05:32:09.136819+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/uzunomichi.html",
+      "bytes": 4289,
+      "sha256": "1d339e2b105efdaa98a4a7ce61ca393dbd76cb6f780cd62fa119b1a9a3fb9145"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/beppu-jigoku.html",
+      "checked_utc": "2026-12-05T05:32:09.147717+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/beppu-jigoku.html",
+      "bytes": 6120,
+      "sha256": "ee9b01ccdd76e743e8cfb218e7b921e96124104b05c85a3f86f92d08f3c697bc"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/chofu-garden.html",
+      "checked_utc": "2026-12-05T05:32:09.185491+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/chofu-garden.html",
+      "bytes": 4842,
+      "sha256": "3c116f4741753452ead2ab05baa5a71242477078929670fa4419a2659d552824"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/yahiko.html",
+      "checked_utc": "2026-12-05T05:32:09.186726+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/yahiko.html",
+      "bytes": 3497,
+      "sha256": "a28046caf530c55c26e0889f44bb44cbfc043a8a2e8bbdaecb51b3da1e66df66"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/himeji-castle.html",
+      "checked_utc": "2026-12-05T05:32:09.190825+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/himeji-castle.html",
+      "bytes": 4579,
+      "sha256": "47c1bff65c499f69e03e9fd679867e24fb048630bea969bb55aff43574096329"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/suizenji.html",
+      "checked_utc": "2026-12-05T05:32:09.202842+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/suizenji.html",
+      "bytes": 3686,
+      "sha256": "3dba77f8b9278ed38d196bfbfdd94d93edf81cd286c73893f019bf6ffde5c714"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/gujo-hachiman.html",
+      "checked_utc": "2026-12-05T05:32:09.229034+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/gujo-hachiman.html",
+      "bytes": 3943,
+      "sha256": "8ebea5b7a881076246d459bf31edc7949392c49b0ed4b5cacff19507e052a952"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ise-jingu.html",
+      "checked_utc": "2026-12-05T05:32:09.229329+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/ise-jingu.html",
+      "bytes": 3973,
+      "sha256": "ebb6ab43c4b404700649030da7062d715af9a1addfd666e784428ba62cc4f940"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/erinji.html",
+      "checked_utc": "2026-12-05T05:32:11.953090+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/erinji.html",
+      "bytes": 4229,
+      "sha256": "c8d667f5f56c3412f9b44e86b7361df3ce0a197d6a101ee3b6566907e08a07f1"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kongobuji.html",
+      "checked_utc": "2026-12-05T05:32:11.995123+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kongobuji.html",
+      "bytes": 4428,
+      "sha256": "e3ce1f0870b7b03c4bccf4883446c4c9bf5bdce78b930276b62e75b5529f51dc"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shitennoji.html",
+      "checked_utc": "2026-12-05T05:32:11.996451+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/shitennoji.html",
+      "bytes": 4462,
+      "sha256": "627311bb1506f654369a8535ce835ebfc6dde52eea8c06c65f47817d8f538e32"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/naritasan.html",
+      "checked_utc": "2026-12-05T05:32:11.998322+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/naritasan.html",
+      "bytes": 4247,
+      "sha256": "9263490e60ceb807f52056daa0733bcb4eb40dc12b38fab17874761e104bdd45"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenchoji.html",
+      "checked_utc": "2026-12-05T05:32:12.002739+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kenchoji.html",
+      "bytes": 3694,
+      "sha256": "758f4205fa8b3cce75665b29b5568bc0835291d5aa7fa8a184191c51a81dd2a6"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/rikugien.html",
+      "checked_utc": "2026-12-05T05:32:12.007090+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/rikugien.html",
+      "bytes": 4064,
+      "sha256": "fa1700a66ba9b43e7bafc290ece7584d46a00c8b2e9f6d7d95ab2cf487ab5a8e"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ikaho.html",
+      "checked_utc": "2026-12-05T05:32:12.007753+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/ikaho.html",
+      "bytes": 4272,
+      "sha256": "23e5de4433464802a7b973e3e7f15e3aa20916e5399b4b1f03161c5459b0ab3a"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kawagoe.html",
+      "checked_utc": "2026-12-05T05:32:12.011262+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kawagoe.html",
+      "bytes": 4332,
+      "sha256": "d4a322ef58b76267dd3b45e2ca9b24a6d5838a1dc7434b8b6b081cec0a3aecd9"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/shinkyo.html",
+      "checked_utc": "2026-12-05T05:32:15.822936+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/shinkyo.html",
+      "bytes": 4286,
+      "sha256": "2c3a38e871d1f535fe5acf74e4cfec65814754595d11aac88fc1833e9e673b4c"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html",
+      "checked_utc": "2026-12-05T05:32:15.864271+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html",
+      "bytes": 18900,
+      "sha256": "414a6f47a22d0127f45be11933b1b6e411ec0fc7d0ddcbae33a2107a4845c4fe"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html",
+      "checked_utc": "2026-12-05T05:32:15.869996+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html",
+      "bytes": 15299,
+      "sha256": "97bcc78a1f27249341eaffae20d53d2932a09a03d09fd2235932d97ccf3856ce"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html",
+      "checked_utc": "2026-12-05T05:32:15.877272+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html",
+      "bytes": 15258,
+      "sha256": "bb0eacbeb5b2978cb5bbf35034a38996e750f6a6b2c625f5a065b06c78a20592"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html",
+      "checked_utc": "2026-12-05T05:32:15.879761+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html",
+      "bytes": 23189,
+      "sha256": "fe0f582d0fe75c5107aa74e3454d47153923ef0de512f0bc151777cc76adb5fe"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html",
+      "checked_utc": "2026-12-05T05:32:15.914727+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html",
+      "bytes": 19884,
+      "sha256": "cb9dd61e055839243e7738a1b9f2c0376461f1b077fd0eebdefaf32935b411c5"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html",
+      "checked_utc": "2026-12-05T05:32:15.934783+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html",
+      "bytes": 18997,
+      "sha256": "dcd04053b4360af353cbe3d971ab35ea86353e47a779318ab028808c5bbf2b03"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html",
+      "checked_utc": "2026-12-05T05:32:15.935164+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html",
+      "bytes": 18917,
+      "sha256": "1a382c53b46a526e18d057067179f22f3a501c43eee4d395d2327a08bf07e2f4"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html",
+      "checked_utc": "2026-12-05T05:32:21.083131+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html",
+      "bytes": 17588,
+      "sha256": "aa12e801d5550737746bd19f65660f55db2f5aeb6310d10fe46687ce426683f1"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html",
+      "checked_utc": "2026-12-05T05:32:21.083930+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html",
+      "bytes": 17497,
+      "sha256": "20b576055e73fb7cc868851d2ede700e45d6231ccdd221d8cc6977ec4acd673a"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html",
+      "checked_utc": "2026-12-05T05:32:21.085278+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html",
+      "bytes": 16776,
+      "sha256": "13e6cde8800f28e21d8dcd0739fd9a33c34824a99b82d0b04f6c0689e3086d51"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html",
+      "checked_utc": "2026-12-05T05:32:21.090864+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html",
+      "bytes": 22679,
+      "sha256": "25a261ca571182ef3c446fcc7470882781c19a8a2b344cde43e362136158e936"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html",
+      "checked_utc": "2026-12-05T05:32:21.123021+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html",
+      "bytes": 20937,
+      "sha256": "5471e527c70468d10931b2cc27f8d00a0873d7cbc1c1a7830a54b1661e62eec4"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html",
+      "checked_utc": "2026-12-05T05:32:21.146861+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html",
+      "bytes": 23442,
+      "sha256": "a9567dc34e1c9bbd941f3510c192e338b269aedd3779d0e28fb7bb738aa478a5"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html",
+      "checked_utc": "2026-12-05T05:32:21.151416+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html",
+      "bytes": 22314,
+      "sha256": "3495def8864f1a697308254e9ce9772d24a7e22c226e2d359a0ba1f1d7b843e3"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html",
+      "checked_utc": "2026-12-05T05:32:21.151778+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html",
+      "bytes": 21247,
+      "sha256": "957ebabf7428b87113df7fe18800d336c48e147de0cf2020d0d32e2c6a0f463c"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html",
+      "checked_utc": "2026-12-05T05:32:26.527152+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html",
+      "bytes": 20256,
+      "sha256": "5fb5fad4828ae3391b5309dd62b192297c7d1464b143b4f6ab92416a86b11b77"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-en.html",
+      "checked_utc": "2026-12-05T05:32:26.530673+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-en.html",
+      "bytes": 17601,
+      "sha256": "237fe43c5a86aecd4f32c51e6a0c497e8f628a2dd3564ce69fa63831cbb671a0"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-zh.html",
+      "checked_utc": "2026-12-05T05:32:26.551643+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-zh.html",
+      "bytes": 16541,
+      "sha256": "b8279eee0c81dce5fefaa8989515758e3e1238680b79fbd460780cd577c1ceb0"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nara-drive-en.html",
+      "checked_utc": "2026-12-05T05:32:26.552084+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nara-drive-en.html",
+      "bytes": 19532,
+      "sha256": "3c51ecac36932dbbb8b0dbfc653cdd098e55e46000d82d8b434542e6edc4e8bf"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/nara-drive-zh.html",
+      "checked_utc": "2026-12-05T05:32:26.552414+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/nara-drive-zh.html",
+      "bytes": 18240,
+      "sha256": "0788609ad5203fab815a9b7541dbe41db19bdac884fa61f5236e95ae48ea030e"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/chusonji-en.html",
+      "checked_utc": "2026-12-05T05:32:26.552663+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/chusonji-en.html",
+      "bytes": 8818,
+      "sha256": "7bdb976265aa8056eb8f97e2d753a70303bf2e16f53c93037b41b2d8431f8be7"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/chusonji-zh.html",
+      "checked_utc": "2026-12-05T05:32:26.563038+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/chusonji-zh.html",
+      "bytes": 8286,
+      "sha256": "a02287cc3ad937f203c7d58dde0bfe5191057bfab777d850a5fb0ed65faa99f0"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-en.html",
+      "checked_utc": "2026-12-05T05:32:26.563262+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-en.html",
+      "bytes": 9218,
+      "sha256": "b10716e8cb8640cda69c01f14eb2941d2ba66a4e4564bf1fce2856e3dfbab4cd"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-zh.html",
+      "checked_utc": "2026-12-05T05:32:33.494994+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-zh.html",
+      "bytes": 8517,
+      "sha256": "98f7f717340b6a858dfbcb2bb3f83aba14d06bee332c23de2f528b5ce3f5a20e"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html",
+      "checked_utc": "2026-12-05T05:32:33.526998+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html",
+      "bytes": 15710,
+      "sha256": "2507c8000adfe177beba9e79e17c1773137aa9c524b17be117cf570d38baf342",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html",
+      "checked_utc": "2026-12-05T05:32:33.538752+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html",
+      "bytes": 15038,
+      "sha256": "e9c13eaaff493a7320f37d9ee01fcd45947171cb131c1d6194777d52909a63c2",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/index.html",
+      "checked_utc": "2026-12-05T05:32:33.539283+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/index.html",
+      "bytes": 19420,
+      "sha256": "c0664bf6f78d38f79991db84ec988fe287b99677370715a6868cb16be11ce35f",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "checked_utc": "2026-12-05T05:32:33.539817+00:00",
+      "status": 200,
+      "final_url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "bytes": 10715,
+      "sha256": "a55dc23c71b14997d4d8384cb13275b4c84f7f67744c7350d7c389ebb22d3831",
+      "matches_saved": true
+    }
+  ],
+  "validation": {
+    "checked_html": 7,
+    "sitemap_html": 83,
+    "prefectures": 47,
+    "primary_articles": 52,
+    "new_primary_articles": 0,
+    "revised_primary_articles": 1,
+    "new_language_pages": 2,
+    "new_full_two_day_courses": 1,
+    "model_cards": 15,
+    "full_two_day_courses": 13,
+    "photo_selected": 0,
+    "photo_processed": 0,
+    "photo_published": 0,
+    "errors": [],
+    "mobile_check": "CSS overflow, viewport and table structure checked; no rendered mobile browser inspection"
+  },
+  "web_open_error": "Public ritsurin.html web search open returned Internal Error; HTTP GET results recorded separately.",
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "sitemap_html_count": 83,
+  "sitemap_html_http200": 83,
+  "changed_html_byte_matches": 7,
+  "changed_sitemap_byte_matches": 1,
+  "http_requests_including_home_aliases": 85,
+  "persistent_unique_changed_paths": 15,
+  "location_records": 17,
+  "later_recheck": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "checked_utc": "2026-12-05T05:32:58.404459+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/index.html",
+      "checked_utc": "2026-12-05T05:32:58.404947+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "checked_utc": "2026-12-05T05:32:58.405371+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html",
+      "checked_utc": "2026-12-05T05:32:58.405801+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html",
+      "checked_utc": "2026-12-05T05:33:10.421943+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html",
+      "checked_utc": "2026-12-05T05:33:10.422648+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "checked_utc": "2026-12-05T05:33:10.423063+00:00",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "checked_utc": "2026-12-05T05:33:10.423378+00:00",
+      "error": "<urlopen error timed out>"
+    }
+  ],
+  "source_checks_summary": {
+    "http200": 20,
+    "requests": 22,
+    "http403": 2,
+    "official_web_open_fallback": "活・一鶴は公式本文をweb openで確認"
+  }
+}

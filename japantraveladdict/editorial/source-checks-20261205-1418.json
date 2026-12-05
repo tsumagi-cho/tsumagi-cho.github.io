@@ -1,0 +1,152 @@
+[
+  {
+    "url": "https://ritsuringarden.com/ritsurin/",
+    "checked_utc": "2026-12-05T05:32:00.239826+00:00",
+    "status": 200,
+    "sha256": "1917080f296710a5b6b9e953b609b03a742c70f06967d2819aad1238c4e0cf5b",
+    "bytes": 91350
+  },
+  {
+    "url": "https://www.my-kagawa.jp/ritsuringarden/wasen/reserve",
+    "checked_utc": "2026-12-05T05:32:00.240344+00:00",
+    "status": 200,
+    "sha256": "cd820f80405e45f99168d20546061c8fe090be9b462422da3336f026c7a4dc84",
+    "bytes": 19518
+  },
+  {
+    "url": "https://www.my-kagawa.jp/point/285/",
+    "checked_utc": "2026-12-05T05:32:00.240778+00:00",
+    "status": 200,
+    "sha256": "9385d6854e722ef62fafa1ff12f010984d42ed137e95ec5a9f5eaf1419e490a6",
+    "bytes": 80847
+  },
+  {
+    "url": "https://www.kmuseum.pref.kagawa.lg.jp/visitor/hours/",
+    "checked_utc": "2026-12-05T05:32:00.241247+00:00",
+    "status": 200,
+    "sha256": "2efd1e2799e8b1934023d4221c2d109655a7219d25fb281f86e9e1865622563c",
+    "bytes": 105300
+  },
+  {
+    "url": "https://www.kmuseum.pref.kagawa.lg.jp/visitor/fee/",
+    "checked_utc": "2026-12-05T05:32:00.241667+00:00",
+    "status": 200,
+    "sha256": "a12dee5041f4d184b95eec52889cb244c41460531e610d7289416d8090382684",
+    "bytes": 131294
+  },
+  {
+    "url": "https://www.kitahama-alley.com/access",
+    "checked_utc": "2026-12-05T05:32:00.242144+00:00",
+    "status": 200,
+    "sha256": "e05ace653a9d2c9eea11b311f60ae89d96d2f180810bb51828414119567bde74",
+    "bytes": 565060
+  },
+  {
+    "url": "https://www.city.takamatsu.kagawa.jp/museum/takamatsu/info/gaiyou.html",
+    "checked_utc": "2026-12-05T05:32:00.242970+00:00",
+    "status": 200,
+    "sha256": "bbe26eba18e7854d7225bab450e8e2a01c3c1f24a472d57da77f1a326e3ade64",
+    "bytes": 16594
+  },
+  {
+    "url": "https://www.setokatu.com/",
+    "checked_utc": "2026-12-05T05:32:00.249129+00:00",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.ikkaku.co.jp/takamatsu/info.html",
+    "checked_utc": "2026-12-05T05:32:04.345422+00:00",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.jrclement.co.jp/inn/takamatsu/faq/",
+    "checked_utc": "2026-12-05T05:32:04.525539+00:00",
+    "status": 200,
+    "sha256": "faf142c16d4239ef561a29c9844e444aa1b9808ec8a2e97bf69ba847ba9af454",
+    "bytes": 58262
+  },
+  {
+    "url": "https://www.jrclement.co.jp/inn/takamatsu/inquiry-faq/",
+    "checked_utc": "2026-12-05T05:32:05.268545+00:00",
+    "status": 200,
+    "sha256": "000c29da578d148a675b1a0a8baa1239c69f6a4dd25b7d965a43c527dd6a4c75",
+    "bytes": 27131
+  },
+  {
+    "url": "https://www.my-kagawa.jp/point/298/",
+    "checked_utc": "2026-12-05T05:32:05.350634+00:00",
+    "status": 200,
+    "sha256": "5593514ad0cac03ba4dfb92e63e730715d4a3c0492d7a3e6766048ed91e5f7c1",
+    "bytes": 80307
+  },
+  {
+    "url": "https://www.my-kagawa.jp/point/280",
+    "checked_utc": "2026-12-05T05:32:05.650083+00:00",
+    "status": 200,
+    "sha256": "940cd7eed3a8a0124d3d12310964b5713f4f3e77e329b9657bf8c89ce64d65b1",
+    "bytes": 69598
+  },
+  {
+    "url": "https://www.my-kagawa.jp/point/4144/",
+    "checked_utc": "2026-12-05T05:32:05.840097+00:00",
+    "status": 200,
+    "sha256": "dac5ceb4b30a3c6340cc3e98a7af881e80aaa2e2d6463b7cb2ba4c18505cdfc1",
+    "bytes": 80424
+  },
+  {
+    "url": "https://www.shikokumura.or.jp/information/",
+    "checked_utc": "2026-12-05T05:32:09.096694+00:00",
+    "status": 200,
+    "sha256": "3c2f849f1b7144a2b701632454673533741ff5967c39b828f0a89713abbc8abc",
+    "bytes": 43735
+  },
+  {
+    "url": "https://www.shikokumura.or.jp/guide/",
+    "checked_utc": "2026-12-05T05:32:09.157316+00:00",
+    "status": 200,
+    "sha256": "d206ff5742fe7ae2b880f4cf1124d84019e83e70e7129972bcc65f13243f1974",
+    "bytes": 216451
+  },
+  {
+    "url": "https://www.shikokumura.or.jp/news/",
+    "checked_utc": "2026-12-05T05:32:09.264566+00:00",
+    "status": 200,
+    "sha256": "6196f08a4bee21aa51f946e5c9772387626a22e36024beeb1dc6120e47f72f36",
+    "bytes": 54639
+  },
+  {
+    "url": "https://www.shikokumura.or.jp/guide/facilities/shikokumura-waraya-udon/",
+    "checked_utc": "2026-12-05T05:32:09.579236+00:00",
+    "status": 200,
+    "sha256": "1bd1dec16261d49f9479b7d09b33ef8519b603a8260f7ad7ad42fad848db28bc",
+    "bytes": 36558
+  },
+  {
+    "url": "https://www.shikoku-cable.co.jp/yakuri/timetable/",
+    "checked_utc": "2026-12-05T05:32:09.623680+00:00",
+    "status": 200,
+    "sha256": "539dffa5a3939a14c50839af42f3bf46598241789d911a2a29702b3e67dca90d",
+    "bytes": 42174
+  },
+  {
+    "url": "https://www.shikoku-cable.co.jp/yakuri/price/",
+    "checked_utc": "2026-12-05T05:32:09.626735+00:00",
+    "status": 200,
+    "sha256": "c4fb958190ad69abc2245ddf297b0321c1d17d36fc476324cddacf985ee6973c",
+    "bytes": 43033
+  },
+  {
+    "url": "https://www.shikoku-cable.co.jp/yakuri/access/",
+    "checked_utc": "2026-12-05T05:32:09.836717+00:00",
+    "status": 200,
+    "sha256": "7dcf7cef53d51980f0404c79e27486ee84a903cbe221749c06aa4cfc29ffbc82",
+    "bytes": 44738
+  },
+  {
+    "url": "https://www.my-kagawa.jp/point/282",
+    "checked_utc": "2026-12-05T05:32:10.402301+00:00",
+    "status": 200,
+    "sha256": "146e0acc15f97de014e4ea98f3ddf83ef0952e5692124ac3e61bc6fa759345be",
+    "bytes": 70192
+  }
+]

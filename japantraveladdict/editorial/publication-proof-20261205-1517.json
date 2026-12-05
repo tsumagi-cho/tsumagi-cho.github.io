@@ -1,0 +1,117 @@
+{
+  "content_commit": "6b3a442c49dd8216e5f146f8a1ee933f0719dcc1",
+  "checks": [
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/en.html",
+      "checked_utc": "2026-12-05T06:30:42.764656+00:00",
+      "status": 200,
+      "bytes": 33615,
+      "sha256": "c5287f5d03b3d84db75ef24937d05851c2b645ec2347ec582049cd829aa82d7b",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/index.html",
+      "checked_utc": "2026-12-05T06:30:42.765569+00:00",
+      "status": 200,
+      "bytes": 19711,
+      "sha256": "caf26e1a5e76483c8cf85c214c54158debd6ae6d5519fc2cbca08cb3db05fce7",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html",
+      "checked_utc": "2026-12-05T06:30:42.766047+00:00",
+      "status": 200,
+      "bytes": 19915,
+      "sha256": "3e65552ab05553388abafb281072915d98dfaf70da807b874e93b5c07c415964",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html",
+      "checked_utc": "2026-12-05T06:30:42.766438+00:00",
+      "status": 200,
+      "bytes": 18950,
+      "sha256": "e71f936dbf2b9bfaedfccd28fa0a0115ec95acdb7aaf4eb17606a36954921e7c",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html",
+      "checked_utc": "2026-12-05T06:30:42.767174+00:00",
+      "status": 200,
+      "bytes": 23258,
+      "sha256": "4f19e6adb037aa42ec4cb7cd8523f1c045dca38d4c0c409164e08ad40976aa18",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-en.html",
+      "checked_utc": "2026-12-05T06:30:42.768052+00:00",
+      "status": 200,
+      "bytes": 15380,
+      "sha256": "af1472b64a020a894eefb71c28f6decf51fc024420ef6b605be4f8a77c9331a6",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-zh.html",
+      "checked_utc": "2026-12-05T06:30:48.929174+00:00",
+      "status": 200,
+      "bytes": 13638,
+      "sha256": "690e16ad05dd94030ddeba2ae4c062c25296f04e9a12c05d4fa3ec2636f73cee",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html",
+      "checked_utc": "2026-12-05T06:30:48.933164+00:00",
+      "status": 200,
+      "bytes": 27798,
+      "sha256": "0e28611c8b65c54f50524fa4672f216a0bc0a518df9f04a903fde8fbb5b1833e",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/prefectures.html",
+      "checked_utc": "2026-12-05T06:30:48.933386+00:00",
+      "status": 200,
+      "bytes": 8121,
+      "sha256": "4b55856a2b04090c8c21c13350e57bb8ee27a52ee0499cc2edc04aa68a15c203",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/sitemap.xml",
+      "checked_utc": "2026-12-05T06:30:48.937149+00:00",
+      "status": 200,
+      "bytes": 10947,
+      "sha256": "1108c305fd418eeff4fdc3a3e345f51f2fc03401556d6ab799aac968bbcad703",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/zh.html",
+      "checked_utc": "2026-12-05T06:30:48.945305+00:00",
+      "status": 200,
+      "bytes": 32991,
+      "sha256": "2d650c5c826429e86d759072125d368530c421f9f0f3c2ac4d5345a5cc2ada65",
+      "matches_saved": true
+    },
+    {
+      "url": "https://tsumagi-cho.github.io/japantraveladdict/assets/images/kurayoshi-shirakabe-20170423.webp",
+      "checked_utc": "2026-12-05T06:30:48.953125+00:00",
+      "status": 200,
+      "bytes": 78400,
+      "sha256": "956b959ab82c838b3541aa6f562f71854b20d956c09ca67e0f81a82dd8675bca",
+      "matches_saved": true
+    }
+  ],
+  "checked_completed_utc": "2026-12-05T06:30:55.789078+00:00",
+  "workflow_run": "https://github.com/tsumagi-cho/tsumagi-cho.github.io/actions/runs/47489254696",
+  "workflow_status": "completed",
+  "workflow_conclusion": "success",
+  "changed_html_exact": 10,
+  "sitemap_exact": 1,
+  "existing_image_exact": 1,
+  "persistent_unique_changed_paths": 20,
+  "published_primary_new": 0,
+  "published_primary_revised": 2,
+  "new_language_pages": 2,
+  "sitemap_html_count": 85,
+  "photo_reused_unique": 1,
+  "photo_new_placements": 2,
+  "photo_new_processed": 0,
+  "web_open_error": "kochi-castle.html and kurayoshi.html web open returned Internal Error; direct HTTP GET returned 200 with byte-for-byte matches"
+}

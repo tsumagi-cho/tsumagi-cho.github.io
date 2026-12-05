@@ -6,7 +6,7 @@
   if (!/^\d{5,20}$/.test(counterId)) return; // No external request or dummy counter before activation.
   if (!location.pathname.startsWith("/japantraveladdict/")) return;
   if (document.querySelector('script[src="https://www.stats4u.net/s4u.js"]')) return;
-  const footer = document.querySelector("footer .wrap") || document.querySelector("footer");
+  const footer = document.querySelector("footer .wrap") || document.querySelector("footer") || document.querySelector("main") || document.body;
   if (!footer) return;
   const box = document.createElement("div");
   box.className = "travel-access-counter";

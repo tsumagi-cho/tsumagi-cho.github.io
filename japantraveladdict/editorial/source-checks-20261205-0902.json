@@ -1,0 +1,350 @@
+{
+  "checked_date": "2026-12-05",
+  "base_sha": "8d79f0754eb3cfeb33e8dbf0cb627fc4d298e203",
+  "primary_article_count": 52,
+  "prefectures_covered": 47,
+  "new_primary_articles": 0,
+  "revised_primary_articles": 2,
+  "new_language_pages": 4,
+  "revised_support_html": 4,
+  "photo_selected": 1,
+  "photo_processed": 0,
+  "photo_published": 0,
+  "source_http_checks": [
+    {
+      "name": "fukui-river",
+      "url": "https://fuku-iro.jp/spot/detail_10156.html",
+      "checked_utc": "2026-12-05T00:13:01.672370+00:00",
+      "status": 200,
+      "final_url": "https://fuku-iro.jp/spot/detail_10156.html",
+      "sha256": "7d27dd46128b0ca01a62ae1cbe5aa42bb12539d71d3ea6db764c5de8255e2ba9",
+      "title": "足羽川桜並木｜スポット・体験｜福いろ|福井市公式観光サイト 名所/グルメ/お土産/イベント"
+    },
+    {
+      "name": "yokokan",
+      "url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+      "checked_utc": "2026-12-05T00:13:01.673503+00:00",
+      "status": 200,
+      "final_url": "https://www.city.fukui.lg.jp/kankou/bunka/sisetu/yokokangarden.html",
+      "sha256": "86a98337616f7975e1494f3d979c8c23221059ac26899018ff52dafe85ccab7f",
+      "title": "名勝 養浩館庭園　施設のご案内"
+    },
+    {
+      "name": "city-museum",
+      "url": "https://history-museum.city.fukui.lg.jp/",
+      "checked_utc": "2026-12-05T00:13:01.674388+00:00",
+      "status": 200,
+      "final_url": "https://history-museum.city.fukui.lg.jp/",
+      "sha256": "cd6303763f6ec1a5e99f179e624ab096e8945017013f763c1bbda5c36b09ef1c",
+      "title": "福井市立郷土歴史博物館"
+    },
+    {
+      "name": "castle",
+      "url": "https://fuku-iro.jp/spot/detail_10008.html",
+      "checked_utc": "2026-12-05T00:13:01.676798+00:00",
+      "status": 200,
+      "final_url": "https://fuku-iro.jp/spot/detail_10008.html",
+      "sha256": "f1ed1af24eb875cde1585b06d690d0b9eea9edf03df8cb56a8fea0ae26ff9443",
+      "title": "福井城址｜スポット・体験｜福いろ|福井市公式観光サイト 名所/グルメ/お土産/イベント"
+    },
+    {
+      "name": "sakae",
+      "url": "https://fuku-iro.jp/spot/detail_10021.html",
+      "checked_utc": "2026-12-05T00:13:01.677568+00:00",
+      "status": 200,
+      "final_url": "https://fuku-iro.jp/spot/detail_10021.html",
+      "sha256": "4f1ac17904c93a7e07c7b4fb1de428ee18e9a6810d0cdf6a1a1be1a56d86e2be",
+      "title": "佐佳枝廼社｜スポット・体験｜福いろ|福井市公式観光サイト 名所/グルメ/お土産/イベント"
+    },
+    {
+      "name": "griffis",
+      "url": "https://www.fukui-rekimachi.jp/griffis/information.html",
+      "checked_utc": "2026-12-05T00:13:01.678214+00:00",
+      "error": "HTTPError: HTTP Error 404: Not Found"
+    },
+    {
+      "name": "fukui-hotel",
+      "url": "https://www.hotel-fujita.jp/fukui/access/",
+      "checked_utc": "2026-12-05T00:13:01.679011+00:00",
+      "status": 200,
+      "final_url": "https://www.hotel-fujita.jp/fukui/access/",
+      "sha256": "12289ab099897d54bdcca4aad9e2842ddd6ad7f62480f79ba10f1f89644a1d85",
+      "title": "アクセス｜ホテルフジタ福井【公式サイト】｜福井駅徒歩8分、ビジネス・観光に最適な市内最大級の福井のホテルです。"
+    },
+    {
+      "name": "fukui-hotel-faq",
+      "url": "https://www.hotel-fujita.jp/fukui/faq/",
+      "checked_utc": "2026-12-05T00:13:01.679965+00:00",
+      "status": 200,
+      "final_url": "https://www.hotel-fujita.jp/fukui/faq/",
+      "sha256": "1082a948da1fa02ab357fd1acf470ebd5df8619fcac0ed73351a3c9990af3c33",
+      "title": "よくいただくご質問｜ホテルフジタ福井【公式サイト】｜福井駅徒歩8分、ビジネス・観光に最適な市内最大級の福井のホテルです。"
+    },
+    {
+      "name": "fukui-parking",
+      "url": "https://www.city.fukui.lg.jp/kurasi/koutu/parking/p015041.html",
+      "checked_utc": "2026-12-05T00:13:10.151952+00:00",
+      "status": 200,
+      "final_url": "https://www.city.fukui.lg.jp/kurasi/koutu/parking/p015041.html",
+      "sha256": "7de237ccc1c5a03920201d2a8198d9f4640837ec2e7d19cd4de4453830ef892a",
+      "title": "福井市自動車駐車場のご案内"
+    },
+    {
+      "name": "amida",
+      "url": "https://www.amidasoba.com/info_fukunoi",
+      "checked_utc": "2026-12-05T00:13:10.326917+00:00",
+      "status": 200,
+      "final_url": "https://www.amidasoba.com/info_fukunoi",
+      "sha256": "b1a43ccf1fbeb1744d0385da24a501f7c20dc5c106384f87fb6122b152111873",
+      "title": "  åºèæ¡å(ç¦ã®äºåº) | ãã¿ã ãã°"
+    },
+    {
+      "name": "taihei",
+      "url": "https://www.big-advance.site/c/155/1717/profile",
+      "checked_utc": "2026-12-05T00:13:10.439026+00:00",
+      "status": 200,
+      "final_url": "https://www.big-advance.site/c/155/1717/profile",
+      "sha256": "d60898a0f08bc1b58eba3c5deeb9d9dafdbf366feb031918f8cdcdd64a5319df",
+      "title": "会社案内 | 旬味　泰平 旬味泰平"
+    },
+    {
+      "name": "taihei-food",
+      "url": "https://www.big-advance.site/c/155/1717/service",
+      "checked_utc": "2026-12-05T00:13:12.492241+00:00",
+      "status": 200,
+      "final_url": "https://www.big-advance.site/c/155/1717/service",
+      "sha256": "cee4092bdb5fc3fb56d325b2c64d623376e5d6e128b1cabfadcb96a119d82d8c",
+      "title": "サービス | 旬味　泰平 旬味泰平"
+    },
+    {
+      "name": "europeken",
+      "url": "https://yo-roppaken.gourmet.coocan.jp/",
+      "checked_utc": "2026-12-05T00:13:12.680657+00:00",
+      "status": 200,
+      "final_url": "https://yo-roppaken.gourmet.coocan.jp/",
+      "sha256": "13aac4fe18fe8ac87ca44400fd92aca443921a6a21d4203895984a9d61e05c52",
+      "title": "ヨーロッパ軒総本店　-福井名物　ソースカツ丼-"
+    },
+    {
+      "name": "europeken-city",
+      "url": "https://fuku-iro.jp/gourmet/detail_10645.html",
+      "checked_utc": "2026-12-05T00:13:12.827294+00:00",
+      "status": 200,
+      "final_url": "https://fuku-iro.jp/gourmet/detail_10645.html",
+      "sha256": "7e2cd53b50a293b4688c5172cd92e591b05005256f84771c55734c6903dc3b98",
+      "title": "ヨーロッパ軒総本店｜グルメ｜福いろ|福井市公式観光サイト 名所/グルメ/お土産/イベント"
+    },
+    {
+      "name": "eiheiji",
+      "url": "https://daihonzan-eiheiji.com/sanpai.html",
+      "checked_utc": "2026-12-05T00:13:12.848956+00:00",
+      "status": 200,
+      "final_url": "https://daihonzan-eiheiji.com/sanpai.html",
+      "sha256": "010d176153af0f4eac4e543b2de1ad69bfc48d773cdb15eb8c04ca8aaf760402",
+      "title": "参拝について 永平寺を歩く～参拝時間・参観料のご案内～"
+    },
+    {
+      "name": "ichijo",
+      "url": "https://fuku-iro.jp/spot/detail_10002.html",
+      "checked_utc": "2026-12-05T00:13:13.504794+00:00",
+      "status": 200,
+      "final_url": "https://fuku-iro.jp/spot/detail_10002.html",
+      "sha256": "c4026c3813dc8adb585d36dc6b61435815af8a972bb1336ad5410ed232440459",
+      "title": "一乗谷朝倉氏遺跡｜スポット・体験｜福いろ|福井市公式観光サイト 名所/グルメ/お土産/イベント"
+    },
+    {
+      "name": "ichijo-museum",
+      "url": "https://ichijo-dani.com/museum/guidance",
+      "checked_utc": "2026-12-05T00:13:14.078418+00:00",
+      "status": 200,
+      "final_url": "https://ichijo-dani.com/museum/guidance",
+      "sha256": "448dcaec005358357c27e93cd7d97194815dc3c138abe0f0376957ddf1ebb20a",
+      "title": "利用案内｜一乗谷朝倉氏遺跡博物館｜ICHIJO-DANI 一乗谷朝倉氏遺跡公式ポータルサイト"
+    },
+    {
+      "name": "shigisan",
+      "url": "https://www.sigisan.or.jp/access/",
+      "checked_utc": "2026-12-05T00:13:16.620578+00:00",
+      "status": 200,
+      "final_url": "https://www.sigisan.or.jp/access/",
+      "sha256": "8f0ea647e4eba20ae4174c88c61a5f6e27c7e57b935828a74fba5999b4b96703",
+      "title": "交通案内 - 信貴山朝護孫子寺"
+    },
+    {
+      "name": "shigisan-parking",
+      "url": "https://times-info.net/P29-nara/C342/park-detail-BUK0080270/",
+      "checked_utc": "2026-12-05T00:13:16.703655+00:00",
+      "status": 200,
+      "final_url": "https://times-info.net/P29-nara/C342/park-detail-BUK0080270/",
+      "sha256": "50ea81a36cda0a7b880a201a2be1c4113beb121f04fbc9292cc1da56dbb041b4",
+      "title": "タイムズ朝護孫子寺（奈良県生駒郡平群町信貴山2280）の時間貸駐車場・満車/空車・料金情報 ｜タイムズ駐車場検索"
+    },
+    {
+      "name": "bridge",
+      "url": "https://www.pref.nara.lg.jp/n094/42466.html",
+      "checked_utc": "2026-12-05T00:13:18.078534+00:00",
+      "status": 200,
+      "final_url": "https://www.pref.nara.lg.jp/n094/42466.html",
+      "sha256": "7304f7d6c80f4872b93ea60e990bc4914bfa51c52b0595525735be3fe92d114a",
+      "title": "奈良県景観資産－信貴山朝護孫子寺の開運橋－ / 奈良県"
+    },
+    {
+      "name": "horyuji",
+      "url": "https://www.horyuji.or.jp/annai/",
+      "checked_utc": "2026-12-05T00:13:18.511799+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "horyuji-parking",
+      "url": "https://www.narapark.jp/horyujiparking/",
+      "checked_utc": "2026-12-05T00:13:18.539986+00:00",
+      "status": 200,
+      "final_url": "https://www.narapark.jp/horyujiparking/",
+      "sha256": "b33c29db56f761678651c15619165eaf961ec2fec2cc6ba4ab063dc7fe712eeb",
+      "title": "法隆寺観光自動車駐車場"
+    },
+    {
+      "name": "chuguji",
+      "url": "https://www.chuguji.jp/",
+      "checked_utc": "2026-12-05T00:13:18.551720+00:00",
+      "status": 200,
+      "final_url": "https://www.chuguji.jp/",
+      "sha256": "7362b59cd262d4ba7872d30a18f730fe7e98f22a3739ced96686174f40d43f85",
+      "title": "聖徳宗 中宮寺 公式ホームページ"
+    },
+    {
+      "name": "horinji",
+      "url": "https://ikaruga-horinji.or.jp/guide/",
+      "checked_utc": "2026-12-05T00:13:19.086052+00:00",
+      "status": 200,
+      "final_url": "https://ikaruga-horinji.or.jp/guide/",
+      "sha256": "adae1810abad5f46998b5e19fca7ff30db49edfc14d99b16cee437906cc2e9fb",
+      "title": "拝観案内＆アクセス - 法輪寺公式 - 奈良 斑鳩 法輪寺"
+    },
+    {
+      "name": "hokiji",
+      "url": "https://www.horyuji.or.jp/hokiji/",
+      "checked_utc": "2026-12-05T00:13:19.130554+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "nara-hotel",
+      "url": "https://okura.com/ja/japan/nara/hotel-nikko-nara/",
+      "checked_utc": "2026-12-05T00:13:22.594851+00:00",
+      "status": 200,
+      "final_url": "https://okura.com/ja/japan/nara/hotel-nikko-nara/",
+      "sha256": "a86885a254c853a7d90689ec9e1e5f0f776ac33bb148ed65d6fa2a1f4f2d633a",
+      "title": "【公式】ホテル日航奈良｜宿泊・予約｜オークラ ニッコー ホテルズ"
+    },
+    {
+      "name": "nara-hotel-time",
+      "url": "https://www.oriental-hotels.com/sales_support/hotels/15/",
+      "checked_utc": "2026-12-05T00:13:24.154349+00:00",
+      "status": 200,
+      "final_url": "https://www.oriental-hotels.com/sales_support/hotels/15/",
+      "sha256": "b3ce779e57395bc7c91dd6fde316d841926b41da66a30bb585302c93d98ae738",
+      "title": "ããã«æ¥èªå¥è¯ | å¶æ¥­ãµãã¼ã | ãå¬å¼ãè¦³åã»æè¡ã»å®¿æ³ãªããªãªã¨ã³ã¿ã«ããã«ãºï¼ãªã¾ã¼ã"
+    },
+    {
+      "name": "nara-parking",
+      "url": "https://www.pref.nara.lg.jp/n111/p060008.html",
+      "checked_utc": "2026-12-05T00:13:24.359040+00:00",
+      "status": 200,
+      "final_url": "https://www.pref.nara.lg.jp/n111/p060008.html",
+      "sha256": "9a0a59532c0c2eeff9af575053cfc0c87ae300f9702c07042c1e8173cde308e3",
+      "title": "県営自動車駐車場の料金改定について / 奈良県"
+    },
+    {
+      "name": "tower-tea",
+      "url": "https://nara.jr-central.co.jp/kankou/article/0249/",
+      "checked_utc": "2026-12-05T00:13:24.414605+00:00",
+      "status": 200,
+      "final_url": "https://nara.jr-central.co.jp/kankou/article/0249/",
+      "sha256": "15fca188b3037e65644bc22875cdde873dcb3b31752a65f7065372c6efd29c0a",
+      "title": "塔の茶屋｜グルメ｜いざいざ奈良｜ＪＲ東海"
+    },
+    {
+      "name": "awa",
+      "url": "https://www.kiyosumi.jp/naramachiten",
+      "checked_utc": "2026-12-05T00:13:24.451276+00:00",
+      "status": 200,
+      "final_url": "https://www.kiyosumi.jp/naramachiten",
+      "sha256": "9376a6d4fc275281bfe287a5a64d7e8663400eb84ea82f9abfb6f3049420f363",
+      "title": "株式会社粟｜粟 ならまち店｜ならまちの町屋で奈良県の食材を楽しむ"
+    },
+    {
+      "name": "tensuta",
+      "url": "https://www.tensuta.jp/%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7",
+      "checked_utc": "2026-12-05T00:13:24.826110+00:00",
+      "status": 200,
+      "final_url": "https://www.tensuta.jp/%E5%BA%97%E8%88%97%E4%B8%80%E8%A6%A7",
+      "sha256": "5c404cb8785a59f181b846459d51fc0116ef68fb5ef0cbde9753f520d9f30b0f",
+      "title": "店舗一覧 | 天理スタミナラーメン"
+    },
+    {
+      "name": "tensuta-merge",
+      "url": "https://www.tensuta.jp/news/%E5%BA%97%E8%88%97%E5%90%88%E4%BD%B5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "checked_utc": "2026-12-05T00:13:24.851918+00:00",
+      "status": 200,
+      "final_url": "https://www.tensuta.jp/news/%E5%BA%97%E8%88%97%E5%90%88%E4%BD%B5%E3%81%AE%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B",
+      "sha256": "0173d55d04eea6ccb480acc8f970d8ad8aa6fb733f0f40ed09f9eef4daee75a5",
+      "title": "店舗合併のお知らせ | 天理スタミナラーメン"
+    },
+    {
+      "name": "isuien",
+      "url": "https://isuien.or.jp/access",
+      "checked_utc": "2026-12-05T00:13:25.281914+00:00",
+      "status": 200,
+      "final_url": "https://isuien.or.jp/access",
+      "sha256": "ffc3f9f10731c77cc548248d1d20f38e835296b37bed8cde4f68c00e152b3a65",
+      "title": "ご利用案内とアクセス | 依水園"
+    },
+    {
+      "name": "todaiji",
+      "url": "https://www.todaiji.or.jp/information/haikan/",
+      "checked_utc": "2026-12-05T00:13:28.415829+00:00",
+      "status": 200,
+      "final_url": "https://www.todaiji.or.jp/information/haikan/",
+      "sha256": "f331335549322e8d82539668ca8e1901993f8744f1f6b2e56c450cd60039cef3",
+      "title": "拝観時間・拝観料 - 東大寺"
+    },
+    {
+      "name": "kasuga",
+      "url": "https://www.kasugataisha.or.jp/about/basic/",
+      "checked_utc": "2026-12-05T00:13:28.417217+00:00",
+      "status": 200,
+      "final_url": "https://www.kasugataisha.or.jp/about/basic/",
+      "sha256": "ff77aae83f948ce450279ecd146074928429555574c7ab99a54c6c70b57ae7a2",
+      "title": "基本情報 | 春日大社 アセット 1 アセット 2 アセット 3"
+    },
+    {
+      "name": "kohfukuji",
+      "url": "https://www.kohfukuji.com/info/info-guide/",
+      "checked_utc": "2026-12-05T00:13:28.562570+00:00",
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+    },
+    {
+      "name": "kohfukuji-works",
+      "url": "https://www.pref.nara.lg.jp/n037/64066.html",
+      "checked_utc": "2026-12-05T00:13:28.606514+00:00",
+      "status": 200,
+      "final_url": "https://www.pref.nara.lg.jp/n037/64066.html",
+      "sha256": "ecd2029e98784bc6e9b3b79b1fbc7f2b9790466b16486ad411b1c635c07a3e43",
+      "title": "国宝 興福寺五重塔 現在の修理状況 / 奈良県"
+    }
+  ],
+  "additional_primary_evidence": [
+    {
+      "url": "https://www.town.ikaruga.nara.jp/cmsfiles/contents/0000002/2880/shiyousyo.pdf",
+      "verified": "Mii parking: 377-1 Mii, 50 passenger car spaces, 08:30–17:00; town PDF page 4 (index3)"
+    },
+    {
+      "url": "https://www.town.eiheiji.lg.jp/600/601/p002062.html",
+      "verified": "Municipal No1: Shihi30-4-5, standard car400yen, gate walk5min; winter closure possible"
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Row_of_sakura,_Asuwa_River,_Fukui.jpg",
+      "verified": "Author HarueFukuiJapan; PD-user dedication. Current version color-corrected by Raeky2009. Original image GET403; not stored or published."
+    }
+  ]
+}

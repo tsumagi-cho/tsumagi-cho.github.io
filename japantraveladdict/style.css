@@ -27,3 +27,6 @@ h2{border-bottom-color:#cbb48f}h2::before{content:"";display:inline-block;width:
 
 /* Homepage photographs: caption and attribution together directly beneath the image. */
 .route-grid .route-photo{margin:0 0 .75rem;min-width:0}.route-grid .route-photo-caption{margin:.4rem 0 0;line-height:1.5;overflow-wrap:anywhere}.route-grid .photo-description{display:block;font-size:.85rem;color:#28392f}.route-grid .route-photo-caption .photo-credit{margin:.2rem 0 0;padding:0;font-size:.75rem;line-height:1.55;color:#626862}
+
+/* Consistent destination directory titles and small category labels. */
+.directory-article{display:block;margin:.45rem 0 .65rem;min-width:0}.directory-type{display:inline-block;font-size:.75rem;line-height:1.5;color:#314e42;background:#eef0e9;border:1px solid #c5cec1;border-radius:4px;padding:.1rem .35rem;margin-bottom:.15rem;font-weight:500}.tile .directory-article>a,.region-directory-content .directory-article>a{display:block;line-height:1.6;color:#28584b;text-decoration:underline;text-underline-offset:.15em;overflow-wrap:anywhere;padding:.15rem 0}.region-directory-content .directory-article>a{font-size:.85rem}

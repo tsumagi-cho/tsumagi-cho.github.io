@@ -14,7 +14,19 @@
     if(partner&&placement)a.setAttribute("data-s4u-event",`${partner}-${lang}-${placement}`);
   }
   if(!/^\d{5,20}$/.test(counterId))return;
-  if(doc.querySelector('script[src="https://www.stats4u.net/s4u.js"]'))return;
+  let viewSent=false;
+  const reportView=()=>{
+    if(viewSent||!win.s4u||typeof win.s4u.event!=="function")return;
+    try{win.s4u.event("view-"+lang,counterId);viewSent=true;}catch{/* Never disrupt navigation. */}
+  };
+  const installed=doc.querySelector('script[src="https://www.stats4u.net/s4u.js"]');
+  if(installed){
+    if(installed.dataset.id===counterId){
+      installed.addEventListener("load",reportView,{once:true});
+      reportView();
+    }
+    return;
+  }
   const footer=doc.querySelector("footer .wrap")||doc.querySelector("footer")||doc.querySelector("main")||doc.body;
   if(!footer)return;
   const box=doc.createElement("div");
@@ -28,11 +40,7 @@
   script.dataset.id=counterId;
   script.dataset.style="3300";
   script.async=true;
-  script.addEventListener("load",()=>{
-    if(win.s4u&&typeof win.s4u.event==="function"){
-      try{win.s4u.event("view-"+lang,counterId);}catch{/* Never disrupt navigation. */}
-    }
-  },{once:true});
+  script.addEventListener("load",reportView,{once:true});
   footer.appendChild(box);
   box.appendChild(script);
 })(document, location, window, counterId);

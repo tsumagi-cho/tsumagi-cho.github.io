@@ -1,6 +1,6 @@
 /* Travel site only. Set the dedicated Stats4U PUBLIC data-id; never store owner keys. */
 (() => {
-  const counterId = "";
+  const counterId = "2578049110";
   (function initTravelAnalytics(doc,loc,win,counterId){
   "use strict";
   if(!loc.pathname.startsWith("/japantraveladdict/"))return;

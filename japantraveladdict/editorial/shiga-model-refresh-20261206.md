@@ -1,0 +1,18 @@
+# 滋賀旧モデル改修 2026-12-06
+- 日本語モデル16記事を点検。shiga-driveのみ日本語｜見出し2、予約URLの重複2、未リンク予約サービス名2、汎用alt5を検出。shiga-gardensは行程表なし。nara-drive・fukui-drive等は該当不備なし。
+- shiga-driveの旧Google Sites画像5枚は外部画像の取得失敗（DNS解決・Web取得不可）により被写体未特定。画像・既存altを保持、目視照合後に具体化する。画像台帳にも5枚の対応記録なし。
+- 時刻はモデル案で実走未検証。宿泊施設と夜・翌昼の個別店舗は候補を予約時に確認する方針で、未確認の具体店を掲載しない。
+- 公式資料：
+- 多賀大社・車での参拝 https://www.tagataisya.or.jp/%E8%BB%8A%E3%81%A7%E3%81%AE%E3%81%94%E5%8F%82%E6%8B%9D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/
+- 彦根市・彦根城の観覧案内 https://www.city.hikone.lg.jp/kanko/rekishi/9/3_1/7607.html
+- 彦根観光協会・駐車場案内 https://www.hikoneshi.com/access/parking
+- 伽羅・営業時間と駐車場 https://kyara.sennaritei.jp/access/
+- 豊郷町観光協会・2026年4月の開館時間変更 https://toyosato-kanko.jp/news/news-3870/
+- 東近江市・近江商人博物館の開館・駐車案内 https://www.city.higashiomi.shiga.jp/shisetsu/1004258/1004259.html
+- 近江八幡市観光情報・市営観光駐車場 https://www.omi8.com/city-transport/parking
+- 八幡山ロープウェー・運行時間と料金 https://www.ohmitetudo.co.jp/ropeway/open-price/
+- ラ コリーナ・交通アクセス https://taneya.jp/la_collina/info/access/
+- 佐川美術館・開館時間、鑑賞条件 https://www.sagawa-artmuseum.or.jp/use/
+- 佐川美術館・駐車場とアクセス https://www.sagawa-artmuseum.or.jp/use/access.html
+- 大津観光協会・浮御堂 https://otsu.or.jp/thingstodo/spot159/
+- 浮御堂の拝観時間案内 https://shigaido.jp/tourist/%E6%B5%AE%E5%BE%A1%E5%A0%82%EF%BC%88/

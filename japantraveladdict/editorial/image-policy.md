@@ -18,3 +18,10 @@
 - https://pixabay.com/service/license-summary/
 - https://help.freebie-ac.jp/detail/36
 各規約は素材取得の都度再確認する。2026-12-01制定時点では個別画像は未審査。
+
+## 2026-12-06 写真の充実を優先（運営者指示）
+旅行サイトの華やかさと旅行意欲を高めるため、文章のみの記事は暫定扱いとし、次の新規記事の増産より写真未掲載記事の主画像追加を優先する。モデルコースは主画像1枚と主要立寄り先の写真を目標とし、一覧カードにも共用する。個別許可の申請を前提とせず、まず商用利用・公開保存が許されるCC BY/SA等の写真を調達する。追加費用なし。実物写真を優先し、撮影季節と現況を誤認させない。
+青森市泊・八戸泊の優先候補（2026-12-06、原本画像をウェブ閲覧して確認、ローカル取得はDNS解決不能、掲載未実施）：
+- 青森ベイブリッジと八甲田丸：Morigen、2007年投稿、CC BY-SA 3.0、https://commons.wikimedia.org/wiki/File:Aomori_baybridge_and_Hakkoda-maru.JPG 、原本 https://upload.wikimedia.org/wikipedia/commons/f/fb/Aomori_baybridge_and_Hakkoda-maru.JPG 。
+- 八戸・種差海岸：Ow00wo、2006-10-27撮影、CC BY-SA 3.0、https://commons.wikimedia.org/wiki/File:Tanesashi_Hachinohe.JPG 、原本 https://upload.wikimedia.org/wikipedia/commons/c/c5/Tanesashi_Hachinohe.JPG 。
+取得可能な正規経路で入手・WebP最適化・クレジットと台帳記録・主画像およびトップカードに掲載し、実配信を確認する。ライセンス確認と実ファイル取得・掲載は別々に記録する。

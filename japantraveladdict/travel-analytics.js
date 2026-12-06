@@ -1,25 +1,39 @@
-/* Travel site analytics: Stats4U. Use only the public ID issued specifically for this site. */
+/* Travel site only. Set the dedicated Stats4U PUBLIC data-id; never store owner keys. */
 (() => {
+  const counterId = "";
+  (function initTravelAnalytics(doc,loc,win,counterId){
   "use strict";
-  const counterId = ""; // Set to the newly issued public data-id. Never store the private management key.
-  const counterStyle = "3300";
-  if (!/^\d{5,20}$/.test(counterId)) return; // No external request or dummy counter before activation.
-  if (!location.pathname.startsWith("/japantraveladdict/")) return;
-  if (document.querySelector('script[src="https://www.stats4u.net/s4u.js"]')) return;
-  const footer = document.querySelector("footer .wrap") || document.querySelector("footer") || document.querySelector("main") || document.body;
-  if (!footer) return;
-  const box = document.createElement("div");
-  box.className = "travel-access-counter";
-  box.style.cssText = "margin:1rem 0;display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;font-size:.85rem";
-  const lang = document.documentElement.lang.toLowerCase();
-  const label = document.createElement("span");
-  label.textContent = lang.startsWith("zh") ? "访问统计" : lang.startsWith("en") ? "Visitor counter" : "アクセスカウンター";
+  if(!loc.pathname.startsWith("/japantraveladdict/"))return;
+  const raw=(doc.documentElement.lang||"").toLowerCase();
+  const lang=raw.startsWith("zh")?"zh":raw.startsWith("en")?"en":"ja";
+  for(const a of doc.querySelectorAll('.booking-box a[rel~="sponsored"]')){
+    if(a.protocol!=="https:")continue;
+    const host=a.hostname.toLowerCase();
+    const partner=(host==="trip.com"||host.endsWith(".trip.com"))?"trip":(host==="klook.com"||host.endsWith(".klook.com"))?"klook":"";
+    const placement=a.closest(".booking-box--mid")?"mid":a.closest(".booking-box--end")?"end":"";
+    if(partner&&placement)a.setAttribute("data-s4u-event",`${partner}-${lang}-${placement}`);
+  }
+  if(!/^\d{5,20}$/.test(counterId))return;
+  if(doc.querySelector('script[src="https://www.stats4u.net/s4u.js"]'))return;
+  const footer=doc.querySelector("footer .wrap")||doc.querySelector("footer")||doc.querySelector("main")||doc.body;
+  if(!footer)return;
+  const box=doc.createElement("div");
+  box.className="travel-access-counter";
+  box.style.cssText="margin:1rem 0;display:flex;align-items:center;flex-wrap:wrap;gap:.5rem;font-size:.85rem";
+  const label=doc.createElement("span");
+  label.textContent=lang==="zh"?"访问统计":lang==="en"?"Visitor counter":"アクセスカウンター";
   box.appendChild(label);
-  const script = document.createElement("script");
-  script.src = "https://www.stats4u.net/s4u.js";
-  script.dataset.id = counterId;
-  script.dataset.style = counterStyle;
-  script.async = true;
+  const script=doc.createElement("script");
+  script.src="https://www.stats4u.net/s4u.js";
+  script.dataset.id=counterId;
+  script.dataset.style="3300";
+  script.async=true;
+  script.addEventListener("load",()=>{
+    if(win.s4u&&typeof win.s4u.event==="function"){
+      try{win.s4u.event("view-"+lang,counterId);}catch{/* Never disrupt navigation. */}
+    }
+  },{once:true});
   footer.appendChild(box);
   box.appendChild(script);
+})(document, location, window, counterId);
 })();

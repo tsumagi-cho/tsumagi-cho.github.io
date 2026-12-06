@@ -21,3 +21,6 @@ h2{border-bottom-color:#cbb48f}h2::before{content:"";display:inline-block;width:
 
 /* Homepage article cards: separate image, location, concise link and summary. */
 .tile .card-region{font-size:.8rem;line-height:1.5;color:#58665c;margin:0 0 .3rem}.route-grid>.tile>img+.card-region{margin-top:.65rem}.tile .card-title-link{line-height:1.6;display:flex;align-items:center;min-height:44px}.tile .spot-summary{font-size:.85rem;line-height:1.65;color:#58665c;margin:.25rem 0 0}
+
+/* Semantic headings on homepage cards: preserve prior link size and spacing. */
+.tile .card-heading{font-size:1rem;line-height:inherit;font-weight:700;margin:0;}

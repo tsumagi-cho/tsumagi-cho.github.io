@@ -13,3 +13,5 @@
 - 最新mainを基に差分を保存し、公開URLの配信内容と保存内容を照合する。記事数・保存数・公開確認数を別々に記録する。
 
 - アクセス計測：全公開HTML（日本語・英語・簡体中文）で共通スクリプト `travel-analytics.js` の参照を各1個保持する。新規・改修・翻訳時も同様とし、公開前に確認する。旅行サイト専用IDのみ使用し、非公開管理キーは保存・公開しない。実測と公開検証はeditorial/analytics-rollout.mdに記録する。
+
+- 個別記事の共通ナビ：ロゴはindex.html、47都道府県一覧・index.html#courses・index.html#articles・stay.html・英語版・簡体中文版の順。翻訳がある場合は対応記事へ、ない場合は言語別入口へリンクする。記事H1の直前に、トップ・地域（prefectures.htmlの地域ID）・都道府県（同ページのpref- ID）・現在の記事名（aria-current="page"、非リンク）のパンくずを設ける。既存の翻訳への導線と旧アンカー routes/spots を維持する。公開前に実在するリンク先とIDを確認する。

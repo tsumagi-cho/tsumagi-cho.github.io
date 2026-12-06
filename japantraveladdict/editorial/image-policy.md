@@ -25,3 +25,6 @@
 - 青森ベイブリッジと八甲田丸：Morigen、2007年投稿、CC BY-SA 3.0、https://commons.wikimedia.org/wiki/File:Aomori_baybridge_and_Hakkoda-maru.JPG 、原本 https://upload.wikimedia.org/wikipedia/commons/f/fb/Aomori_baybridge_and_Hakkoda-maru.JPG 。
 - 八戸・種差海岸：Ow00wo、2006-10-27撮影、CC BY-SA 3.0、https://commons.wikimedia.org/wiki/File:Tanesashi_Hachinohe.JPG 、原本 https://upload.wikimedia.org/wikipedia/commons/c/c5/Tanesashi_Hachinohe.JPG 。
 取得可能な正規経路で入手・WebP最適化・クレジットと台帳記録・主画像およびトップカードに掲載し、実配信を確認する。ライセンス確認と実ファイル取得・掲載は別々に記録する。
+
+## 2026-12-06 外部参照による写真掲載
+公式Commonsの個別画像ページと実際の画像を閲覧確認し、青森市泊3枚・八戸泊3枚、トップのカード2枚を掲載。ローカル取得時のDNS解決失敗のため、従来記事と同様、Commonsが認める外部URL参照を暫定採用（https://commons.wikimedia.org/wiki/Commons:Reusing_content_outside_Wikimedia/technical では直接参照は可能だが非推奨）。出典、作者、ライセンス、撮影時期、加工なしを表示し、画像台帳に記録。主画像は優先読込、本文と一覧は遅延読込、寸法・alt・referrerpolicy設定。外部通信依存を減らすため取得可能になればWebP実ファイルへ置換。公開ブラウザー表示は未確認。

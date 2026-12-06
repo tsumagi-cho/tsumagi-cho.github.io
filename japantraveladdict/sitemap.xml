@@ -1,7 +1,10 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/matsumoto.html</loc>
@@ -10,10 +13,16 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/stay.html</loc>
@@ -22,10 +31,16 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/en.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/zh.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/stay-regions.html</loc>
@@ -38,6 +53,9 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/shiga-gardens.html</loc>
@@ -46,6 +64,9 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kashima.html</loc>
@@ -62,6 +83,9 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kakunodate.html</loc>
@@ -70,6 +94,9 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/prefectures.html</loc>
@@ -78,22 +105,37 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/okayama-korakuen.html</loc>
@@ -106,14 +148,23 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/nagoya-castle.html</loc>
@@ -130,6 +181,9 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/chusonji.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/zuiryuji.html</loc>
@@ -230,49 +284,205 @@
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/nikaho-honjo-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html</loc>
     <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/miyajima-hiroshima-drive-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/karatsu-castle-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kochi-castle-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html"/>
   </url>
   <url>
     <loc>https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html</loc>
     <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kenrokuen-zh.html"/>
   </url>
-<url><loc>https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/nara-drive-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/nara-drive-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/chusonji-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/chusonji-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-en.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-zh.html</loc><lastmod>2026-12-05</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/lake-toya-en.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/fukushuen-en.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-en.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-en.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/lake-toya-zh.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/fukushuen-zh.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-zh.html</loc><lastmod>2026-12-06</lastmod></url><url><loc>https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-zh.html</loc><lastmod>2026-12-06</lastmod></url></urlset>
+<url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/zuiganji-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/hirosaki-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/fukui-drive-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/nara-drive-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/nara-drive-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/nara-drive-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/chusonji-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/chusonji-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/chusonji-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/matsue-castle-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/ritsurin-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-en.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-zh.html</loc><lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/kurayoshi-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/lake-toya-en.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/fukushuen-en.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-en.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-en.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/lake-toya-zh.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/lake-toya-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/fukushuen-zh.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/fukushuen-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-zh.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/shiga-drive-zh.html"/>
+  </url><url>
+    <loc>https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-zh.html</loc><lastmod>2026-12-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-en.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://tsumagi-cho.github.io/japantraveladdict/shizuoka-art-zh.html"/>
+  </url></urlset>

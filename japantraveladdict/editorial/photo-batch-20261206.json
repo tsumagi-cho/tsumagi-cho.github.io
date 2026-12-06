@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-06",
+  "status": "assets prepared in conversation, not uploaded to repository; no public image references added",
+  "credit": "運営者提供写真をもとにAIで季節・光を演出（撮影時の実景そのものではありません）",
+  "assets": [
+    {
+      "slug": "genkyuen",
+      "file": "genkyuen-autumn-ayuse.webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 220466,
+      "sha256": "da29b016156151874fb6480a6b16221954b07f11ed977516f26beb0d0c73720c",
+      "captions": [
+        "秋の玄宮園（提供写真をもとにAIで季節を演出）",
+        "Genkyuen in autumn (AI seasonal interpretation of a supplied photograph)",
+        "秋季玄宫园（基于提供照片的AI季节演绎）"
+      ],
+      "note": "彦根市の撮影規則には業として行う撮影の定めがある。既存個人撮影写真の掲載条件は未確認。",
+      "source": "https://www.city.hikone.lg.jp/section/reiki_int/act/110000760.html"
+    },
+    {
+      "slug": "sagawa",
+      "file": "sagawa-clear-day-ayuse.webp",
+      "width": 1013,
+      "height": 890,
+      "bytes": 117486,
+      "sha256": "fa83e9b6a8933e6f6e8dcaf5b99298381cf8f9fe23141ca0297c770e7b52d4e4",
+      "captions": [
+        "佐川美術館の水庭と建築（提供写真をもとにAIで光・天候を演出、彫刻を含まない範囲にトリミング）",
+        "Sagawa Art Museum water garden and architecture (AI lighting and weather interpretation; cropped to exclude sculpture)",
+        "佐川美术馆水庭与建筑（基于提供照片进行AI光线与天气演绎，裁去雕塑）"
+      ],
+      "note": "元画像にない枝を加えた案は不採用。展示室・茶室ではない建築部分を採用。施設の公開・商用利用条件は未確認。",
+      "source": "https://www.sagawa-artmuseum.or.jp/use/"
+    },
+    {
+      "slug": "kakunodate",
+      "file": "kakunodate-autumn-ayuse.webp",
+      "width": 1200,
+      "height": 900,
+      "bytes": 391092,
+      "sha256": "5abdd60467afee819f23baf00da2ea63cad06aef119a3285a74d010f5b62474c",
+      "captions": [
+        "秋の角館武家屋敷通り（提供写真をもとにAIで季節を演出）",
+        "Kakunodate samurai district in autumn (AI seasonal interpretation of a supplied photograph)",
+        "秋季角馆武家宅邸通（基于提供照片的AI季节演绎）"
+      ],
+      "note": "公共の通りから撮影した町並み。撮影日は未確認。",
+      "source": ""
+    }
+  ],
+  "target": "3 articles × ja/en/zh; English/Chinese guide cards; Japanese directory or featured guide section; only after assets exist and required rights checks pass",
+  "blocker": "Container git ls-remote failed: Could not resolve host: github.com. GitHub connector supports binary blobs as base64 strings but no local file reference argument. Generated files not transferable via image pointer."
+}

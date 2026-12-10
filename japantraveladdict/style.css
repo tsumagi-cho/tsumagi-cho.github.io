@@ -45,3 +45,9 @@ h2{border-bottom-color:#cbb48f}h2::before{content:"";display:inline-block;width:
 
 /* English guide index */
 .english-guide-grid{margin:1rem 0 2rem}.english-guide-grid .tile{min-width:0}.english-guide-grid .card-heading{font-size:1.12rem;line-height:1.5}.english-guide-grid .route-summary{line-height:1.65}.english-guide-grid .tile[id]{scroll-margin-top:1rem}
+
+/* Stats4U: shared visual treatment with Genba, adapted to travel footer colors. */
+.site-visit-counter{display:flex;align-items:center;gap:10px;margin:18px 0 6px;color:inherit;font-size:12px;flex-wrap:wrap}
+.counter-credit{font-size:10px;color:inherit;margin-top:2px}
+.counter-credit a{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.site-visit-counter img{max-width:100%;height:auto}
